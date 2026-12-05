@@ -206,7 +206,7 @@ Sistem predviđa tri osnovne kategorije korisnika: posetioca, operatera i admini
 * **Ovlašćenja:**
   * Prijava i odjava sa sistema.
   * Pregled dostupnih filmova i projekcija.
-  * Pregled slobodnih mesta za određenu projekciju.
+  * Pregled slobodnih mesta za određenu projekciju .
   * Izdavanje karata na blagajni.
   * Evidentiranje izvršene prodaje.
   * Pregled evidencije sopstvenih aktivnosti.
