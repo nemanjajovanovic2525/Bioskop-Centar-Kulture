@@ -276,7 +276,8 @@ Sistem predviđa tri osnovne kategorije korisnika: posetioca, operatera i admini
 
 ### 4.4. Pregled kupovine pre plaćanja – Posetilac
 
-* **Opis ekrana:** Ovaj ekran prikazuje sve važne informacije o kupovini pre nego što posetilac pređe na servis za plaćanje. Posetilac treba jasno da vidi koji film gleda, koju projekciju je izabrao, koliko karata kupuje, cenu jedne karte i ukupan iznos koji treba da plati. *(U originalnom dokumentu ovde se nalazi ilustracija ekrana „Pregled kupovine“ za film „Primer filma“, 15. decembar 2026. u 20:00, Velika sala, 2 karte × 400 RSD = 800 RSD).*<img width="1500" height="900" alt="prikaz_blagajna_operater" src="https://github.com/user-attachments/assets/b027433d-4ab8-4753-84d9-01a1c5590d4c" />
+* **Opis ekrana:** Ovaj ekran prikazuje sve važne informacije o kupovini pre nego što posetilac pređe na servis za plaćanje. Posetilac treba jasno da vidi koji film gleda, koju projekciju je izabrao, koliko karata kupuje, cenu jedne karte i ukupan iznos koji treba da plati. *(U originalnom dokumentu ovde se nalazi ilustracija ekrana „Pregled kupovine“ za film „Primer filma“, 15. decembar 2026. u 20:00, Velika sala, 2 karte × 400 RSD = 800 RSD).*<img width="1500" height="900" alt="prikaz_kupovine_posetilac" src="https://github.com/user-attachments/assets/2a732c92-ac58-4fa4-aa1d-d77fb7c5553f" />
+
 
 
 
@@ -290,7 +291,7 @@ Sistem predviđa tri osnovne kategorije korisnika: posetioca, operatera i admini
 
 * **Opis ekrana:** Ekran je namenjen operaterima koji rade na fizičkoj blagajni. Omogućava izbor projekcije, proveru preostalih mesta, unos broja karata i potvrdu izdavanja. *(U originalnom dokumentu ovde se nalazi ilustracija ekrana „Izdavanje karata na blagajni“ za operatera J. Petrović: kapacitet sale 60, izdate karte 43, slobodna mesta 17, broj karata za izdavanje 2).*
 
-<img width="1500" height="900" alt="prikaz_kupovine_posetilac" src="https://github.com/user-attachments/assets/977c43ef-63a1-4619-9446-65c1e9402d95" />
+<img width="1500" height="900" alt="prikaz_blagajna_operater" src="https://github.com/user-attachments/assets/d526f7aa-1fa3-4a85-b701-9fd88ba940d9" />
 
 * **Opis rada:** Operater se prvo prijavljuje na sistem svojim korisničkim nalogom. Nakon toga bira projekciju za koju posetilac želi da kupi karte. Sistem prikazuje ukupan kapacitet sale, broj već izdatih karata, broj privremeno zaključanih mesta i broj trenutno slobodnih mesta.
   * **Formula:** $\text{Slobodna mesta} = \text{Ukupan kapacitet} - \text{Izdate karte} - \text{Privremeno zaključana mesta}$
