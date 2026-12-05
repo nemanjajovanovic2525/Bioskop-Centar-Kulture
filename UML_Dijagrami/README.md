@@ -1,6 +1,6 @@
 # UML Modeli — Sistem za rad sa bioskopskim kartama
 
-* **Izvorni model za uređivanje (Draw.io):** [`Bioskop_UML_Modeli.drawio`](./Bioskop_UML_Modeli.drawio)
+* **Izvorni model za uređivanje (Draw.io):** [`Bioskop_UML_Modeli.drawio`](./Bioskop_UML_Modeli.drawio.svg)
 
 U nastavku se nalazi pregled svih 9 UML dijagrama sistema sa kratkim objašnjenjima i povezanim zahtevima.
 
