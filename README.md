@@ -9,7 +9,7 @@ Timski projektni zadatak iz predmeta **Razvoj softverskih proizvoda (RSP)** — 
   * Nemanja Jovanović
   * Ognjen Bojković
   * Lav Dabić
-* **Verzija dokumentacije:** 1.0 (Radni nacrt pre sastanka sa naručiocem)
+* **Verzija dokumentacije:** 1.0 
 * **Datum:** Decembar 2026.
 
 ## Sadržaj repozitorijuma
