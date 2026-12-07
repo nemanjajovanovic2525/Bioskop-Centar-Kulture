@@ -1,4 +1,4 @@
-# Sistem za rad sa bioskopskim kartama — Centar kulture
+nemanja volim te i sto pre da se vratis# Sistem za rad sa bioskopskim kartama — Centar kulture
 
 Timski projektni zadatak iz predmeta **Razvoj softverskih proizvoda (RSP)** — Specifikacija softverskih zahteva i UML modeli.
 
