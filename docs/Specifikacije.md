@@ -14,7 +14,7 @@ Predmet: Razvoj softverskih proizvoda
 
 Odeljenje / grupa: III/4 A02
 
-Verzija dokumenta: 1.0
+Verzija dokumenta: 1.2
 
 Datum izrade: 04.12.2026.
 
@@ -41,7 +41,7 @@ Datum izrade: 04.12.2026.
   - 4.4. Pregled kupovine pre plaćanja – Posetilac
   - 4.5. Izdavanje karata na blagajni – Operater
 - 5. FUNKCIONALNI ZAHTEVI
-  - 5.1. Lista funkcionalnih zahteva FR-01 – FR-14
+  - 5.1. Lista funkcionalnih zahteva FR-01 – FR-29
 - 6. PRETPOSTAVKE I OGRANIČENJA
   - 6.1. Pretpostavke
   - 6.2. Ograničenja
@@ -53,6 +53,7 @@ Datum izrade: 04.12.2026.
   - 7.4. Test okruženje
   - 7.5. Kriterijumi prihvatanja
   - 7.6. Test slučajevi
+  - 7.7. Dopunske provere funkcionalnih zahteva
 - 8. NEFUNKCIONALNI ZAHTEVI
 - 9. DODATNA DOKUMENTACIJA
   - 9.1. Spisak potrebne dokumentacije
@@ -67,15 +68,14 @@ Datum izrade: 04.12.2026.
 - DODATAK A – PRIPREMA ZA SASTANAK SA CENTROM KULTURE
   - A.1. Cilj sastanka
   - A.2. Pitanja za zaposlene i upravu
-  - A.3. Tabela za praćenje odgovora
-  - A.4. Evidencija zaključaka
 
 # KRATKA ISTORIJA IZMENA
 
 | Verzija | Datum | Autor | Opis izmene |
-|---|---|---|---|
-| 1.0 | 04.12.2026. | Projektni tim | Izrada početnog nacrta specifikacije, definisanje osnovnog obima sistema, korisničkih uloga i funkcionalnih zahteva. |
-| 1.1 | 05.12.2026. | Projektni tim | Dopuna specifikacije poglavljima 6–10 i Dodatkom A – priprema za sastanak sa Centrom kulture. |
+| --- | --- | --- | --- |
+| 1.0 | 04.12.2026 | Projektni tim | Izrada početnog nacrta specifikacije, definisanje osnovnog obima sistema, korisničkih uloga i funkcionalnih zahteva. |
+| 1.1 | 05.12.2026 | Projektni tim | Dopuna specifikacije poglavljima 6–10 i Dodatkom A – priprema za sastanak sa Centrom kulture. |
+| 1.2 | 09.12.2026 | Projektni tim | Dopuna sa 15 funkcionalnih zahteva, revizija prioriteta, plaćanja i kriterijuma prihvatanja. |
 
 # 1. UVOD
 
@@ -107,9 +107,9 @@ Dokument predstavlja osnovu za dogovor o funkcionalnostima sistema i služi kao 
 
 Sistem predviđa tri osnovne kategorije korisnika:
 
-- **Posetilac** – pregled dostupnih filmova i projekcija, izbor mesta i kupovina karata putem interneta bez kreiranja naloga.
-- **Operater** – prijava na sistem, prodaja karata na blagajni i pregled dostupnosti mesta.
-- **Administrator** – upravljanje projekcijama, rasporedom i nalozima zaposlenih, kao i dodela korisničkih uloga.
+- Posetilac – pregled dostupnih filmova i projekcija, izbor mesta i kupovina karata putem interneta bez kreiranja naloga.
+- Operater – prijava na sistem, prodaja karata na blagajni i pregled dostupnosti mesta.
+- Administrator – upravljanje projekcijama, rasporedom i nalozima zaposlenih, kao i dodela korisničkih uloga.
 
 Sistem će koristiti centralizovanu evidenciju projekcija i prodatih karata. Sve promene broja slobodnih mesta biće automatski evidentirane.
 
@@ -127,7 +127,7 @@ Pošto u ovoj fazi projekta nije obavljen zvaničan sastanak sa predstavnicima C
 ## 1.5. Rečnik pojmova
 
 | Pojam | Definicija |
-|---|---|
+| --- | --- |
 | Film | Audiovizuelni sadržaj koji se prikazuje u bioskopu. Film predstavlja sadržaj, nezavisno od datuma i vremena prikazivanja. |
 | Projekcija | Konkretno prikazivanje određenog filma u određenoj bioskopskoj sali, na određen datum i u određeno vreme. Jedan film može imati više projekcija. |
 | Karta | Elektronska ili fizički odštampana potvrda koja posetiocu omogućava pristup određenoj projekciji i rezervisanom mestu. |
@@ -154,7 +154,7 @@ Posetioci informacije o repertoaru dobijaju putem oglasnih tabli, društvenih mr
 
 Prodaja karata se uglavnom obavlja fizički, tako što posetilac dolazi na blagajnu, saopštava željeni termin i broj karata, a operater proverava dostupnost mesta i izdaje karte.
 
-Ukoliko postoji onlajn rezervacija, ona može biti vođena odvojeno od evidencije fizičke prodaje.
+Onlajn prodaja i prodaja na blagajni mogu biti vođene u odvojenim evidencijama.
 
 Ovakav način rada može funkcionisati kada je broj projekcija i posetilaca mali, ali postaje manje efikasan sa povećanjem broja posetilaca i projekcija.
 
@@ -195,13 +195,14 @@ Predloženi informacioni sistem treba da objedini evidenciju i prodaju karata u 
 - Posetioci nemaju mogućnost kupovine u bilo koje vreme.
 - Operateri imaju veće administrativno opterećenje.
 - Smanjuje se efikasnost rada blagajne.
+
 # 3. KATEGORIJE KORISNIKA
 
 Sistem predviđa tri osnovne kategorije korisnika: posetioca, operatera i administratora. Svaka kategorija ima različite potrebe, ovlašćenja i nivo pristupa funkcionalnostima sistema.
 
 ## 3.1. Posetilac
 
-Opis uloge: Posetilac je osoba koja želi da pogleda bioskopski repertoar i kupi jednu ili više karata za određenu projekciju. Posetilac ne mora da poseduje korisnički nalog niti da prolazi kroz proces registracije. Kupovina se obavlja kao gost, uz unos minimalnih podataka potrebnih za realizaciju transakcije i dostavljanje elektronskih karata.
+**Opis uloge:** Posetilac je osoba koja želi da pogleda bioskopski repertoar i kupi jednu ili više karata za određenu projekciju. Posetilac ne mora da poseduje korisnički nalog niti da prolazi kroz proces registracije. Kupovina se obavlja kao gost, uz unos minimalnih podataka potrebnih za realizaciju transakcije i dostavljanje elektronskih karata.
 
 ### Mehanizam onlajn kupovine bez naloga
 
@@ -246,7 +247,7 @@ Povremena upotreba, najčešće prilikom planiranja odlaska u bioskop i kupovine
 
 ## 3.2. Operater
 
-Opis uloge: Operater je zaposleni u Centru kulture koji je zadužen za rad na fizičkoj blagajni. Za razliku od posetioca, operater mora imati svoj korisnički nalog i prijaviti se u sistem pomoću korisničkog imena i lozinke. Svaka aktivnost operatera koja menja podatke sistema mora biti povezana sa njegovim nalogom. Na taj način omogućava se praćenje odgovornosti i istorije prodaje.
+**Opis uloge:** Operater je zaposleni u Centru kulture koji je zadužen za rad na fizičkoj blagajni. Za razliku od posetioca, operater mora imati svoj korisnički nalog i prijaviti se u sistem pomoću korisničkog imena i lozinke. Svaka aktivnost operatera koja menja podatke sistema mora biti povezana sa njegovim nalogom. Na taj način omogućava se praćenje odgovornosti i istorije prodaje.
 
 ### Potrebe
 
@@ -279,7 +280,7 @@ Svakodnevna upotreba tokom radnog vremena blagajne, naročito pre i tokom održa
 
 ## 3.3. Administrator
 
-Opis uloge: Administrator je korisnik sa najvišim nivoom ovlašćenja u sistemu. Njegova odgovornost je organizacija rada sistema, upravljanje bioskopskim repertoarom i kontrola pristupa zaposlenih. Administrator se prijavljuje na sistem pomoću svog korisničkog naloga.
+**Opis uloge:** Administrator je korisnik sa najvišim nivoom ovlašćenja u sistemu. Njegova odgovornost je organizacija rada sistema, upravljanje bioskopskim repertoarom i kontrola pristupa zaposlenih. Administrator se prijavljuje na sistem pomoću svog korisničkog naloga.
 
 ### Potrebe
 
@@ -320,19 +321,13 @@ Redovna, ali ne nužno svakodnevna upotreba. Najčešće prilikom kreiranja repe
 
 ## 4.1. Glavne celine sistema
 
-1. **Javni deo sistema.** Omogućava posetiocima pregled filmova, dostupnih projekcija, termina i osnovnih informacija o cenama.
-
-2. **Modul za onlajn kupovinu.** Omogućava posetiocu kupovinu karata bez registracije, unos potrebnih podataka, pregled ukupne cene i pokretanje plaćanja.
-
-3. **Modul za upravljanje mestima.** Vodi evidenciju ukupnog broja mesta, prodatih mesta, slobodnih mesta i privremeno zaključanih mesta za svaku projekciju.
-
-4. **Modul za rad na blagajni.** Omogućava operateru prijavu, pregled projekcija, proveru dostupnosti i izdavanje karata.
-
-5. **Administrativni modul.** Omogućava administratoru kreiranje filmova, organizaciju rasporeda projekcija, upravljanje nalozima zaposlenih i dodelu uloga.
-
-6. **Modul za elektronske karte.** Generiše jedinstvenu elektronsku kartu za svako kupljeno ili izdato mesto. Karta sadrži osnovne informacije o projekciji i jedinstveni QR kod.
-
-7. **Modul za plaćanje.** Komunicira sa spoljnim servisom za plaćanje, proverava rezultat transakcije i omogućava potvrdu ili prekid kupovine.
+1. Javni deo sistema. Omogućava posetiocima pregled filmova, dostupnih projekcija, termina i osnovnih informacija o cenama.
+2. Modul za onlajn kupovinu. Omogućava posetiocu kupovinu karata bez registracije, unos potrebnih podataka, pregled ukupne cene i pokretanje plaćanja.
+3. Modul za upravljanje mestima. Vodi evidenciju ukupnog broja mesta, prodatih mesta, slobodnih mesta i privremeno zaključanih mesta za svaku projekciju.
+4. Modul za rad na blagajni. Omogućava operateru prijavu, pregled projekcija, proveru dostupnosti i izdavanje karata.
+5. Administrativni modul. Omogućava administratoru kreiranje filmova, organizaciju rasporeda projekcija, upravljanje nalozima zaposlenih i dodelu uloga.
+6. Modul za elektronske karte. Generiše jedinstvenu elektronsku kartu za svako kupljeno ili izdato mesto. Karta sadrži osnovne informacije o projekciji i jedinstveni QR kod.
+7. Modul za plaćanje. Komunicira sa spoljnim servisom za plaćanje, proverava rezultat transakcije i omogućava potvrdu ili prekid kupovine.
 
 ## 4.2. Funkcionalnosti u obimu prve verzije (IN-SCOPE)
 
@@ -364,13 +359,13 @@ Prva verzija neće sadržati integraciju sa fizičkim skenerima na ulazu, automa
 
 ## 4.4. Pregled kupovine pre plaćanja – Posetilac
 
-Opis ekrana: Ovaj ekran prikazuje sve važne informacije o kupovini pre nego što posetilac pređe na servis za plaćanje. Posetilac treba jasno da vidi koji film gleda, koju projekciju je izabrao, koliko karata kupuje, cenu jedne karte i ukupan iznos koji treba da plati.
+**Opis ekrana:** Ovaj ekran prikazuje sve važne informacije o kupovini pre nego što posetilac pređe na servis za plaćanje. Posetilac treba jasno da vidi koji film gleda, koju projekciju je izabrao, koliko karata kupuje, cenu jedne karte i ukupan iznos koji treba da plati.
 
- <img width="880" height="580" alt="slika kako se kupuje" src="https://github.com/user-attachments/assets/59c39022-0c55-4cf5-8ff3-2f5b2d998812" />
+Onlajn kupovina završava se isključivo elektronskim plaćanjem; kupovina na fizičkoj blagajni je zaseban proces.
 
-Opis rada: Podaci prikazani na ekranu automatski se preuzimaju iz prethodno izvršenog izbora posetioca. Ukupan iznos se računa na osnovu broja karata i pojedinačne cene.
+**Opis rada:** Podaci prikazani na ekranu automatski se preuzimaju iz prethodno izvršenog izbora posetioca. Ukupan iznos se računa na osnovu broja karata i pojedinačne cene.
 
-Formula: Ukupan iznos = Broj karata × Cena pojedinačne karte.
+**Formula:** Ukupan iznos = Broj karata × Cena pojedinačne karte.
 
 Nakon pritiska na dugme „NASTAVI NA PLAĆANJE“, sistem proverava dostupnost mesta i privremeno ih zaključava dok traje proces plaćanja. Ako mesta više nisu dostupna, posetilac dobija odgovarajuće obaveštenje i ne može nastaviti kupovinu za nedostupna mesta.
 
@@ -378,32 +373,31 @@ Nakon pritiska na dugme „NASTAVI NA PLAĆANJE“, sistem proverava dostupnost 
 
 ## 4.5. Izdavanje karata na blagajni – Operater
 
-Opis ekrana: Ekran je namenjen operaterima koji rade na fizičkoj blagajni. Omogućava izbor projekcije, proveru preostalih mesta, unos broja karata i potvrdu izdavanja.
+**Opis ekrana:** Ekran je namenjen operaterima koji rade na fizičkoj blagajni. Omogućava izbor projekcije, proveru preostalih mesta, unos broja karata i potvrdu izdavanja.
 
 <img width="1247" height="410" alt="Lav prodaje karte" src="https://github.com/user-attachments/assets/0f986423-1914-4eba-b789-0b465a58d8e3" />
 
-
-Opis rada: Operater se prvo prijavljuje na sistem svojim korisničkim nalogom. Nakon toga bira projekciju za koju posetilac želi da kupi karte. Sistem prikazuje ukupan kapacitet sale, broj već izdatih karata, broj privremeno zaključanih mesta i broj trenutno slobodnih mesta.
+**Opis rada:** Operater se prvo prijavljuje na sistem svojim korisničkim nalogom. Nakon toga bira projekciju za koju posetilac želi da kupi karte. Sistem prikazuje ukupan kapacitet sale, broj već izdatih karata, broj privremeno zaključanih mesta i broj trenutno slobodnih mesta.
 
 Primer: Ukupan kapacitet je 60 mesta, izdate su 43 karte, privremeno je zaključano 0 mesta, pa je broj slobodnih mesta 17.
 
 Slobodna mesta = Ukupan kapacitet − Izdate karte − Privremeno zaključana mesta.
 
-Operater unosi broj karata i potvrđuje izdavanje. Sistem ponovo proverava dostupnost u trenutku potvrde. Ako je broj traženih karata veći od broja slobodnih mesta, izdavanje se odbija i prikazuje se odgovarajuća poruka.
+Operater unosi broj karata i potvrđuje izdavanje. Aplikacija ponovo proverava dostupnost u trenutku potvrde. Ako je broj traženih karata veći od broja slobodnih mesta, izdavanje se odbija i prikazuje se odgovarajuća poruka.
 
-Nakon uspešne potvrde, sistem evidentira prodaju, povezuje je sa nalogom operatera i generiše jedinstvenu elektronsku kartu za svako mesto.
+Nakon uspešne potvrde, aplikacija evidentira prodaju, povezuje je sa nalogom operatera i generiše jedinstvenu elektronsku kartu za svako mesto.
 
 **Zadatak koji korisnik završava:** Operater završava prodaju karata na fizičkoj blagajni, potvrđuje raspoloživost mesta i evidentira izdavanje karata pod svojim korisničkim nalogom.
 
 # 5. FUNKCIONALNI ZAHTEVI
 
-Funkcionalni zahtevi predstavljaju konkretne obaveze koje mora da ispuni. Svaki zahtev ima jedinstvenu oznaku, opis obaveze, izvor ili razlog, prioritet prema MoSCoW metodi i merljiv kriterijum prihvatanja.
+Funkcionalni zahtevi predstavljaju konkretne obaveze koje aplikacija mora da ispuni. Svaki zahtev ima jedinstvenu oznaku, opis obaveze, izvor ili razlog, prioritet prema MoSCoW metodi i merljiv kriterijum prihvatanja.
 
-## 5.1. Lista funkcionalnih zahteva FR-01 – FR-14
+## 5.1. Lista funkcionalnih zahteva FR-01 – FR-29
 
 ### FR-01 – Prikaz dostupnih filmova i projekcija
 
-**Opis obaveze:** Mora omogućiti posetiocu pregled svih aktivnih filmova i njihovih dostupnih projekcija. Za svaki film potrebno je prikazati naziv, osnovni opis i dostupne termine. Za svaku projekciju moraju biti prikazani datum, vreme, sala i cena karte.
+**Opis obaveze:** Aplikacija mora omogućiti posetiocu pregled svih aktivnih filmova i njihovih dostupnih projekcija. Za svaki film potrebno je prikazati naziv, osnovni opis i dostupne termine. Za svaku projekciju moraju biti prikazani datum, vreme, sala i cena karte.
 
 **Izvor/razlog:** Potreba posetioca da pre kupovine dobije informacije o bioskopskom repertoaru.
 
@@ -413,7 +407,7 @@ Funkcionalni zahtevi predstavljaju konkretne obaveze koje mora da ispuni. Svaki 
 
 ### FR-02 – Prikaz preostalih mesta
 
-**Opis obaveze:** Mora automatski prikazivati broj slobodnih mesta za svaku projekciju. Broj slobodnih mesta računa se oduzimanjem izdatih i privremeno zaključanih mesta od ukupnog kapaciteta sale.
+**Opis obaveze:** Aplikacija mora automatski prikazivati broj slobodnih mesta za svaku projekciju. Broj slobodnih mesta računa se oduzimanjem izdatih i privremeno zaključanih mesta od ukupnog kapaciteta sale.
 
 **Izvor/razlog:** Potreba za tačnom evidencijom dostupnosti i sprečavanjem prodaje već zauzetih mesta.
 
@@ -423,27 +417,27 @@ Funkcionalni zahtevi predstavljaju konkretne obaveze koje mora da ispuni. Svaki 
 
 ### FR-03 – Onlajn kupovina bez korisničkog naloga
 
-**Opis obaveze:** Mora omogućiti posetiocu kupovinu karata bez registracije i prijavljivanja. Posetilac mora uneti ime i prezime i ispravnu adresu elektronske pošte, izabrati projekciju i broj karata i nastaviti ka plaćanju.
+**Opis obaveze:** Aplikacija mora omogućiti posetiocu kupovinu karata bez registracije i prijavljivanja. Posetilac mora uneti ime i prezime i ispravnu adresu elektronske pošte, izabrati projekciju i broj karata i nastaviti ka plaćanju.
 
-**Izvor/razlog:** Smanjenje broja koraka potrebnih za kupovinu i olakšavanje korišćenje posetiocima.
+**Izvor/razlog:** Smanjenje broja koraka potrebnih za kupovinu i olakšavanje korišćenja posetiocima.
 
 **Prioritet:** Must Have.
 
-**Kriterijum prihvatanja:** Posetilac mora moći da izvrši kompletnu kupovinu bez kreiranja naloga i bez prijavljivanja. Mora odbiti nastavak kupovine ako obavezna kontakt polja nisu ispravno popunjena.
+**Kriterijum prihvatanja:** Posetilac mora moći da izvrši kompletnu kupovinu bez kreiranja naloga i bez prijavljivanja. Aplikacija mora odbiti nastavak kupovine ako obavezna kontakt polja nisu ispravno popunjena.
 
 ### FR-04 – Privremeno zaključavanje mesta tokom plaćanja
 
-**Opis obaveze:** Mora privremeno zaključati odabrana mesta kada posetilac započne proces plaćanja. Zaključavanje mora biti izvršeno kao jedna atomska operacija, tako da dva korisnika ne mogu istovremeno dobiti isto poslednje slobodno mesto. Predviđeno trajanje zaključavanja je 10 minuta. Nakon isteka tog vremena, mesta se automatski oslobađaju ako kupovina nije uspešno završena.
+**Opis obaveze:** Aplikacija mora privremeno zaključati odabrana mesta kada posetilac započne proces plaćanja. Zaključavanje mora biti izvršeno kao jedna atomska operacija, tako da dva korisnika ne mogu istovremeno dobiti isto poslednje slobodno mesto. Predviđeno trajanje zaključavanja je 10 minuta. Nakon isteka tog vremena, mesta se automatski oslobađaju ako kupovina nije uspešno završena.
 
 **Izvor/razlog:** Sprečavanje duplog izdavanja karata prilikom istovremene onlajn i fizičke prodaje.
 
 **Prioritet:** Must Have.
 
-**Kriterijum prihvatanja:** Ako za projekciju postoji samo jedno slobodno mesto, a posetilac i operater ga istovremeno zatraže, mora dozvoliti uspešno zauzimanje mesta samo jednom korisniku. Drugom korisniku mora prikazati poruku „Izabrano mesto više nije dostupno“. Ne sme evidentirati dve karte za isto mesto na istoj projekciji.
+**Kriterijum prihvatanja:** Ako za projekciju postoji samo jedno slobodno mesto, a posetilac i operater ga istovremeno zatraže, mora dozvoliti uspešno zauzimanje mesta samo jednom korisniku. Drugom korisniku mora prikazati poruku „Izabrano mesto više nije dostupno“.  Ne sme evidentirati dve karte za isto mesto na istoj projekciji.
 
 ### FR-05 – Oslobađanje mesta nakon neuspešnog ili prekinutog plaćanja
 
-**Opis obaveze:** Mora osloboditi privremeno zaključana mesta kada servis za plaćanje vrati neuspešan rezultat, kada posetilac odustane od kupovine ili kada istekne predviđeno vreme zaključavanja.
+**Opis obaveze:** Aplikacija mora osloboditi privremeno zaključana mesta kada servis za plaćanje vrati neuspešan rezultat, kada posetilac odustane od kupovine ili kada istekne predviđeno vreme zaključavanja.
 
 **Izvor/razlog:** Omogućavanje ponovne prodaje mesta koja nisu uspešno plaćena.
 
@@ -453,17 +447,17 @@ Funkcionalni zahtevi predstavljaju konkretne obaveze koje mora da ispuni. Svaki 
 
 ### FR-06 – Integracija sa servisom za plaćanje
 
-**Opis obaveze:** Mora omogućiti povezivanje sa spoljnim servisom za plaćanje. Mora se proveravati rezultat transakcije, a kupovina se može označiti kao uspešna samo nakon pouzdane potvrde servisa za plaćanje.
+**Opis obaveze:** Aplikacija mora omogućiti povezivanje sa spoljnim servisom za plaćanje. Aplikacija mora se proveravati rezultat transakcije, a kupovina se može označiti kao uspešna samo nakon pouzdane potvrde servisa za plaćanje.
 
 **Izvor/razlog:** Potreba za bezbednim i pouzdanim obavljanjem onlajn transakcija.
 
 **Prioritet:** Must Have.
 
-**Kriterijum prihvatanja:** U slučaju uspešne potvrde transakcije, mora evidentirati plaćanje i omogućiti završetak kupovine. U slučaju neuspešne ili odbijene transakcije, ne sme izdati kartu kao plaćenu.
+**Kriterijum prihvatanja:** U slučaju uspešne potvrde transakcije, mora evidentirati plaćanje i omogućiti završetak kupovine. U slučaju neuspešne ili odbijene transakcije,  ne sme izdati kartu kao plaćenu.
 
 ### FR-07 – Generisanje jedinstvene elektronske karte
 
-**Opis obaveze:** Mora generisati posebnu elektronsku kartu za svako uspešno kupljeno ili izdato mesto. Svaka karta mora sadržati jedinstvenu oznaku, QR kod, naziv filma, datum i vreme projekcije i oznaku mesta. Karta mora biti povezana sa konkretnom projekcijom.
+**Opis obaveze:** Aplikacija mora generisati posebnu elektronsku kartu za svako uspešno kupljeno ili izdato mesto. Svaka karta mora sadržati jedinstvenu oznaku, QR kod, naziv filma, datum i vreme projekcije i oznaku mesta. Karta mora biti povezana sa konkretnom projekcijom.
 
 **Izvor/razlog:** Omogućavanje jasne identifikacije svake karte i sprečavanje duplog korišćenja iste karte.
 
@@ -473,7 +467,7 @@ Funkcionalni zahtevi predstavljaju konkretne obaveze koje mora da ispuni. Svaki 
 
 ### FR-08 – Dostavljanje elektronskih karata posetiocu
 
-**Opis obaveze:** Nakon uspešne onlajn kupovine mora poslati elektronske karte na adresu elektronske pošte koju je posetilac uneo tokom kupovine.
+**Opis obaveze:** Nakon uspešne onlajn kupovine  mora poslati elektronske karte na adresu elektronske pošte koju je posetilac uneo tokom kupovine.
 
 **Izvor/razlog:** Omogućavanje posetiocu da dobije potvrdu kupovine i sačuva karte bez fizičkog dolaska na blagajnu.
 
@@ -483,19 +477,19 @@ Funkcionalni zahtevi predstavljaju konkretne obaveze koje mora da ispuni. Svaki 
 
 ### FR-09 – Izdavanje karata na fizičkoj blagajni
 
-**Opis obaveze:** Mora omogućiti operateru izdavanje karata na blagajni izborom projekcije i unosom željenog broja karata. Pre potvrde izdavanja mora proveriti dostupnost slobodnih mesta. Nakon uspešnog izdavanja, mora evidentirati prodaju i ažurirati broj slobodnih mesta.
+**Opis obaveze:** Aplikacija mora omogućiti operateru izdavanje karata na blagajni izborom projekcije i unosom željenog broja karata. Pre potvrde izdavanja  mora proveriti dostupnost slobodnih mesta. Nakon uspešnog izdavanja, aplikacija mora evidentirati prodaju i ažurirati broj slobodnih mesta.
 
 **Izvor/razlog:** Potreba za podrškom fizičkoj prodaji i objedinjavanjem svih prodaja u jednu evidenciju.
 
 **Prioritet:** Must Have.
 
-**Kriterijum prihvatanja:** Ako projekcija ima 10 slobodnih mesta, operater mora moći da izda pet karata. Nakon potvrde izdavanja, broj slobodnih mesta mora biti smanjen na pet. Ako pokuša da izda 11 karata, mora odbiti izdavanje i prikazati obaveštenje o nedovoljnom broju slobodnih mesta.
+**Kriterijum prihvatanja:** Ako projekcija ima 10 slobodnih mesta, operater mora moći da izda pet karata. Nakon potvrde izdavanja, broj slobodnih mesta mora biti smanjen na pet. Ako pokuša da izda 11 karata,  mora odbiti izdavanje i prikazati obaveštenje o nedovoljnom broju slobodnih mesta.
 
 ### FR-10 – Prijava zaposlenih
 
-**Opis obaveze:** Mora omogućiti prijavu operatera i administratora pomoću korisničkog imena i lozinke. Prilikom prijave mora proveriti podatke i utvrditi korisničku ulogu. Deaktivirani nalozi ne smeju imati mogućnost prijave.
+**Opis obaveze:** Aplikacija mora omogućiti prijavu operatera i administratora pomoću korisničkog imena i lozinke. Prilikom prijave  mora proveriti podatke i utvrditi korisničku ulogu. Deaktivirani nalozi ne smeju imati mogućnost prijave.
 
-**Izvor/razlog:** Zaštita i ograničavanje pristupa administrativnim funkcijama.
+**Izvor/razlog:** Zaštita  i ograničavanje pristupa administrativnim funkcijama.
 
 **Prioritet:** Must Have.
 
@@ -503,9 +497,9 @@ Funkcionalni zahtevi predstavljaju konkretne obaveze koje mora da ispuni. Svaki 
 
 ### FR-11 – Odjava zaposlenih
 
-**Opis obaveze:** Mora omogućiti operateru i administratoru bezbednu odjavu sa korisničkog naloga. Nakon odjave pristup funkcionalnostima koje zahtevaju prijavu mora biti onemogućen.
+**Opis obaveze:** Aplikacija mora omogućiti operateru i administratoru bezbednu odjavu sa korisničkog naloga. Nakon odjave pristup funkcionalnostima koje zahtevaju prijavu mora biti onemogućen.
 
-**Izvor/razlog:** Zaštita korisničkih naloga i sprečavanje neovlašćenog korišćenja, naročito na zajedničkim računarima na blagajni.
+**Izvor/razlog:** Zaštita korisničkih naloga i sprečavanje neovlašćenog korišćenja , naročito na zajedničkim računarima na blagajni.
 
 **Prioritet:** Must Have.
 
@@ -513,33 +507,183 @@ Funkcionalni zahtevi predstavljaju konkretne obaveze koje mora da ispuni. Svaki 
 
 ### FR-12 – Provera korisničkih ovlašćenja
 
-**Opis obaveze:** Mora proveravati korisničku ulogu prilikom pristupa svakoj funkcionalnosti koja zahteva posebna ovlašćenja. Operater ne sme imati pristup funkcijama za kreiranje naloga zaposlenih, promenu uloga ili deaktivaciju naloga. Administrator ima pravo pristupa tim funkcijama.
+**Opis obaveze:** Aplikacija mora proveravati korisničku ulogu prilikom pristupa svakoj funkcionalnosti koja zahteva posebna ovlašćenja. Operater ne sme imati pristup funkcijama za kreiranje naloga zaposlenih, promenu uloga ili deaktivaciju naloga. Administrator ima pravo pristupa tim funkcijama.
 
 **Izvor/razlog:** Zaštita podataka i razdvajanje odgovornosti između operatera i administratora.
 
 **Prioritet:** Must Have.
 
-**Kriterijum prihvatanja:** Kada je operater prijavljen, pokušaj pristupa stranici za kreiranje korisničkog naloga mora biti odbijen. Mora prikazati poruku „Nemate ovlašćenje za pristup ovoj funkciji“. Administrator sa odgovarajućim ovlašćenjima mora moći da otvori istu stranicu. Provera ovlašćenja mora se izvršavati i na serverskoj strani, a ne samo sakrivanjem elemenata interfejsa.
+**Kriterijum prihvatanja:** Kada je operater prijavljen, pokušaj pristupa stranici za kreiranje korisničkog naloga mora biti odbijen. Aplikacija mora prikazati poruku „Nemate ovlašćenje za pristup ovoj funkciji“. Administrator sa odgovarajućim ovlašćenjima mora moći da otvori istu stranicu. Provera ovlašćenja mora se izvršavati i na serverskoj strani, a ne samo sakrivanjem elemenata interfejsa.
 
 ### FR-13 – Kreiranje i upravljanje rasporedom projekcija
 
-**Opis obaveze:** Mora omogućiti administratoru kreiranje novih projekcija i upravljanje postojećim rasporedom. Prilikom kreiranja projekcije administrator mora izabrati film, datum, vreme, salu i cenu karte. Mora proveriti da li postoji vremensko preklapanje projekcija u istoj sali.
+**Opis obaveze:** Aplikacija mora omogućiti administratoru kreiranje novih projekcija i upravljanje postojećim rasporedom. Prilikom kreiranja projekcije administrator mora izabrati film, datum, vreme, salu i cenu karte. Aplikacija mora proveriti da li postoji vremensko preklapanje projekcija u istoj sali.
 
 **Izvor/razlog:** Potreba za centralizovanim upravljanjem bioskopskim repertoarom i sprečavanjem organizacionih grešaka.
 
 **Prioritet:** Must Have.
 
-**Kriterijum prihvatanja:** Administrator mora moći da kreira projekciju unosom svih obaveznih podataka. Mora odbiti kreiranje projekcije ako se njen termin preklapa sa drugom projekcijom u istoj sali. Novokreirana aktivna projekcija mora postati vidljiva na javnoj stranici.
+**Kriterijum prihvatanja:** Administrator mora moći da kreira projekciju unosom svih obaveznih podataka. Aplikacija mora odbiti kreiranje projekcije ako se njen termin preklapa sa drugom projekcijom u istoj sali. Novokreirana aktivna projekcija mora postati vidljiva na javnoj stranici.
 
 ### FR-14 – Upravljanje nalozima zaposlenih
 
-**Opis obaveze:** Mora omogućiti administratoru kreiranje novih naloga zaposlenih, dodelu korisničkih uloga, izmenu podataka i deaktivaciju postojećih naloga. Svaki nalog mora biti povezan sa odgovarajućom ulogom. Deaktivacijom naloga zaposlenom se onemogućava buduća prijava, dok se istorija njegovih prethodnih aktivnosti čuva.
+**Opis obaveze:** Aplikacija mora omogućiti administratoru kreiranje novih naloga zaposlenih, dodelu korisničkih uloga, izmenu podataka i deaktivaciju postojećih naloga. Svaki nalog mora biti povezan sa odgovarajućom ulogom. Deaktivacijom naloga zaposlenom se onemogućava buduća prijava, dok se istorija njegovih prethodnih aktivnosti čuva.
 
-**Izvor/razlog:** Potreba za kontrolisanim pristupom i jednostavnim upravljanjem zaposlenima.
+**Izvor/razlog:** Potreba za kontrolisanim pristupom  i jednostavnim upravljanjem zaposlenima.
 
 **Prioritet:** Must Have.
 
 **Kriterijum prihvatanja:** Administrator mora moći da kreira novi nalog operatera, dodeli mu odgovarajuću ulogu i sačuva podatke. Nakon deaktivacije tog naloga, operater ne sme moći da se prijavi. Prethodno evidentirane prodaje tog operatera moraju ostati sačuvane i povezane sa njegovim nalogom.
+
+### FR-15 – Upravljanje podacima o filmovima
+
+**Opis obaveze:** Administrator može da kreira i uređuje naziv, opis i trajanje filma. Trajanje mora biti pozitivan broj minuta.
+
+**Izvor/razlog:** Priprema repertoara i provera preklapanja termina.
+
+**Prioritet:** Must Have.
+
+**Kriterijum prihvatanja:** Film sa trajanjem 120 minuta može se sačuvati; unos trajanja 0 se odbija.
+
+### FR-16 – Pretraga filmova po nazivu
+
+**Opis obaveze:** Posetilac može pretražiti aktivne filmove po celom nazivu ili njegovom delu, nezavisno od veličine slova.
+
+**Izvor/razlog:** Brže pronalaženje sadržaja.
+
+**Prioritet:** Should Have.
+
+**Kriterijum prihvatanja:** Pretraga „primer“ prikazuje film „Primer filma“, a ne prikazuje film „Drugi film“.
+
+### FR-17 – Filtriranje projekcija po datumu
+
+**Opis obaveze:** Posetilac može odabrati datum i prikazati samo aktivne projekcije tog dana.
+
+**Izvor/razlog:** Lakše planiranje posete.
+
+**Prioritet:** Should Have.
+
+**Kriterijum prihvatanja:** Izbor 15.12.2026. prikazuje projekcije tog dana, ali ne i projekcije 16.12.2026.
+
+### FR-18 – Pregled ukupne cene pre plaćanja
+
+**Opis obaveze:** Pre potvrde kupovine prikazuju se film, termin, broj karata, pojedinačna cena i ukupan iznos u RSD.
+
+**Izvor/razlog:** Transparentnost naplate.
+
+**Prioritet:** Must Have.
+
+**Kriterijum prihvatanja:** Za tri karte po 400 RSD prikazuje se ukupno 1.200 RSD pre prelaska na plaćanje.
+
+### FR-19 – Označavanje rasprodatih projekcija
+
+**Opis obaveze:** Projekcije bez slobodnih mesta označavaju se kao rasprodate kada su sva mesta prodata; kupovina nije dostupna dok nema slobodnih mesta.
+
+**Izvor/razlog:** Jasna informacija o dostupnosti.
+
+**Prioritet:** Should Have.
+
+**Kriterijum prihvatanja:** Za 60 prodatih od 60 mesta prikazuje se oznaka „Rasprodato“ i dugme za kupovinu je onemogućeno.
+
+### FR-20 – Prikaz preostalog vremena za plaćanje
+
+**Opis obaveze:** Posetiocu se prikazuje odbrojavanje do isteka desetominutnog zaključavanja mesta.
+
+**Izvor/razlog:** Smanjenje neizvesnosti tokom kupovine.
+
+**Prioritet:** Should Have.
+
+**Kriterijum prihvatanja:** Po početku plaćanja prikazuje se 10:00, a nakon isteka prikazuje se obaveštenje o isteku.
+
+### FR-21 – Preuzimanje elektronske karte
+
+**Opis obaveze:** Posetilac može odmah nakon potvrđenog plaćanja preuzeti sve kupljene karte u PDF formatu.
+
+**Izvor/razlog:** Dostupnost karata nezavisno od elektronske pošte.
+
+**Prioritet:** Should Have.
+
+**Kriterijum prihvatanja:** Nakon kupovine dve karte PDF sadrži obe jedinstvene oznake i QR kodove; pre plaćanja preuzimanje nije dostupno.
+
+### FR-22 – Štampanje karata na blagajni
+
+**Opis obaveze:** Operater može otvoriti prikaz za štampu već izdatih karata bez ponovnog evidentiranja prodaje.
+
+**Izvor/razlog:** Podrška fizičkoj prodaji.
+
+**Prioritet:** Should Have.
+
+**Kriterijum prihvatanja:** Ponovno otvaranje prikaza za štampu iste karte ne menja broj prodatih mesta niti oznaku karte.
+
+### FR-23 – Evidencija kanala prodaje
+
+**Opis obaveze:** Za svaku završenu prodaju evidentiraju se vreme, projekcija, broj karata, iznos i kanal prodaje; za blagajnu i nalog operatera.
+
+**Izvor/razlog:** Sledljivost prodaje.
+
+**Prioritet:** Must Have.
+
+**Kriterijum prihvatanja:** Jedna onlajn i jedna blagajnička prodaja imaju različite oznake kanala, a druga sadrži identifikator operatera.
+
+### FR-24 – Pregled prodaje po projekciji
+
+**Opis obaveze:** Administrator može pregledati broj prodatih karata i ukupan evidentirani iznos za izabranu projekciju.
+
+**Izvor/razlog:** Kontrola prodaje.
+
+**Prioritet:** Should Have.
+
+**Kriterijum prihvatanja:** Za pet karata po 400 RSD prikazuje se pet prodatih karata i 2.000 RSD.
+
+### FR-25 – Dnevni pregled prodaje
+
+**Opis obaveze:** Administrator može izabrati datum i pregledati zbir prodatih karata i iznosa, odvojeno po kanalima prodaje.
+
+**Izvor/razlog:** Jednostavan završetak radnog dana.
+
+**Prioritet:** Should Have.
+
+**Kriterijum prihvatanja:** Za dve onlajn i tri blagajničke karte istog dana prikazuje se ukupno pet, sa odgovarajućim podzbirovima.
+
+### FR-26 – Pregled sopstvenih prodaja
+
+**Opis obaveze:** Operater može pregledati prodaje evidentirane pod svojim nalogom i filtrirati ih po datumu.
+
+**Izvor/razlog:** Lakša provera rada blagajne.
+
+**Prioritet:** Should Have.
+
+**Kriterijum prihvatanja:** Operater A vidi svoju prodaju, ali ne i prodaju operatera B.
+
+### FR-27 – Ponovno slanje elektronskih karata
+
+**Opis obaveze:** Administrator može ponovo poslati postojeće karte na originalnu adresu kupca i pregledati status slanja.
+
+**Izvor/razlog:** Rešavanje problema sa dostavom.
+
+**Prioritet:** Should Have.
+
+**Kriterijum prihvatanja:** Ponovno slanje zadržava iste oznake karata i ne povećava broj prodatih mesta.
+
+### FR-28 – Zatvaranje prodaje za započete projekcije
+
+**Opis obaveze:** Nova kupovina i izdavanje karata nisu dozvoljeni od trenutka početka projekcije.
+
+**Izvor/razlog:** Sprečavanje prodaje za neaktuelne termine.
+
+**Prioritet:** Must Have.
+
+**Kriterijum prihvatanja:** Za projekciju u 20:00 novi pokušaj kupovine u 20:01 se odbija na oba kanala.
+
+### FR-29 – Evidencija administrativnih izmena
+
+**Opis obaveze:** Za izmene filmova, projekcija i naloga beleže se korisnik, vreme, vrsta izmene i identifikator zapisa; administrator može pregledati evidenciju.
+
+**Izvor/razlog:** Odgovornost i praćenje promena.
+
+**Prioritet:** Should Have.
+
+**Kriterijum prihvatanja:** Nakon izmene naziva filma evidentira se nalog administratora, vreme i identifikator filma.
 
 # 6. PRETPOSTAVKE I OGRANIČENJA
 
@@ -547,42 +691,34 @@ Ovo poglavlje definiše pretpostavke na kojima se zasniva razvoj sistema, kao i 
 
 ## 6.1. Pretpostavke
 
-- **P-01 – Jedinstvena evidencija projekcija:** Pretpostavlja se da će sve projekcije, bez obzira na kanal prodaje, biti evidentirane u jednom centralizovanom sistemu. Onlajn prodaja i prodaja na fizičkoj blagajni koristiće istu evidenciju slobodnih, prodatih i privremeno zaključanih mesta.
-
-- **P-02 – Numeracija mesta:** Pretpostavlja se da bioskopska sala ima definisan kapacitet i da se svako mesto može identifikovati. Ako su sedišta numerisana, sistem će moći da evidentira konkretno sedište; ako nisu, vodiće se evidencija ukupnog broja raspoloživih mesta i prodatih karata. Konačna odluka zavisi od odgovora uprave Centra kulture.
-
-- **P-03 – Način naplate:** Pretpostavlja se da će se stvarno onlajn plaćanje obavljati preko spoljnog Servisa za plaćanje. Za školski model i testiranje koristiće se simulirani Servis za plaćanje bez stvarnog prenosa novca.
-
-- **P-04 – Elektronske karte:** Pretpostavlja se da posetilac nakon uspešne onlajn kupovine dobija elektronske karte na unetu adresu elektronske pošte. Svaka karta sadržaće jedinstvenu oznaku i QR kod.
-
-- **P-05 – Upravljanje nalozima:** Administrator je odgovoran za kreiranje, izmenu, deaktivaciju i ponovno aktiviranje naloga zaposlenih. Operater nema mogućnost samostalnog kreiranja naloga niti menjanja korisničkih uloga.
-
-- **P-06 – Rad na blagajni:** Pretpostavlja se da Operater koristi računar sa internet pregledačem i pristupom sistemu. Svaka prodaja na blagajni evidentira se pod nalogom prijavljenog Operatera.
+- P-01 – Jedinstvena evidencija projekcija: Pretpostavlja se da će sve projekcije, bez obzira na kanal prodaje, biti evidentirane u jednom centralizovanom sistemu. Onlajn prodaja i prodaja na fizičkoj blagajni koristiće istu evidenciju slobodnih, prodatih i privremeno zaključanih mesta.
+- P-02 – Numeracija mesta: Pretpostavlja se da bioskopska sala ima definisan kapacitet i da se svako mesto može identifikovati. Ako su sedišta numerisana, sistem će moći da evidentira konkretno sedište; ako nisu, vodiće se evidencija ukupnog broja raspoloživih mesta i prodatih karata. Konačna odluka zavisi od odgovora uprave Centra kulture.
+- P-03 – Način naplate: Pretpostavlja se da će se stvarno onlajn plaćanje obavljati preko spoljnog Servisa za plaćanje. Za školski model i testiranje koristiće se simulirani Servis za plaćanje bez stvarnog prenosa novca.
+- P-04 – Elektronske karte: Pretpostavlja se da posetilac nakon uspešne onlajn kupovine dobija elektronske karte na unetu adresu elektronske pošte. Svaka karta sadržaće jedinstvenu oznaku i QR kod.
+- P-05 – Upravljanje nalozima: Administrator je odgovoran za kreiranje, izmenu, deaktivaciju i ponovno aktiviranje naloga zaposlenih. Operater nema mogućnost samostalnog kreiranja naloga niti menjanja korisničkih uloga.
+- P-06 – Rad na blagajni: Pretpostavlja se da Operater koristi računar sa internet pregledačem i pristupom sistemu. Svaka prodaja na blagajni evidentira se pod nalogom prijavljenog Operatera.
 
 ## 6.2. Ograničenja
 
-- **O-01 – Ograničen obim prve verzije:** Prva verzija obuhvata osnovno upravljanje filmovima, projekcijama, mestima, prodajom karata i korisničkim nalozima. Programi lojalnosti i posebna mobilna aplikacija nisu deo prve verzije.
-
-- **O-02 – Integracija sa Servisom za plaćanje:** U školskom modelu neće se koristiti stvarni bankarski ili platni podaci. Potpuna integracija sa stvarnim servisom zahteva pristupne podatke, tehničku dokumentaciju i odobrenje pružaoca usluge.
-
-- **O-03 – Kontrola ulaska:** Prva verzija neće biti povezana sa fizičkim skenerima na ulazu. QR kod služi za identifikaciju elektronske karte, ali automatska kontrola posebnim uređajima nije predviđena.
-
-- **O-04 – Internet veza:** Onlajn kupovina i pristup centralizovanoj evidenciji zahtevaju dostupnu internet vezu. U slučaju prekida veze sistem neće moći pouzdano da izvršava nove onlajn transakcije.
-
-- **O-05 – Resursi projektnog tima:** Razvoj se obavlja u okviru školskog projekta, uz ograničeno vreme, broj članova tima i dostupnu opremu. Prednost će imati funkcionalnosti prioriteta Must Have.
+- O-01 – Ograničen obim prve verzije: Prva verzija obuhvata osnovno upravljanje filmovima, projekcijama, mestima, prodajom karata i korisničkim nalozima. Programi lojalnosti i posebna mobilna aplikacija nisu deo prve verzije.
+- O-02 – Integracija sa Servisom za plaćanje: U školskom modelu neće se koristiti stvarni bankarski ili platni podaci. Potpuna integracija sa stvarnim servisom zahteva pristupne podatke, tehničku dokumentaciju i odobrenje pružaoca usluge.
+- O-03 – Kontrola ulaska: Prva verzija neće biti povezana sa fizičkim skenerima na ulazu. QR kod služi za identifikaciju elektronske karte, ali automatska kontrola posebnim uređajima nije predviđena.
+- O-04 – Internet veza: Onlajn kupovina i pristup centralizovanoj evidenciji zahtevaju dostupnu internet vezu. U slučaju prekida veze sistem neće moći pouzdano da izvršava nove onlajn transakcije.
+- O-05 – Resursi projektnog tima: Razvoj se obavlja u okviru školskog projekta, uz ograničeno vreme, broj članova tima i dostupnu opremu. Prednost će imati funkcionalnosti prioriteta Must Have.
 
 ## 6.3. Otvorena pitanja
 
 Za svako otvoreno pitanje naveden je izvor odgovora i mogući uticaj na obim projekta. Odgovori se prikupljaju na sastanku sa Centrom kulture.
 
 | Oznaka | Otvoreno pitanje | Ko daje odgovor | Uticaj na obim projekta |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | OP-01 | Da li su sedišta numerisana? | Uprava Centra kulture | Određuje da li se uvodi izbor konkretnog sedišta ili samo evidencija broja karata. |
 | OP-02 | Kako se karte proveravaju na ulazu? | Zaposleni na ulazu / blagajni | Određuje da li je dovoljna vizuelna provera QR koda ili je potrebna dodatna funkcionalnost. |
 | OP-03 | Koji način plaćanja se koristi ili planira za onlajn kupovinu? | Uprava Centra kulture | Određuje da li se planira stvarna integracija ili je simulacija dovoljna za školsku verziju. |
 | OP-04 | Ko određuje cenu karata i postoje li različite kategorije cena? | Uprava / zaposleni na blagajni | Može zahtevati proširenje funkcionalnosti za definisanje cena. |
 | OP-05 | Da li je moguće otkazati projekciju nakon početka prodaje? | Uprava Centra kulture | Određuje pravila otkazivanja i postupanje sa već prodatim kartama. |
 | OP-06 | Da li su potrebni dnevni izveštaji o prodaji? | Uprava / zaposleni na blagajni | Može zahtevati proširenje evidencije prodaje i izveštavanja. |
+
 # 7. KVALITET I PROVERE
 
 Testiranje ima za cilj da potvrdi da sistem radi u skladu sa funkcionalnim i nefunkcionalnim zahtevima. Posebna pažnja posvećuje se sprečavanju duplog izdavanja karata, tačnosti evidencije slobodnih mesta, korisničkim ovlašćenjima i obradi rezultata plaćanja.
@@ -601,18 +737,18 @@ Testiranje ima za cilj da potvrdi da sistem radi u skladu sa funkcionalnim i nef
 
 ## 7.2. Nivoi provere
 
-**Jedinično testiranje (Unit testing):** Proveravaju se pojedinačne funkcije i moduli, kao što su izračunavanje slobodnih mesta, obračun cene, generisanje oznake karte, validacija podataka i provera uloge.
+Jedinično testiranje (Unit testing): Proveravaju se pojedinačne funkcije i moduli, kao što su izračunavanje slobodnih mesta, obračun cene, generisanje oznake karte, validacija podataka i provera uloge.
 
-**Integraciono testiranje (Integration testing):** Proverava se komunikacija između modula onlajn kupovine i evidencije mesta, modula plaćanja i Servisa za plaćanje, elektronskih karata i slanja elektronske pošte, kao i blagajne i centralizovane evidencije.
+Integraciono testiranje (Integration testing): Proverava se komunikacija između modula onlajn kupovine i evidencije mesta, modula plaćanja i Servisa za plaćanje, elektronskih karata i slanja elektronske pošte, kao i blagajne i centralizovane evidencije.
 
-**Sistemsko testiranje (System testing):** Proverava se kompletan sistem kroz realistične scenarije, od pregleda projekcije do izdavanja karte, uključujući odbijanje neispravnih i nedozvoljenih operacija.
+Sistemsko testiranje (System testing): Proverava se kompletan sistem kroz realistične scenarije, od pregleda projekcije do izdavanja karte, uključujući odbijanje neispravnih i nedozvoljenih operacija.
 
-**Prihvatno testiranje (Acceptance testing):** Proverava se da li sistem ispunjava potrebe Centra kulture i definisane kriterijume prihvatanja. Predstavnici Centra kulture mogu učestvovati u proveri najvažnijih funkcionalnosti.
+Prihvatno testiranje (Acceptance testing): Proverava se da li sistem ispunjava potrebe Centra kulture i definisane kriterijume prihvatanja. Predstavnici Centra kulture mogu učestvovati u proveri najvažnijih funkcionalnosti.
 
 ## 7.3. Odgovornosti tokom testiranja
 
 | Uloga | Odgovornost |
-|---|---|
+| --- | --- |
 | Član tima zadužen za razvoj | Ispravka grešaka i jedinično testiranje svojih modula. |
 | Član tima zadužen za testiranje | Izvršavanje test slučajeva, evidentiranje rezultata i prijava grešaka. |
 | Član tima zadužen za dokumentaciju | Evidentiranje rezultata provera i ažuriranje specifikacije. |
@@ -622,30 +758,13 @@ Testiranje ima za cilj da potvrdi da sistem radi u skladu sa funkcionalnim i nef
 
 ## 7.4. Test okruženje
 
-Testiranje će se obavljati u posebnom test okruženju koje ne koristi stvarne podatke posetilaca niti stvarne transakcije.
+Testiranje će se obavljati u posebnom test okruženju koje ne koristi stvarne podatke posetilaca niti stvarne transakcije. Predviđeni podaci: test film „Primer filma“; projekcija 15.12.2026. u 20:00; sala „Velika sala“; kapacitet 60 mesta; cena karte 400 RSD; test posetilac Marko Marković; adresa marko.test@example.com; test nalozi operater.test i admin.test.
 
-Predviđeni podaci:
-
-- Test film: „Primer filma“.
-- Projekcija: 15.12.2026. u 20:00.
-- Sala: „Velika sala“.
-- Kapacitet: 60 mesta.
-- Cena karte: 400 RSD.
-- Test posetilac: Marko Marković.
-- Adresa: marko.test@example.com.
-- Test nalozi: operater.test i admin.test.
-
-Simulirani Servis za plaćanje vraća unapred definisane rezultate:
-
-- SUCCESS – transakcija uspešna.
-- DECLINED – transakcija odbijena.
-- TIMEOUT – servis nije odgovorio u predviđenom roku.
-
-Svi podaci su izmišljeni i ne vrši se stvarno plaćanje.
+Simulirani Servis za plaćanje vraća unapred definisane rezultate: SUCCESS – transakcija uspešna; DECLINED – transakcija odbijena; TIMEOUT – servis nije odgovorio u predviđenom roku. Svi podaci su izmišljeni i ne vrši se stvarno plaćanje.
 
 ## 7.5. Kriterijumi prihvatanja
 
-- Svih 14 funkcionalnih zahteva prolazi odgovarajuće provere.
+- Svi zahtevi prioriteta Must Have moraju proći provere; realizovani Should Have zahtevi takođe moraju ispuniti kriterijume prihvatanja.
 - Nije moguće izdati dve karte za isto mesto na istoj projekciji.
 - Broj slobodnih mesta pravilno se ažurira nakon svake prodaje.
 - Neuspešno plaćanje ne dovodi do izdavanja plaćene karte.
@@ -672,12 +791,12 @@ TEST-07 – Poslednje slobodno mesto i istovremena prodaja na dva kanala
 
 TEST-08 – Istek privremenog zaključavanja i ponovno oslobađanje mesta
 
-Prikazano je tačno osam test slučajeva: četiri uspešna, dva neispravna (odbijanja) i dva granična. Svaki test sadrži povezane zahteve, preduslove, ulazne podatke, korake izvršavanja i očekivani rezultat.
+U nastavku je prikazano osam osnovnih test slučajeva: četiri uspešna, dva neispravna (odbijanja) i dva granična. Svaki test sadrži povezane zahteve, preduslove, ulazne podatke, korake izvršavanja i očekivani rezultat.
 
 ### TEST-01 – Pregled projekcija i dostupnih mesta
 
 | Element | Opis |
-|---|---|
+| --- | --- |
 | Povezani zahtev (FR) | FR-01, FR-02, FR-07 |
 | Preduslovi | Administrator je kreirao film „Primer filma“ i aktivnu projekciju 15.12.2026. u 20:00. Kapacitet sale je 60 mesta; prodato je 43 karte i nema privremenih zaključavanja. |
 | Ulazni podaci | Film: Primer filma; datum: 15.12.2026; vreme: 20:00; kapacitet: 60; prodate karte: 43. |
@@ -687,7 +806,7 @@ Prikazano je tačno osam test slučajeva: četiri uspešna, dva neispravna (odbi
 ### TEST-02 – Uspešna onlajn kupovina bez korisničkog naloga
 
 | Element | Opis |
-|---|---|
+| --- | --- |
 | Povezani zahtev (FR) | FR-03, FR-06, FR-07, FR-08 |
 | Preduslovi | Projekcija je aktivna i ima najmanje dva slobodna mesta. Simulirani Servis za plaćanje vraća SUCCESS. Posetilac nije prijavljen i nema nalog. |
 | Ulazni podaci | Ime i prezime: Marko Marković; e-pošta: marko.test@example.com; broj karata: 2; cena jedne karte: 400 RSD; ukupno: 800 RSD. |
@@ -697,7 +816,7 @@ Prikazano je tačno osam test slučajeva: četiri uspešna, dva neispravna (odbi
 ### TEST-03 – Uspešno izdavanje karata na fizičkoj blagajni
 
 | Element | Opis |
-|---|---|
+| --- | --- |
 | Povezani zahtev (FR) | FR-09, FR-02, FR-07 |
 | Preduslovi | Operater ima aktivan nalog, prijavljen je u sistem i izabrana projekcija ima 10 slobodnih mesta. |
 | Ulazni podaci | Korisničko ime: operater.test; projekcija: Primer filma – 15.12.2026. u 20:00; broj karata: 5; početni broj slobodnih mesta: 10. |
@@ -707,7 +826,7 @@ Prikazano je tačno osam test slučajeva: četiri uspešna, dva neispravna (odbi
 ### TEST-04 – Kreiranje nove projekcije od strane Administratora
 
 | Element | Opis |
-|---|---|
+| --- | --- |
 | Povezani zahtev (FR) | FR-13, FR-01 |
 | Preduslovi | Administrator ima aktivan nalog i prijavljen je. U izabranom terminu ne postoji druga projekcija u istoj sali. |
 | Ulazni podaci | Film: Primer filma; datum: 16.12.2026; vreme: 18:00; sala: Velika sala; cena: 400 RSD. |
@@ -717,7 +836,7 @@ Prikazano je tačno osam test slučajeva: četiri uspešna, dva neispravna (odbi
 ### TEST-05 – Odbijanje pokušaja Operatera da kreira nalog zaposlenog
 
 | Element | Opis |
-|---|---|
+| --- | --- |
 | Povezani zahtev (FR) | FR-12, FR-14 |
 | Preduslovi | Operater ima aktivan nalog i prijavljen je. U sistemu postoji evidencija naloga. Operater nema administratorska ovlašćenja. |
 | Ulazni podaci | Prijavljeni korisnik: operater.test; pokušaj kreiranja naloga: novi.kolega; tražena uloga: Operater. |
@@ -727,7 +846,7 @@ Prikazano je tačno osam test slučajeva: četiri uspešna, dva neispravna (odbi
 ### TEST-06 – Odbijanje neuspešnog plaćanja
 
 | Element | Opis |
-|---|---|
+| --- | --- |
 | Povezani zahtev (FR) | FR-05, FR-06, FR-07 |
 | Preduslovi | Projekcija je aktivna i ima najmanje dva slobodna mesta. Simulirani Servis za plaćanje vraća DECLINED. Posetilac je uneo ispravne kontakt podatke. |
 | Ulazni podaci | Marko Marković; marko.test@example.com; dve karte; rezultat plaćanja DECLINED. |
@@ -737,7 +856,7 @@ Prikazano je tačno osam test slučajeva: četiri uspešna, dva neispravna (odbi
 ### TEST-07 – Poslednje slobodno mesto i istovremena prodaja na dva kanala
 
 | Element | Opis |
-|---|---|
+| --- | --- |
 | Povezani zahtev (FR) | FR-04, FR-05, FR-06, FR-09 |
 | Preduslovi | Projekcija je aktivna i postoji tačno jedno slobodno mesto. Posetilac je uneo ispravne podatke, Operater je prijavljen, a simulirani servis može vratiti DECLINED. |
 | Ulazni podaci | Početno slobodno mesto: 1; posetilac kupuje 1 kartu; Operater pokušava da izda 1 kartu; rezultat plaćanja posetioca: DECLINED. |
@@ -747,60 +866,92 @@ Prikazano je tačno osam test slučajeva: četiri uspešna, dva neispravna (odbi
 ### TEST-08 – Istek privremenog zaključavanja i ponovno oslobađanje mesta
 
 | Element | Opis |
-|---|---|
+| --- | --- |
 | Povezani zahtev (FR) | FR-02, FR-04, FR-05, FR-09 |
 | Preduslovi | Projekcija je aktivna i ima jedno slobodno mesto. Posetilac je započeo kupovinu. Servis za plaćanje ne potvrđuje transakciju. Trajanje zaključavanja podešeno je na 10 minuta. |
 | Ulazni podaci | Broj slobodnih mesta: 1; broj mesta u kupovini: 1; trajanje zaključavanja: 10 minuta; rezultat servisa: TIMEOUT. |
 | Koraci izvršavanja | 1. Posetilac bira poslednje slobodno mesto.<br>2. Potvrđuje nastavak na plaćanje.<br>3. Sistem privremeno zaključava mesto.<br>4. Simulirani servis ne vraća odgovor u predviđenom roku.<br>5. Proverava se da mesto nije dostupno drugim kupcima dok traje zaključavanje.<br>6. Po isteku deset minuta sistem automatski oslobađa mesto.<br>7. Operater otvara istu projekciju na blagajni.<br>8. Proverava broj slobodnih mesta i pokušava da izda kartu. |
 | Očekivani rezultat | Mesto je nedostupno tokom trajanja zaključavanja. Nakon isteka desetominutnog perioda automatski se oslobađa. Broj slobodnih mesta ponovo iznosi jedan i Operater može uspešno da izda kartu. |
 
+## 7.7. Dopunske provere funkcionalnih zahteva
+
+TEST-09 (FR-15): Film sa trajanjem 120 minuta može se sačuvati; unos trajanja 0 se odbija.
+
+TEST-10 (FR-16): Pretraga „primer“ prikazuje film „Primer filma“, a ne prikazuje film „Drugi film“.
+
+TEST-11 (FR-17): Izbor 15.12.2026. prikazuje projekcije tog dana, ali ne i projekcije 16.12.2026.
+
+TEST-12 (FR-18): Za tri karte po 400 RSD prikazuje se ukupno 1.200 RSD pre prelaska na plaćanje.
+
+TEST-13 (FR-19): Za 60 prodatih od 60 mesta prikazuje se oznaka „Rasprodato“ i dugme za kupovinu je onemogućeno.
+
+TEST-14 (FR-20): Po početku plaćanja prikazuje se 10:00, a nakon isteka prikazuje se obaveštenje o isteku.
+
+TEST-15 (FR-21): Nakon kupovine dve karte PDF sadrži obe jedinstvene oznake i QR kodove; pre plaćanja preuzimanje nije dostupno.
+
+TEST-16 (FR-22): Ponovno otvaranje prikaza za štampu iste karte ne menja broj prodatih mesta niti oznaku karte.
+
+TEST-17 (FR-23): Jedna onlajn i jedna blagajnička prodaja imaju različite oznake kanala, a druga sadrži identifikator operatera.
+
+TEST-18 (FR-24): Za pet karata po 400 RSD prikazuje se pet prodatih karata i 2.000 RSD.
+
+TEST-19 (FR-25): Za dve onlajn i tri blagajničke karte istog dana prikazuje se ukupno pet, sa odgovarajućim podzbirovima.
+
+TEST-20 (FR-26): Operater A vidi svoju prodaju, ali ne i prodaju operatera B.
+
+TEST-21 (FR-27): Ponovno slanje zadržava iste oznake karata i ne povećava broj prodatih mesta.
+
+TEST-22 (FR-28): Za projekciju u 20:00 novi pokušaj kupovine u 20:01 se odbija na oba kanala.
+
+TEST-23 (FR-29): Nakon izmene naziva filma evidentira se nalog administratora, vreme i identifikator filma.
+
 # 8. NEFUNKCIONALNI ZAHTEVI
 
-### NFR-01 – Bezbednost korisničkih naloga
+## NFR-01 – Bezbednost korisničkih naloga
 
-**Oblast:** Bezbednost.
+**Prioritet:** Must Have.
 
-Sistem mora zaštititi naloge Operatera i Administratora. Lozinke se čuvaju u zaštićenom obliku, a pristup administrativnim funkcijama ograničen je na ovlašćene korisnike.
+Oblast: Bezbednost. Aplikacija mora zaštititi naloge Operatera i Administratora. Lozinke se čuvaju u zaštićenom obliku, a pristup administrativnim funkcijama ograničen je na ovlašćene korisnike.
 
 **Merljiv uslov:** Nijedna lozinka nije sačuvana u običnom tekstu; svaki zahtev za zaštićenu funkcionalnost proverava ulogu; nakon odjave zaštićene stranice nisu dostupne.
 
 **Način provere:** Pregled načina čuvanja lozinki, pokušaj pristupa administratorskim funkcijama sa nalogom Operatera i pokušaj pristupa nakon odjave.
 
-### NFR-02 – Brzina odziva sistema
+## NFR-02 – Brzina odziva aplikacije
 
-**Oblast:** Performanse.
+**Prioritet:** Must Have.
 
-Sistem treba brzo da učitava javne stranice i prikazuje filmove, projekcije i slobodna mesta.
+Oblast: Performanse. Aplikacija treba brzo da učitava javne stranice i prikazuje filmove, projekcije i slobodna mesta.
 
 **Merljiv uslov:** Najmanje 95% zahteva za prikaz liste filmova i projekcija obrađeno je za najviše 2 sekunde; ažuriranje slobodnih mesta nakon prodaje završeno je za najviše 2 sekunde u test okruženju.
 
 **Način provere:** Izvršavanje najmanje 100 ponovljenih zahteva i merenje vremena odziva.
 
-### NFR-03 – Pouzdanost evidencije i konkurentnost prodaje
+## NFR-03 – Pouzdanost evidencije i konkurentnost prodaje
 
-**Oblast:** Pouzdanost.
+**Prioritet:** Must Have.
 
-Sistem mora očuvati tačnost centralizovane evidencije i sprečiti istovremeno izdavanje dve karte za isto mesto.
+Oblast: Pouzdanost. Aplikacija mora očuvati tačnost centralizovane evidencije i sprečiti istovremeno izdavanje dve karte za isto mesto.
 
 **Merljiv uslov:** U 100 simulacija istovremenog zahteva za poslednje mesto najviše jedan zahtev može biti prihvaćen; evidencija ne sme prekoračiti kapacitet; neuspešna transakcija oslobađa mesta najkasnije 5 sekundi nakon potvrde odbijanja.
 
 **Način provere:** Automatizovano pokretanje konkurentnih zahteva iz onlajn kupovine i blagajne i provera evidencije.
 
-### NFR-04 – Upotrebljivost korisničkog interfejsa
+## NFR-04 – Upotrebljivost korisničkog interfejsa
 
-**Oblast:** Upotrebljivost.
+**Prioritet:** Should Have.
 
-Interfejs mora biti jednostavan i razumljiv Posetiocima i zaposlenima.
+Oblast: Upotrebljivost. Interfejs mora biti jednostavan i razumljiv Posetiocima i zaposlenima.
 
 **Merljiv uslov:** Najmanje 4 od 5 test korisnika završava probnu onlajn kupovinu bez pomoći; Operater završava standardno izdavanje u najviše 60 sekundi, bez vremena čekanja na spoljni servis.
 
 **Način provere:** Testiranje sa najmanje pet korisnika, merenje vremena i evidentiranje poteškoća.
 
-### NFR-05 – Održavanje i kompatibilnost
+## NFR-05 – Održavanje i kompatibilnost
 
-**Oblast:** Održavanje i kompatibilnost.
+**Prioritet:** Should Have.
 
-Sistem treba da omogući održavanje i rad u savremenim internet pregledačima.
+Oblast: Održavanje i kompatibilnost. Aplikacija treba da omogući održavanje i rad u savremenim internet pregledačima.
 
 **Merljiv uslov:** Javni deo i blagajna funkcionalni su u poslednje dve stabilne verzije Chrome, Firefox i Edge pregledača; rezervna kopija baze do 100 MB može se napraviti i vratiti u roku od 10 minuta.
 
@@ -812,7 +963,7 @@ Za pravilno korišćenje, administriranje i održavanje sistema potrebno je prip
 
 ## 9.1. Spisak potrebne dokumentacije
 
-### Korisnička uputstva
+Korisnička uputstva:
 
 - Pregled filmova i projekcija.
 - Onlajn kupovina karata bez korisničkog naloga.
@@ -823,7 +974,7 @@ Za pravilno korišćenje, administriranje i održavanje sistema potrebno je prip
 - Izdavanje karata na fizičkoj blagajni.
 - Provera dostupnosti mesta.
 
-### Administratorska uputstva
+Administratorska uputstva:
 
 - Prijava i odjava Administratora.
 - Kreiranje i uređivanje filmova.
@@ -835,7 +986,7 @@ Za pravilno korišćenje, administriranje i održavanje sistema potrebno je prip
 - Pregled evidencije prodaje i aktivnosti zaposlenih.
 - Pravljenje rezervnih kopija podataka.
 
-### Razvojna i tehnička dokumentacija
+Razvojna i tehnička dokumentacija:
 
 - Arhitektura sistema.
 - Struktura baze podataka.
@@ -847,11 +998,10 @@ Za pravilno korišćenje, administriranje i održavanje sistema potrebno je prip
 - Test slučajevi i rezultati testiranja.
 - Otklanjanje najčešćih grešaka.
 - Pravljenje i vraćanje rezervnih kopija.
+
 ## 9.2. Nacrt korisničkog uputstva – Izdavanje karata na fizičkoj blagajni
 
-**Naziv dokumenta:** Uputstvo za Operatera – Izdavanje karata na fizičkoj blagajni.
-
-**Namena:** Uputstvo je namenjeno zaposlenima Centra kulture koji prodaju bioskopske karte na blagajni.
+Naziv dokumenta: Uputstvo za Operatera – Izdavanje karata na fizičkoj blagajni. Namena: Uputstvo je namenjeno zaposlenima Centra kulture koji prodaju bioskopske karte na blagajni.
 
 ### Korak 1 – Prijava u sistem
 
@@ -873,13 +1023,11 @@ Operater unosi broj karata i bira „Potvrdi izdavanje“. Sistem ponovo provera
 
 Ako je izdavanje uspešno, sistem evidentira prodaju pod nalogom prijavljenog Operatera i generiše karte sa jedinstvenim oznakama i QR kodovima. Operater predaje potvrdu ili odštampane karte u skladu sa pravilima Centra kulture.
 
-**Važno:** Operater ne sme deliti korisničko ime i lozinku sa drugim zaposlenima. Po završetku rada potrebno je izvršiti odjavu sa sistema.
+Važno: Operater ne sme deliti korisničko ime i lozinku sa drugim zaposlenima. Po završetku rada potrebno je izvršiti odjavu sa sistema.
 
 ## 9.3. Nacrt uputstva za instalaciju i održavanje sistema
 
-**Naziv dokumenta:** Tehničko uputstvo za instalaciju i održavanje sistema za rad sa bioskopskim kartama.
-
-**Namena:** Dokument je namenjen članovima razvojnog tima i administratorima odgovornim za instalaciju, konfiguraciju i održavanje sistema.
+Naziv dokumenta: Tehničko uputstvo za instalaciju i održavanje sistema za rad sa bioskopskim kartama. Namena: Dokument je namenjen članovima razvojnog tima i administratorima odgovornim za instalaciju, konfiguraciju i održavanje sistema.
 
 ### 1. Preduslovi za instalaciju
 
@@ -919,11 +1067,11 @@ Ovo poglavlje definiše organizaciju projektnog tima, podelu poslova, etape razv
 ## 10.1. Organizacija projektnog tima
 
 | Član tima | Ime i prezime | Zaduženja |
-|---|---|---|
-| Član 1 | | Koordinacija projekta, analiza zahteva, organizacija rada i kontrola dokumentacije. |
-| Član 2 | | Projektovanje sistema, baza podataka i razvoj administrativnog modula. |
-| Član 3 | | Razvoj javnog dela sistema, onlajn kupovine i modula za plaćanje. |
-| Član 4 | | Razvoj modula za blagajnu, testiranje, kontrola kvaliteta i korisnička uputstva. |
+| --- | --- | --- |
+| Član 1 |  | Koordinacija projekta, analiza zahteva, organizacija rada i kontrola dokumentacije. |
+| Član 2 |  | Projektovanje sistema, baza podataka i razvoj administrativnog modula. |
+| Član 3 |  | Razvoj javnog dela sistema, onlajn kupovine i modula za plaćanje. |
+| Član 4 |  | Razvoj modula za blagajnu, testiranje, kontrola kvaliteta i korisnička uputstva. |
 
 Svi članovi tima učestvuju u međusobnoj proveri rada i završnom testiranju sistema.
 
@@ -931,39 +1079,37 @@ Svi članovi tima učestvuju u međusobnoj proveri rada i završnom testiranju s
 
 ### Etapa 1 – Analiza i prikupljanje zahteva
 
-**Aktivnosti:** Analiza dokumenta; priprema pitanja za sastanak; prikupljanje odgovora; provera pretpostavki; konačno definisanje funkcionalnih i nefunkcionalnih zahteva.
+Aktivnosti: Analiza dokumenta; priprema pitanja za sastanak; prikupljanje odgovora; provera pretpostavki; konačno definisanje funkcionalnih i nefunkcionalnih zahteva.
 
-**Odgovorni:** Član 1 i svi članovi tima.
+Odgovorni: Član 1 i svi članovi tima.
 
 ### Etapa 2 – Projektovanje sistema
 
-**Aktivnosti:** Izrada UML modela; definisanje arhitekture; projektovanje baze podataka; definisanje odnosa između korisničkih uloga, projekcija, mesta i karata; definisanje komunikacije sa Servisom za plaćanje.
+Aktivnosti: Izrada UML modela; definisanje arhitekture; projektovanje baze podataka; definisanje odnosa između korisničkih uloga, projekcija, mesta i karata; definisanje komunikacije sa Servisom za plaćanje.
 
-**Odgovorni:** Član 1 i Član 2.
+Odgovorni: Član 1 i Član 2.
 
 ### Etapa 3 – Razvoj sistema
 
-**Aktivnosti:** Izrada javnog dela, pregleda filmova i projekcija, onlajn kupovine, upravljanja mestima, blagajne, administrativnog modula, elektronskih karata i povezivanje sa simuliranim servisom plaćanja.
+Aktivnosti: Izrada javnog dela, pregleda filmova i projekcija, onlajn kupovine, upravljanja mestima, blagajne, administrativnog modula, elektronskih karata i povezivanje sa simuliranim servisom plaćanja.
 
-**Odgovorni:** Članovi 2, 3 i 4.
+Odgovorni: Članovi 2, 3 i 4.
 
 ### Etapa 4 – Testiranje i ispravke
 
-**Aktivnosti:** Jedinično, integraciono i sistemsko testiranje; izvršavanje TEST-01 do TEST-08; evidentiranje i otklanjanje grešaka; provera nefunkcionalnih zahteva.
+Aktivnosti: Jedinično, integraciono i sistemsko testiranje; izvršavanje TEST-01 do TEST-23; evidentiranje i otklanjanje grešaka; provera nefunkcionalnih zahteva.
 
-**Odgovorni:** Član 4 i svi članovi tima.
+Odgovorni: Član 4 i svi članovi tima.
 
 ### Etapa 5 – Dokumentacija i završna prezentacija
 
-**Aktivnosti:** Korisnička i administratorska uputstva; dopuna tehničke dokumentacije; provera specifikacije; priprema demonstracije i završna prezentacija.
+Aktivnosti: Korisnička i administratorska uputstva; dopuna tehničke dokumentacije; provera specifikacije; priprema demonstracije i završna prezentacija.
 
-**Odgovorni:** Član 1 i svi članovi tima.
+Odgovorni: Član 1 i svi članovi tima.
 
 ## 10.3. MoSCoW prioritizacija
 
-### MUST HAVE – Obavezne funkcionalnosti
-
-Bez njih prva verzija ne može ispuniti osnovnu namenu:
+MUST HAVE – Obavezne funkcionalnosti. Bez njih prva verzija ne može ispuniti osnovnu namenu:
 
 - FR-01 – Prikaz dostupnih filmova i projekcija.
 - FR-02 – Prikaz preostalih mesta.
@@ -979,20 +1125,26 @@ Bez njih prva verzija ne može ispuniti osnovnu namenu:
 - FR-12 – Provera korisničkih ovlašćenja.
 - FR-13 – Kreiranje i upravljanje rasporedom projekcija.
 - FR-14 – Upravljanje nalozima zaposlenih.
+- FR-15 – Upravljanje podacima o filmovima.
+- FR-18 – Pregled ukupne cene pre plaćanja.
+- FR-23 – Evidencija kanala prodaje.
+- FR-28 – Zatvaranje prodaje za započete projekcije.
 
-### SHOULD HAVE – Poželjne funkcionalnosti
+SHOULD HAVE – Poželjne funkcionalnosti koje nisu neophodne za osnovni rad, ali unapređuju upotrebljivost:
 
-Poželjne funkcionalnosti koje nisu neophodne za osnovni rad, ali unapređuju upotrebljivost:
+- FR-16 – Pretraga filmova po nazivu.
+- FR-17 – Filtriranje projekcija po datumu.
+- FR-19 – Označavanje rasprodatih projekcija.
+- FR-20 – Prikaz preostalog vremena za plaćanje.
+- FR-21 – Preuzimanje elektronske karte.
+- FR-22 – Štampanje karata na blagajni.
+- FR-24 – Pregled prodaje po projekciji.
+- FR-25 – Dnevni pregled prodaje.
+- FR-26 – Pregled sopstvenih prodaja.
+- FR-27 – Ponovno slanje elektronskih karata.
+- FR-29 – Evidencija administrativnih izmena.
 
-- Napredniji pregled evidencije prodaje po projekciji.
-- Filtriranje projekcija prema datumu i filmu.
-- Pregled istorije aktivnosti zaposlenih sa dodatnim kriterijumima pretrage.
-- Pregled statusa slanja elektronskih karata.
-- Jednostavan dnevni pregled ukupnog broja prodatih karata.
-
-### COULD HAVE – Dodatne funkcionalnosti
-
-Dodatne funkcionalnosti koje se mogu realizovati ako ostane dovoljno vremena i resursa:
+COULD HAVE – Dodatne funkcionalnosti koje se mogu realizovati ako ostane dovoljno vremena i resursa:
 
 - Dodatna vizuelna prilagođavanja korisničkog interfejsa.
 - Naprednija pretraga filmova.
@@ -1003,44 +1155,33 @@ Dodatne funkcionalnosti koje se mogu realizovati ako ostane dovoljno vremena i r
 
 Sledeće stavke su izričito van obima prve verzije i neće se razvijati u okviru trenutnog projektnog zadatka:
 
-- **Rezervacije bez plaćanja** – neće biti dugotrajnog čuvanja mesta bez završetka procesa kupovine i plaćanja.
-- **Posebna mobilna aplikacija** – neće se razvijati posebna Android ili iOS aplikacija; sistem se koristi putem internet pregledača.
-- **Program članstva i nagrađivanja** – neće postojati bodovi, nagrade niti program lojalnosti.
-- **Automatska kontrola ulaska posebnim skenerima** – neće se povezivati fizički uređaji za automatsko očitavanje QR kodova.
-- **Napredni finansijski izveštaji** – neće se razvijati kompleksna finansijska analitika i računovodstveni izveštaji.
-- **Više Servisa za plaćanje** – prva verzija neće podržavati više različitih pružalaca platnih usluga.
-- **Personalizovane preporuke filmova** – neće se analizirati prethodne kupovine radi preporučivanja sadržaja.
-- **Automatski povraćaj novca** – neće se razvijati automatizovana obrada povraćaja novca.
-- **Sistem popusta i promotivnih kodova** – neće postojati kuponi i složena pravila popusta.
-- **Izbor konkretnog reda i sedišta** – uslovno isključeno: ako Centar kulture potvrdi da numeracija nije potrebna, sistem vodi samo ukupan broj slobodnih mesta; ako se potvrdi potreba za numerisanim sedištima, odluka se menja i zahtev se dodatno razrađuje.
-- **Korisnički nalozi za Posetioce** – Posetioci kupuju bez registracije i prijavljivanja.
+- Onlajn rezervacija sa naknadnim plaćanjem na blagajni nije predviđena. Privremeno zaključavanje važi isključivo tokom onlajn plaćanja.
+- Posebna mobilna aplikacija – neće se razvijati posebna Android ili iOS aplikacija; sistem se koristi putem internet pregledača.
+- Program članstva i nagrađivanja – neće postojati bodovi, nagrade niti program lojalnosti.
+- Automatska kontrola ulaska posebnim skenerima – neće se povezivati fizički uređaji za automatsko očitavanje QR kodova.
+- Napredni finansijski izveštaji – neće se razvijati kompleksna finansijska analitika i računovodstveni izveštaji.
+- Više Servisa za plaćanje – prva verzija neće podržavati više različitih pružalaca platnih usluga.
+- Personalizovane preporuke filmova – neće se analizirati prethodne kupovine radi preporučivanja sadržaja.
+- Automatski povraćaj novca – neće se razvijati automatizovana obrada povraćaja novca.
+- Sistem popusta i promotivnih kodova – neće postojati kuponi i složena pravila popusta.
+- Izbor konkretnog reda i sedišta – uslovno isključeno: ako Centar kulture potvrdi da numeracija nije potrebna, sistem vodi samo ukupan broj slobodnih mesta; ako se potvrdi potreba za numerisanim sedištima, odluka se menja i zahtev se dodatno razrađuje.
+- Korisnički nalozi za Posetioce – Posetioci kupuju bez registracije i prijavljivanja.
 
 Navedene funkcionalnosti mogu biti razmotrene u budućim verzijama sistema, ali nisu deo obima prve verzije.
 
 ## 10.5. Praćenje realizacije projekta
 
-Za svaki zadatak evidentiraju se naziv zadatka, odgovorni član tima, planirani datum početka i završetka, trenutni status i napomena o problemima.
+Za svaki zadatak evidentiraju se naziv zadatka, odgovorni član tima, planirani datum početka i završetka, trenutni status i napomena o problemima. Status može biti: Nije započeto, U toku, Završeno ili Potrebna dorada. Projektni tim redovno proverava napredak i prilagođava raspodelu poslova u slučaju kašnjenja ili promene obima projekta.
 
-Status može biti:
+# DODATAK A – PRIPREMA ZA SASTANAK SA CENTROM KULTURE
 
-- Nije započeto.
-- U toku.
-- Završeno.
-- Potrebna dorada.
-
-Projektni tim redovno proverava napredak i prilagođava raspodelu poslova u slučaju kašnjenja ili promene obima projekta.
-
-# PRIPREMA ZA SASTANAK SA CENTROM KULTURE
-
-**Datum sastanka:** 11.12.2026.
-
-**Tema:** Prikupljanje informacija o trenutnom načinu rada Centra kulture i potvrđivanje poslovnih pravila za sistem za rad sa bioskopskim kartama.
-
-**Učesnici:** Predstavnici uprave Centra kulture, zaposleni na blagajni i predstavnici projektnog tima.
+Datum sastanka: 11.12.2026.
+Tema: Prikupljanje informacija o trenutnom načinu rada Centra kulture i potvrđivanje poslovnih pravila za sistem za rad sa bioskopskim kartama.
+Učesnici: predstavnici uprave Centra kulture, zaposleni na blagajni i predstavnici projektnog tima.
 
 ## A.1. Cilj sastanka
 
-Cilj sastanka je da projektni tim dobije precizne informacije o organizaciji bioskopskih projekcija i prodaji karata. Odgovori će se koristiti za potvrđivanje ili izmenu pretpostavki iz poglavlja 6, dopunu zahteva FR-01 do FR-14, preciziranje pravila prodaje i naplate, definisanje provere karata, dopunu test slučajeva i izradu UML modela.
+Cilj sastanka je da projektni tim dobije precizne informacije o organizaciji bioskopskih projekcija i prodaji karata. Odgovori će se koristiti za potvrđivanje ili izmenu pretpostavki iz poglavlja 6, dopunu zahteva FR-01 do FR-29, preciziranje pravila prodaje i naplate, definisanje provere karata, dopunu test slučajeva i izradu UML modela.
 
 ## A.2. Pitanja za zaposlene i upravu Centra kulture
 
