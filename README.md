@@ -13,7 +13,7 @@ Timski projektni zadatak iz predmeta **Razvoj softverskih proizvoda (RSP)** — 
 * **Datum:** Decembar 2026.
 
 ## Sadržaj repozitorijuma
-* 📄 **[Specifikacija.md](./docs/Specifikacija.md)** — Kompletna specifikacija sistema u 10 poglavlja (Uvod, Opis problema, Kategorije korisnika, Opis proizvoda sa skicama ekrana, Funkcionalni i nefunkcionalni zahtevi, Plan testiranja, Dodatna dokumentacija i Plan rada).
+* 📄 **[Specifikacija](./docs/Specifikacija.md)** — Kompletna specifikacija sistema u 10 poglavlja (Uvod, Opis problema, Kategorije korisnika, Opis proizvoda sa skicama ekrana, Funkcionalni i nefunkcionalni zahtevi, Plan testiranja, Dodatna dokumentacija i Plan rada).
 * 🔄 **[Scenariji_i_Matrica.md](./Scenariji_i_Matrica.md)** — Detaljni scenariji upotrebe (onlajn kupovina i rad na blagajni), matrica sledljivosti i pitanja za sastanak sa Centrom kulture.
 * 📊 **[UML_Dijagrami/](./UML_Dijagrami/)** — Izvorni fajlovi i izvezene slike za svih 9 UML dijagrama sistema (Klasa, Objekata, Paketa, Komponenti, Raspoređivanja, Slučajeva upotrebe, Aktivnosti, Sekvence i Stanja).
 
