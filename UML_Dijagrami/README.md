@@ -53,8 +53,14 @@ U nastavku se nalazi pregled svih 9 UML dijagrama sistema sa kratkim objašnjenj
 - **Opis:** Dijagram prikazuje proces onlajn kupovine bioskopskih karata, od izbora filma i termina projekcije do slanja i preuzimanja elektronskih karata. Prikazane su aktivnosti posetioca, platforme i servisa za plaćanje. Dijagram obuhvata proveru slobodnih mesta, privremeno zaključavanje mesta (10 minuta), uspešno i neuspešno plaćanje, kao i oslobađanje mesta u slučaju neuspešne kupovine.
 
 ![Dijagram aktivnosti](./aktivnosti/aktivnosti.drawio.png)
-## 8. Dijagram sekvence
-* **Status:** *(U izradi)*
+## 8. Dijagram sekvence (Sequence Diagram)
+
+- **Status:** Završeno
+- **Izvorni model za uređivanje (Draw.io):** [`sekvence/sekvenca.drawio.svg`](./sekvence/sekvenca.drawio.svg)
+- **Slika:** `sekvence/sekvenca.drawio.png`
+- **Opis:** Dijagram prikazuje redosled razmene poruka između posetioca, platforme, evidencije mesta i servisa za plaćanje tokom onlajn kupovine bioskopskih karata. Obuhvata pregled repertoara, izbor projekcije, proveru i privremeno zaključavanje slobodnih mesta, prikaz ukupne cene i potvrdu kupovine. Nakon uspešnog plaćanja evidentira se prodaja i generišu se elektronske karte koje se dostavljaju posetiocu.
+
+![Dijagram sekvence](./sekvence/sekvenca.drawio.png)
 
 ## 9. Dijagram stanja
 * **Status:** *(U izradi)*
