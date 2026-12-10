@@ -43,8 +43,16 @@ U nastavku se nalazi pregled svih 9 UML dijagrama sistema sa kratkim objašnjenj
 ## 6. Dijagram raspoređivanja (Deployment)
 * **Status:** *(U izradi)*
 
-## 7. Dijagram aktivnosti
-* **Status:** *(U izradi)*
+---
+
+## 7. Dijagram aktivnosti (Activity Diagram)
+
+- **Status:** Zavrseno
+- **Izvorni model za uredjivanje (Draw.io):** [`aktivnosti/Aktivnosti.drawio.svg`](./aktivnosti/Aktivnosti.drawio.svg)
+- **Slika:** `aktivnosti/aktivnosti.drawio.png`
+- **Opis:** Dijagram prikazuje proces onlajn kupovine bioskopskih karata, od izbora filma i termina projekcije do preuzimanja elektronskih karata. Prikazane su aktivnosti posetioca, platforme i servisa za placanje. Dijagram obuhvata proveru slobodnih mesta, privremeno zauzimanje mesta, uspesno i neuspesno placanje, kao i oslobadjanje mesta u slucaju neuspesne kupovine.
+
+![Dijagram aktivnosti](aktivnosti/aktivnosti.drawio%20%281%29.png)
 
 ## 8. Dijagram sekvence
 * **Status:** *(U izradi)*
