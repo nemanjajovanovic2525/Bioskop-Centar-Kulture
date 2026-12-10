@@ -1,6 +1,7 @@
 # UML Modeli — Sistem za rad sa bioskopskim kartama
 
-* **Izvorni model za uređivanje (Draw.io):** [`Bioskop_UML_Modeli.drawio`](./Bioskop_UML_Modeli.drawio.svg)
+
+
 
 U nastavku se nalazi pregled svih 9 UML dijagrama sistema sa kratkim objašnjenjima i povezanim zahtevima.
 
@@ -18,6 +19,7 @@ U nastavku se nalazi pregled svih 9 UML dijagrama sistema sa kratkim objašnjenj
 ## 2. Dijagram klasa
 - **Status:** Završeno
 - **Slika:** `klasni/Klasni.jpg`
+- - **Izvorni model za uređivanje (StarUML):** [`Klasni/Klasni.mdj`](./Klasni/Klasni.mdj)
 - **Opis:** Dijagram prikazuje statičku strukturu sistema za rad sa bioskopskim kartama kroz ključne klase (`Film`, `Sala`, `Projekcija`, `Mesto`, `ZakljucavanjeMesta`, `Karta`, `Prodaja`, `Placanje`, `Podatci Kupca`, `Operater`, `Administartor` i `NaloziZaposlenih`), njihove atribute, metode i međusobne relacije (asocijacije, kompozicije i kardinalnosti) neophodne za upravljanje repertoarom, rezervacijom sedišta i evidencijom prodaje karata.
 
 ![Dijagram klasa](./Klasni/Klasni.png)
