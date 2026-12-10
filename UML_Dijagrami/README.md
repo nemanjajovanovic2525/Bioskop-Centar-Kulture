@@ -35,11 +35,20 @@ U nastavku se nalazi pregled svih 9 UML dijagrama sistema sa kratkim objašnjenj
 
 ![Dijagram objekata](./Objektni/Objektni.png)
 
-## 4. Dijagram paketa
-* **Status:** *(U izradi)*
+## 4. Dijagram paketa (Package Diagram)
 
-## 5. Dijagram komponenti
-* **Status:** *(U izradi)*
+- **Status:** Završeno
+- **Izvorni model za uređivanje (Draw.io):** [`paketi/Paketi.drawio`](./packet/packet.drawio)
+- **Slika:** `packet/packet.drawio.png`
+- **Opis:** Dijagram prikazuje logičku organizaciju sistema za rad sa bioskopskim kartama kroz glavne pakete i njihove međusobne zavisnosti. Sistem je organizovan u pakete Autentifikacija i nalozi, Korisnički interfejs, Poslovna logika i Podaci. Paket Poslovna logika obuhvata funkcionalnosti onlajn kupovine, upravljanja mestima, evidencije prodaje, elektronskih karata i plaćanja, dok je paket Podaci organizovan kroz podpakete Mesta, Katalog, Karte i Prodaja i plaćanje. Prikazane su zavisnosti između paketa, povezanost poslovne logike sa slojem podataka, kao i integracija sa eksternim servisima za plaćanje i elektronsku poštu. Dijagram omogućava pregled modularne organizacije sistema i načina na koji su njegove funkcionalnosti grupisane.
+
+- 
+## 5. Dijagram komponenti (Component Diagram)
+
+- **Status:** Završeno
+- **Izvorni model za uređivanje (Draw.io):** [`komponente/Komponente.drawio`](./component/component.drawio)
+- **Slika:** `component/component.png`
+- **Opis:** Dijagram prikazuje komponentnu arhitekturu sistema za rad sa bioskopskim kartama, odnosno raspodelu sistema na međusobno povezane softverske komponente. Prikazane su tri glavne korisničke uloge (Posetilac, Operater i Administrator), koje pristupaju odgovarajućim delovima sistema: Javnom delu sistema, Modulu za rad na blagajni i Administrativnom modulu. Poslovne funkcionalnosti realizovane su kroz komponente za onlajn kupovinu, autentifikaciju i ovlašćenja, elektronske karte, upravljanje mestima i evidenciju prodaje. Komponente međusobno komuniciraju i koriste Centralnu bazu podataka za čuvanje i pristup podacima, dok su za obradu transakcija i slanje elektronskih karata povezane sa eksternim servisom za plaćanje i servisom za elektronsku poštu. Dijagram prikazuje međusobne zavisnosti komponenti i njihovu ulogu u realizaciji funkcionalnosti celokupnog sistema.
 
 ## 6. Dijagram raspoređivanja (Deployment)
 * **Status:** *Završeno*
