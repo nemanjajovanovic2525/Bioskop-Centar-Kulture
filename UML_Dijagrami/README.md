@@ -17,11 +17,11 @@ U nastavku se nalazi pregled svih 9 UML dijagrama sistema sa kratkim objašnjenj
 
 ## 2. Dijagram klasa
 - **Status:** Završeno
-- **Izvorni model za uređivanje (StarUML):** [`klasni/Klasni.mdj`](./klasni/Klasni.mdj)
+- **Izvorni model za uređivanje (StarUML):** [`Klasni/Klasni.mdj`](./klasni/Klasni.mdj)
 - **Slika:** `klasni/Klasni.jpg`
 - **Opis:** Dijagram prikazuje statičku strukturu sistema za rad sa bioskopskim kartama kroz ključne klase (`Film`, `Sala`, `Projekcija`, `Mesto`, `ZakljucavanjeMesta`, `Karta`, `Prodaja`, `Placanje`, `Podatci Kupca`, `Operater`, `Administartor` i `NaloziZaposlenih`), njihove atribute, metode i međusobne relacije (asocijacije, kompozicije i kardinalnosti) neophodne za upravljanje repertoarom, rezervacijom sedišta i evidencijom prodaje karata.
 
-![Dijagram klasa](./klasni/Klasni.jpg)
+![Dijagram klasa](./Klasni/Klasni.jpg)
 
 ---
 
