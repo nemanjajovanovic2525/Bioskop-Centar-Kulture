@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="Electron">
+  <diagram name="Page-1" id="V6AKVMpdUYrKAsgR9-HK">
+    <mxGraphModel dx="3081" dy="1598" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="CDRnLE8OlUa6qEqVpqR6-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dcebf5;strokeColor=#1f4e78;strokeWidth=2;fontSize=11;fontColor=#0f2436;align=center;verticalAlign=top;spacingTop=6;spacingLeft=8;spacingRight=8;spacingBottom=8;" value="&amp;laquo;device&amp;raquo;&lt;br&gt;&lt;b&gt;Korisnički uređaj posetioca (PC / Mobilni telefon)&lt;/b&gt;&lt;br&gt;&lt;font style=&#39;font-size:10px&#39;&gt;[Pristup bez korisničkog naloga]&lt;/font&gt;" vertex="1">
+          <mxGeometry height="185" width="310" x="-720" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="CDRnLE8OlUa6qEqVpqR6-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f0f7fc;strokeColor=#4a779c;strokeWidth=1.2;dashed=1;fontSize=10;fontColor=#183247;align=center;verticalAlign=top;spacingTop=4;spacingLeft=6;spacingRight=6;spacingBottom=6;" value="&amp;laquo;execution environment&amp;raquo;&lt;br&gt;&lt;b&gt;Web čitač (Web Browser)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="105" width="280" x="-705" y="175" as="geometry" />
+        </mxCell>
+        <mxCell id="CDRnLE8OlUa6qEqVpqR6-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#2b4c65;strokeWidth=1.2;fontSize=10;fontColor=#112233;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;spacingTop=3;spacingBottom=3;" value="&amp;laquo;artifact&amp;raquo; &lt;b&gt;JavniWebKlijent.html&lt;/b&gt;&lt;br&gt;(Pregled projekcija i onlajn kupovina)" vertex="1">
+          <mxGeometry height="44" width="254" x="-692" y="225" as="geometry" />
+        </mxCell>
+        <mxCell id="CDRnLE8OlUa6qEqVpqR6-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dcebf5;strokeColor=#1f4e78;strokeWidth=2;fontSize=11;fontColor=#0f2436;align=center;verticalAlign=top;spacingTop=6;spacingLeft=8;spacingRight=8;spacingBottom=8;" value="&amp;laquo;device&amp;raquo;&lt;br&gt;&lt;b&gt;Administratorski računar (Administrator)&lt;/b&gt;&lt;br&gt;&lt;font style=&#39;font-size:10px&#39;&gt;[Obavezna prijava zaposlenih]&lt;/font&gt;" vertex="1">
+          <mxGeometry height="185" width="310" x="-110" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="CDRnLE8OlUa6qEqVpqR6-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f0f7fc;strokeColor=#4a779c;strokeWidth=1.2;dashed=1;fontSize=10;fontColor=#183247;align=center;verticalAlign=top;spacingTop=4;spacingLeft=6;spacingRight=6;spacingBottom=6;" value="&amp;laquo;execution environment&amp;raquo;&lt;br&gt;&lt;b&gt;Web čitač (Web Browser)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="105" width="280" x="-100" y="175" as="geometry" />
+        </mxCell>
+        <mxCell id="CDRnLE8OlUa6qEqVpqR6-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#2b4c65;strokeWidth=1.2;fontSize=10;fontColor=#112233;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;spacingTop=3;spacingBottom=3;" value="&amp;laquo;artifact&amp;raquo; &lt;b&gt;AdminKlijent.html&lt;/b&gt;&lt;br&gt;(Upravljanje repertoarom, projekcijama i nalozima)" vertex="1">
+          <mxGeometry height="44" width="254" x="-87" y="225" as="geometry" />
+        </mxCell>
+        <mxCell id="CDRnLE8OlUa6qEqVpqR6-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dcebf5;strokeColor=#1f4e78;strokeWidth=2;fontSize=11;fontColor=#0f2436;align=center;verticalAlign=top;spacingTop=6;spacingLeft=8;spacingRight=8;spacingBottom=8;" value="&amp;laquo;device&amp;raquo;&lt;br&gt;&lt;b&gt;Računar na blagajni (Operater)&lt;/b&gt;&lt;br&gt;&lt;font style=&#39;font-size:10px&#39;&gt;[Obavezna prijava zaposlenih]&lt;/font&gt;" vertex="1">
+          <mxGeometry height="185" width="350" x="420" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="CDRnLE8OlUa6qEqVpqR6-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f0f7fc;strokeColor=#4a779c;strokeWidth=1.2;dashed=1;fontSize=10;fontColor=#183247;align=center;verticalAlign=top;spacingTop=4;spacingLeft=6;spacingRight=6;spacingBottom=6;" value="&amp;laquo;execution environment&amp;raquo;&lt;br&gt;&lt;b&gt;Web čitač (Web Browser)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="105" width="320" x="445" y="175" as="geometry" />
+        </mxCell>
+        <mxCell id="CDRnLE8OlUa6qEqVpqR6-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#2b4c65;strokeWidth=1.2;fontSize=10;fontColor=#112233;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;spacingTop=3;spacingBottom=3;" value="&amp;laquo;artifact&amp;raquo; &lt;b&gt;BlagajnaKlijent.html&lt;/b&gt;&lt;br&gt;(Izdavanje karata na blagajni)" vertex="1">
+          <mxGeometry height="44" width="294" x="458" y="225" as="geometry" />
+        </mxCell>
+        <mxCell id="CDRnLE8OlUa6qEqVpqR6-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e3eff7;strokeColor=#2b4c65;strokeWidth=2;fontSize=11;fontColor=#0f2436;align=center;verticalAlign=top;spacingTop=6;spacingLeft=8;spacingRight=8;spacingBottom=8;" value="&amp;laquo;device&amp;raquo;&lt;br&gt;&lt;b&gt;Štampač karata&lt;/b&gt;&lt;br&gt;(Termalni štampač na blagajni - FR-22)" vertex="1">
+          <mxGeometry height="75" width="280" x="455" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="CDRnLE8OlUa6qEqVpqR6-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e6f2fa;strokeColor=#2b4c65;strokeWidth=2;fontSize=11;fontColor=#0f2436;align=center;verticalAlign=top;spacingTop=6;spacingLeft=8;spacingRight=8;spacingBottom=8;" value="&amp;laquo;device&amp;raquo;&lt;br&gt;&lt;b&gt;SMTP / Email servis&lt;/b&gt;&lt;br&gt;&lt;font style=&#39;font-size:10px&#39;&gt;[Slanje elektronskih karata posetiocu - FR-08]&lt;/font&gt;" vertex="1">
+          <mxGeometry height="85" width="235" x="-380" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="CDRnLE8OlUa6qEqVpqR6-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cde3f2;strokeColor=#1b4365;strokeWidth=2;fontSize=11;fontColor=#0f2436;align=center;verticalAlign=top;spacingTop=6;spacingLeft=8;spacingRight=8;spacingBottom=8;" value="&amp;laquo;device&amp;raquo;&lt;br&gt;&lt;b&gt;Aplikacioni server (Centar kulture Web Server)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="335" width="540" x="-390" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="CDRnLE8OlUa6qEqVpqR6-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#edf6fc;strokeColor=#467396;strokeWidth=1.2;dashed=1;fontSize=10;fontColor=#183247;align=center;verticalAlign=top;spacingTop=4;spacingLeft=6;spacingRight=6;spacingBottom=6;" value="&amp;laquo;execution environment&amp;raquo;&lt;br&gt;&lt;b&gt;Java Runtime Environment (JRE / Tomcat)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="270" width="500" x="-370" y="388" as="geometry" />
+        </mxCell>
+        <mxCell id="CDRnLE8OlUa6qEqVpqR6-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#2b4c65;strokeWidth=1.2;fontSize=10;fontColor=#112233;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;spacingTop=3;spacingBottom=3;" value="&amp;laquo;artifact&amp;raquo; &lt;b&gt;JavniKatalogProjekcija.jar&lt;/b&gt; (za javni deo sistema i prikaz filmova/projekcija)" vertex="1">
+          <mxGeometry height="42" width="470" x="-355" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="CDRnLE8OlUa6qEqVpqR6-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#2b4c65;strokeWidth=1.2;fontSize=10;fontColor=#112233;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;spacingTop=3;spacingBottom=3;" value="&amp;laquo;artifact&amp;raquo; &lt;b&gt;UpravljanjeMestima.jar&lt;/b&gt; (za evidenciju slobodnih, prodatih i privremeno zaključanih mesta na 10 min)" vertex="1">
+          <mxGeometry height="48" width="470" x="-355" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="CDRnLE8OlUa6qEqVpqR6-16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#2b4c65;strokeWidth=1.2;fontSize=10;fontColor=#112233;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;spacingTop=3;spacingBottom=3;" value="&amp;laquo;artifact&amp;raquo; &lt;b&gt;ProdajaIElektronskeKarte.jar&lt;/b&gt; (za onlajn kupovinu, rad na blagajni, generisanje QR/PDF karata i slanje e-poštom)" vertex="1">
+          <mxGeometry height="48" width="470" x="-355" y="546" as="geometry" />
+        </mxCell>
+        <mxCell id="CDRnLE8OlUa6qEqVpqR6-17" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#2b4c65;strokeWidth=1.2;fontSize=10;fontColor=#112233;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;spacingTop=3;spacingBottom=3;" value="&amp;laquo;artifact&amp;raquo; &lt;b&gt;AdminIPristupZaposlenih.jar&lt;/b&gt; (za administrativni modul, prijavu/odjavu i proveru ovlašćenja Operatera i Administratora)" vertex="1">
+          <mxGeometry height="48" width="470" x="-355" y="602" as="geometry" />
+        </mxCell>
+        <mxCell id="CDRnLE8OlUa6qEqVpqR6-18" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d6e8f5;strokeColor=#1f4e78;strokeWidth=2;fontSize=11;fontColor=#0f2436;align=center;verticalAlign=top;spacingTop=6;spacingLeft=8;spacingRight=8;spacingBottom=8;" value="&amp;laquo;device&amp;raquo;&lt;br&gt;&lt;b&gt;Server baze podataka&lt;/b&gt;&lt;br&gt;&lt;font style=&#39;font-size:10px&#39;&gt;(Centralizovana baza podataka Centra kulture)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="150" width="450" x="-345" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="CDRnLE8OlUa6qEqVpqR6-19" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f0f7fc;strokeColor=#4a779c;strokeWidth=1.2;dashed=1;fontSize=10;fontColor=#183247;align=center;verticalAlign=top;spacingTop=4;spacingLeft=6;spacingRight=6;spacingBottom=6;" value="&amp;laquo;execution environment&amp;raquo;&lt;br&gt;&lt;b&gt;DBMS (PostgreSQL)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="88" width="420" x="-330" y="782" as="geometry" />
+        </mxCell>
+        <mxCell id="CDRnLE8OlUa6qEqVpqR6-20" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#2b4c65;strokeWidth=1.2;fontSize=10;fontColor=#112233;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;spacingTop=3;spacingBottom=3;" value="&amp;laquo;artifact&amp;raquo; &lt;b&gt;CentralnaBazaPodataka&lt;/b&gt;&lt;br&gt;(filmovi, projekcije, mesta, karte, evidencija prodaje, nalozi zaposlenih)" vertex="1">
+          <mxGeometry height="44" width="396" x="-318" y="818" as="geometry" />
+        </mxCell>
+        <mxCell id="CDRnLE8OlUa6qEqVpqR6-21" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d9eaf5;strokeColor=#1f4e78;strokeWidth=2;fontSize=11;fontColor=#0f2436;align=center;verticalAlign=top;spacingTop=6;spacingLeft=8;spacingRight=8;spacingBottom=8;" value="&amp;laquo;device&amp;raquo;&lt;br&gt;&lt;b&gt;Servis za plaćanje&lt;/b&gt;&lt;br&gt;&lt;font style=&#39;font-size:10px&#39;&gt;(Simulirani spoljni servis za plaćanje)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="165" width="360" x="390" y="565" as="geometry" />
+        </mxCell>
+        <mxCell id="CDRnLE8OlUa6qEqVpqR6-22" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f0f7fc;strokeColor=#4a779c;strokeWidth=1.2;dashed=1;fontSize=10;fontColor=#183247;align=center;verticalAlign=top;spacingTop=4;spacingLeft=6;spacingRight=6;spacingBottom=6;" value="&amp;laquo;execution environment&amp;raquo;&lt;br&gt;&lt;b&gt;Payment Gateway API&lt;/b&gt;" vertex="1">
+          <mxGeometry height="92" width="330" x="405" y="625" as="geometry" />
+        </mxCell>
+        <mxCell id="CDRnLE8OlUa6qEqVpqR6-23" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#2b4c65;strokeWidth=1.2;fontSize=10;fontColor=#112233;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;spacingTop=3;spacingBottom=3;" value="&amp;laquo;artifact&amp;raquo; &lt;b&gt;ServisZaPlacanje.jar&lt;/b&gt;&lt;br&gt;(Procesiranje transakcija)" vertex="1">
+          <mxGeometry height="42" width="304" x="418" y="666" as="geometry" />
+        </mxCell>
+        <mxCell id="CDRnLE8OlUa6qEqVpqR6-24" edge="1" parent="1" source="CDRnLE8OlUa6qEqVpqR6-1" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;strokeColor=#2b4c65;strokeWidth=1.6;fontSize=10;fontColor=#10202b;labelBackgroundColor=#ffffff;" target="CDRnLE8OlUa6qEqVpqR6-12" value="HTTPS / TLS&lt;br&gt;(REST API)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CDRnLE8OlUa6qEqVpqR6-25" edge="1" parent="1" source="CDRnLE8OlUa6qEqVpqR6-4" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;strokeColor=#2b4c65;strokeWidth=1.6;fontSize=10;fontColor=#10202b;labelBackgroundColor=#ffffff;" target="CDRnLE8OlUa6qEqVpqR6-12" value="HTTPS / TLS">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CDRnLE8OlUa6qEqVpqR6-26" edge="1" parent="1" source="CDRnLE8OlUa6qEqVpqR6-7" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;strokeColor=#2b4c65;strokeWidth=1.6;fontSize=10;fontColor=#10202b;labelBackgroundColor=#ffffff;" target="CDRnLE8OlUa6qEqVpqR6-12" value="HTTPS / WebSocket">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CDRnLE8OlUa6qEqVpqR6-27" edge="1" parent="1" source="CDRnLE8OlUa6qEqVpqR6-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;strokeColor=#2b4c65;strokeWidth=1.6;fontSize=10;fontColor=#10202b;labelBackgroundColor=#ffffff;" target="CDRnLE8OlUa6qEqVpqR6-10" value="USB / Lokalna veza (FR-22)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CDRnLE8OlUa6qEqVpqR6-28" edge="1" parent="1" source="CDRnLE8OlUa6qEqVpqR6-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;strokeColor=#2b4c65;strokeWidth=1.6;fontSize=10;fontColor=#10202b;labelBackgroundColor=#ffffff;" target="CDRnLE8OlUa6qEqVpqR6-18" value="TCP/IP / JDBC (Port 5432)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CDRnLE8OlUa6qEqVpqR6-29" edge="1" parent="1" source="CDRnLE8OlUa6qEqVpqR6-12" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;startArrow=none;strokeColor=#2b4c65;strokeWidth=1.6;fontSize=10;fontColor=#10202b;labelBackgroundColor=#ffffff;" target="CDRnLE8OlUa6qEqVpqR6-21" value="HTTPS / TLS (REST API)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CDRnLE8OlUa6qEqVpqR6-30" edge="1" parent="1" source="CDRnLE8OlUa6qEqVpqR6-12" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;dashPattern=6 4;endArrow=classic;startArrow=none;strokeColor=#2b4c65;strokeWidth=1.6;fontSize=10;fontColor=#10202b;labelBackgroundColor=#ffffff;" target="CDRnLE8OlUa6qEqVpqR6-11" value="SMTP (FR-08)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CDRnLE8OlUa6qEqVpqR6-31" edge="1" parent="1" source="CDRnLE8OlUa6qEqVpqR6-5" style="edgeStyle=orthogonalEdgeStyle;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;innerLoopWaypoints=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="CDRnLE8OlUa6qEqVpqR6-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
