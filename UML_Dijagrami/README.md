@@ -41,11 +41,11 @@ U nastavku se nalazi pregled svih 9 UML dijagrama sistema sa kratkim objašnjenj
 ## 5. Dijagram komponenti
 * **Status:** *(U izradi)*
 
-6. Dijagram raspoređivanja (Deployment)
-Status: Završeno
-Izvorni model za uređivanje (Draw.io): [deployment/Deployment.drawio](./rasporedjivanje/DeCentar_Kulture_Deployment_Diagram_v1.2.drawio)
-Slika: deployment/Deployment.png
-Opis: Dijagram prikazuje fizičku arhitekturu sistema za rad sa bioskopskim kartama, raspodelu softverskih komponenti po hardverskim čvorovima (klijentski uređaji posetilaca, blagajnički terminali operatera, aplikativni i veb server, server baze podataka i eksterni servis za plaćanje) kao i komunikacione protokole putem kojih čvorovi međusobno razmenjuju podatke.
+## 6. Dijagram raspoređivanja (Deployment)
+* **Status:** *Završeno*
+**Izvorni model za uređivanje (Draw.io):** [deployment/Deployment.drawio](./rasporedjivanje/DeCentar_Kulture_Deployment_Diagram_v1.2.drawio)
+**Slika:** deployment/Deployment.png
+**Opis:** Dijagram prikazuje fizičku arhitekturu sistema za rad sa bioskopskim kartama, raspodelu softverskih komponenti po hardverskim čvorovima (klijentski uređaji posetilaca, blagajnički terminali operatera, aplikativni i veb server, server baze podataka i eksterni servis za plaćanje) kao i komunikacione protokole putem kojih čvorovi međusobno razmenjuju podatke.
 
 ![Dijagram raspoređivanja](./rasporedjivanje/Centar_Kulture_Deployment_Diagram_v1.2.drawio.png)
 
