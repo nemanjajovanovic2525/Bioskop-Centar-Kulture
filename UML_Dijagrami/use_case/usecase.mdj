@@ -1,0 +1,1150 @@
+{
+	"_type": "Project",
+	"_id": "AAAAAAFF+h6SjaM2Hec=",
+	"name": "Untitled",
+	"ownedElements": [
+		{
+			"_type": "UMLModel",
+			"_id": "AAAAAAFF+qBWK6M3Z8Y=",
+			"_parent": {
+				"$ref": "AAAAAAFF+h6SjaM2Hec="
+			},
+			"name": "Model",
+			"ownedElements": [
+				{
+					"_type": "UMLClassDiagram",
+					"_id": "AAAAAAFF+qBtyKM79qY=",
+					"_parent": {
+						"$ref": "AAAAAAFF+qBWK6M3Z8Y="
+					},
+					"name": "Main",
+					"defaultDiagram": true,
+					"ownedViews": [
+						{
+							"_type": "FreelineEdgeView",
+							"_id": "AAAAAAGiYaNTdLGWg58=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"lineStyle": 1,
+							"points": "88:264;88:328"
+						},
+						{
+							"_type": "FreelineEdgeView",
+							"_id": "AAAAAAGiYaN4VrGlc7k=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"lineStyle": 1,
+							"points": "88:328;72:348"
+						},
+						{
+							"_type": "FreelineEdgeView",
+							"_id": "AAAAAAGiYaPsj7HD6aE=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"lineStyle": 1,
+							"points": "88:328;103:350"
+						},
+						{
+							"_type": "FreelineEdgeView",
+							"_id": "AAAAAAGiYaQA6LHGUHA=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"lineStyle": 1,
+							"points": "88:296;112:285"
+						},
+						{
+							"_type": "FreelineEdgeView",
+							"_id": "AAAAAAGiYaRQkbHVklA=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"lineStyle": 1,
+							"points": "88:296;68:285"
+						},
+						{
+							"_type": "EllipseView",
+							"_id": "AAAAAAGiYaSDyrHYeRY=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"left": 72,
+							"top": 224,
+							"width": 32,
+							"height": 42
+						},
+						{
+							"_type": "UMLTextView",
+							"_id": "AAAAAAGiYaXaeLIbFQ8=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"left": 64,
+							"top": 352,
+							"width": 100,
+							"height": 27,
+							"text": "Operator\n"
+						},
+						{
+							"_type": "RoundRectView",
+							"_id": "AAAAAAGiYaad/rI2AM8=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"lineColor": "$slate12",
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"left": 264,
+							"top": 168,
+							"width": 208,
+							"height": 58
+						},
+						{
+							"_type": "UMLTextView",
+							"_id": "AAAAAAGiYacFwbJNX/4=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"left": 280,
+							"top": 184,
+							"width": 152,
+							"height": 38,
+							"text": "Prodaj karte na blagajni"
+						},
+						{
+							"_type": "RoundRectView",
+							"_id": "AAAAAAGiYad0urJnmoY=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"left": 608,
+							"top": 168,
+							"width": 264,
+							"height": 56
+						},
+						{
+							"_type": "UMLTextView",
+							"_id": "AAAAAAGiYaeAyrJqjkI=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"left": 664,
+							"top": 184,
+							"width": 153,
+							"height": 38,
+							"text": "Evidentiraj prodaju",
+							"horzAlign": 2
+						},
+						{
+							"_type": "FreelineEdgeView",
+							"_id": "AAAAAAGiYahaH7KJDzg=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"lineStyle": 1,
+							"points": "504:288;504:288"
+						},
+						{
+							"_type": "FreelineEdgeView",
+							"_id": "AAAAAAGiYah3/7KM0dA=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"lineStyle": 1,
+							"points": "472:200;607:199",
+							"lineMode": 2,
+							"headEndStyle": 1
+						},
+						{
+							"_type": "RoundRectView",
+							"_id": "AAAAAAGiYajx8LKYVro=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"left": 264,
+							"top": 264,
+							"width": 208,
+							"height": 56
+						},
+						{
+							"_type": "UMLTextView",
+							"_id": "AAAAAAGiYakPTLKjwds=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"left": 304,
+							"top": 280,
+							"width": 100,
+							"height": 27,
+							"text": "Sing in\n",
+							"horzAlign": 2
+						},
+						{
+							"_type": "RoundRectView",
+							"_id": "AAAAAAGiYayiGbL2U+w=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"left": 261,
+							"top": 345,
+							"width": 208,
+							"height": 56
+						},
+						{
+							"_type": "UMLTextView",
+							"_id": "AAAAAAGiYaymt7L5MC8=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"left": 280,
+							"top": 360,
+							"width": 180,
+							"height": 25,
+							"text": "Pregled  evidencije prodaje"
+						},
+						{
+							"_type": "RoundRectView",
+							"_id": "AAAAAAGiYa0Vi7MGTRA=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"left": 261,
+							"top": 421,
+							"width": 208,
+							"height": 56
+						},
+						{
+							"_type": "UMLTextView",
+							"_id": "AAAAAAGiYa0a7rMJSrQ=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"left": 320,
+							"top": 440,
+							"width": 100,
+							"height": 27,
+							"text": "Sing out"
+						},
+						{
+							"_type": "FreelineEdgeView",
+							"_id": "AAAAAAGiYa5Q5rMkYRw=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"lineStyle": 1,
+							"points": "104:288;264:204"
+						},
+						{
+							"_type": "FreelineEdgeView",
+							"_id": "AAAAAAGiYa5h+LMnjxg=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"lineStyle": 1,
+							"points": "104:288;261:291"
+						},
+						{
+							"_type": "FreelineEdgeView",
+							"_id": "AAAAAAGiYa5zSLMqRc0=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"lineStyle": 1,
+							"points": "96:288;258:377"
+						},
+						{
+							"_type": "FreelineEdgeView",
+							"_id": "AAAAAAGiYa6No7Mt6VE=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"lineStyle": 1,
+							"points": "96:288;258:454"
+						},
+						{
+							"_type": "RoundRectView",
+							"_id": "AAAAAAGiYa7ZLLMzZlQ=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"left": 264,
+							"top": 496,
+							"width": 208,
+							"height": 56
+						},
+						{
+							"_type": "UMLTextView",
+							"_id": "AAAAAAGiYa7vILM8mwI=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"left": 272,
+							"top": 512,
+							"width": 192,
+							"height": 25,
+							"text": "Pregled slobodnih mesta",
+							"horzAlign": 2
+						},
+						{
+							"_type": "FreelineEdgeView",
+							"_id": "AAAAAAGiYa88RbNTfYE=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"lineStyle": 1,
+							"points": "104:288;264:529"
+						},
+						{
+							"_type": "FreelineEdgeView",
+							"_id": "AAAAAAGiYbCyG7NWV8s=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"lineStyle": 1,
+							"points": "88:688;88:783"
+						},
+						{
+							"_type": "FreelineEdgeView",
+							"_id": "AAAAAAGiYbDAIrNZbvk=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"lineStyle": 1,
+							"points": "88:776;113:809"
+						},
+						{
+							"_type": "FreelineEdgeView",
+							"_id": "AAAAAAGiYbDNNbNcWXY=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"lineStyle": 1,
+							"points": "88:776;66:805"
+						},
+						{
+							"_type": "FreelineEdgeView",
+							"_id": "AAAAAAGiYbDYNbNfYIE=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"lineStyle": 1,
+							"points": "88:736;120:720"
+						},
+						{
+							"_type": "FreelineEdgeView",
+							"_id": "AAAAAAGiYbEIBrNovMA=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"lineStyle": 1,
+							"points": "88:736;59:718"
+						},
+						{
+							"_type": "EllipseView",
+							"_id": "AAAAAAGiYbE/7rNvkbs=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"left": 64,
+							"top": 656,
+							"width": 50,
+							"height": 50
+						},
+						{
+							"_type": "UMLTextView",
+							"_id": "AAAAAAGiYbGW97N3I48=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"left": 72,
+							"top": 616,
+							"width": 212,
+							"height": 25,
+							"text": "\n"
+						},
+						{
+							"_type": "RoundRectView",
+							"_id": "AAAAAAGiYbGhbrN8vvo=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"left": 264,
+							"top": 608,
+							"width": 208,
+							"height": 56
+						},
+						{
+							"_type": "UMLTextView",
+							"_id": "AAAAAAGiYbQLtrOPGaw=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"left": 248,
+							"top": 624,
+							"width": 247,
+							"height": 38,
+							"text": "Upravlja projekcijama",
+							"horzAlign": 2
+						},
+						{
+							"_type": "RoundRectView",
+							"_id": "AAAAAAGiYbRaY7OgZfc=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"left": 264,
+							"top": 688,
+							"width": 208,
+							"height": 56
+						},
+						{
+							"_type": "UMLTextView",
+							"_id": "AAAAAAGiYbSmObOvY0A=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"left": 280,
+							"top": 696,
+							"width": 176,
+							"height": 40,
+							"text": "Upravljaj filmovima\n",
+							"horzAlign": 2
+						},
+						{
+							"_type": "RoundRectView",
+							"_id": "AAAAAAGiYbV/E7PhLEQ=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"left": 264,
+							"top": 776,
+							"width": 208,
+							"height": 56
+						},
+						{
+							"_type": "UMLTextView",
+							"_id": "AAAAAAGiYbWXx7PyX6c=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"left": 280,
+							"top": 784,
+							"width": 184,
+							"height": 64,
+							"text": "Pravljenje i dekativiranje naloga zaposlenih",
+							"horzAlign": 2
+						},
+						{
+							"_type": "RoundRectView",
+							"_id": "AAAAAAGiYbX2SrQLXhI=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"left": 584,
+							"top": 776,
+							"width": 208,
+							"height": 56
+						},
+						{
+							"_type": "UMLTextView",
+							"_id": "AAAAAAGiYbYLmbQVbjM=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"left": 640,
+							"top": 792,
+							"width": 100,
+							"height": 25,
+							"text": "dodela uloga"
+						},
+						{
+							"_type": "FreelineEdgeView",
+							"_id": "AAAAAAGiYbc0WLQyHA4=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"lineColor": "$yellow9",
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"lineStyle": 1,
+							"points": "112:720;273:644"
+						},
+						{
+							"_type": "FreelineEdgeView",
+							"_id": "AAAAAAGiYbdM2rQ4r9M=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"lineColor": "$yellow10",
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"lineStyle": 1,
+							"points": "112:720;261:720"
+						},
+						{
+							"_type": "FreelineEdgeView",
+							"_id": "AAAAAAGiYbdaarQ7U2M=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"lineColor": "$yellow10",
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"lineStyle": 1,
+							"points": "112:720;264:802"
+						},
+						{
+							"_type": "FreelineEdgeView",
+							"_id": "AAAAAAGiYbd73bQ+N9A=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"lineColor": "$yellow10",
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"points": "112:720;120:720;120:306;264:306"
+						},
+						{
+							"_type": "FreelineEdgeView",
+							"_id": "AAAAAAGiYbgIG7RRRh8=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"lineColor": "$yellow10",
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"lineStyle": 1,
+							"points": "112:720;260:461"
+						},
+						{
+							"_type": "FreelineEdgeView",
+							"_id": "AAAAAAGiYbhI+rRYGWU=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"lineColor": "$yellow10",
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"lineStyle": 1,
+							"points": "112:720;261:383"
+						},
+						{
+							"_type": "FreelineEdgeView",
+							"_id": "AAAAAAGiYbs0GrRdQVY=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"lineStyle": 1,
+							"points": "464:808;583:806",
+							"lineMode": 2,
+							"headEndStyle": 1
+						},
+						{
+							"_type": "FreelineEdgeView",
+							"_id": "AAAAAAGiYbti6bRiXDM=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"points": "464:224;576:224;576:528;472:528",
+							"lineMode": 2,
+							"headEndStyle": 1
+						},
+						{
+							"_type": "RoundRectView",
+							"_id": "AAAAAAGiYb0zJbR3pi8=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"left": 272,
+							"top": 872,
+							"width": 208,
+							"height": 56
+						},
+						{
+							"_type": "RoundRectView",
+							"_id": "AAAAAAGiYb1Ah7R8IHc=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"left": 272,
+							"top": 952,
+							"width": 208,
+							"height": 56
+						},
+						{
+							"_type": "RoundRectView",
+							"_id": "AAAAAAGiYb1KL7SDfCA=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"left": 272,
+							"top": 1048,
+							"width": 208,
+							"height": 56
+						},
+						{
+							"_type": "RoundRectView",
+							"_id": "AAAAAAGiYb1ROrSILzk=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"left": 272,
+							"top": 1128,
+							"width": 208,
+							"height": 56
+						},
+						{
+							"_type": "UMLTextView",
+							"_id": "AAAAAAGiYb1oNLSNEuQ=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"left": 312,
+							"top": 888,
+							"width": 148,
+							"height": 38,
+							"text": "Pregledaj repertoar"
+						},
+						{
+							"_type": "UMLTextView",
+							"_id": "AAAAAAGiYb2dkbSWd5w=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"left": 304,
+							"top": 968,
+							"width": 156,
+							"height": 38,
+							"text": "Unesi podatke kupca"
+						},
+						{
+							"_type": "UMLTextView",
+							"_id": "AAAAAAGiYb3h9bShxMw=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"left": 280,
+							"top": 1064,
+							"width": 248,
+							"height": 51,
+							"text": "preuzimanje elektornskih karata"
+						},
+						{
+							"_type": "UMLTextView",
+							"_id": "AAAAAAGiYb9nr7S0zFc=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"left": 304,
+							"top": 1144,
+							"width": 158,
+							"height": 38,
+							"text": "Pregled projekcija"
+						},
+						{
+							"_type": "RoundRectView",
+							"_id": "AAAAAAGiYb/QTLS9Y6c=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"left": 272,
+							"top": 1328,
+							"width": 208,
+							"height": 56
+						},
+						{
+							"_type": "UMLTextView",
+							"_id": "AAAAAAGiYb/fAbTGFkw=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"left": 304,
+							"top": 1344,
+							"width": 140,
+							"height": 38,
+							"text": "placanje karata online"
+						},
+						{
+							"_type": "RoundRectView",
+							"_id": "AAAAAAGiYcATqrTPY5I=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"left": 544,
+							"top": 1328,
+							"width": 208,
+							"height": 56
+						},
+						{
+							"_type": "RoundRectView",
+							"_id": "AAAAAAGiYcAaHLTUEo8=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"left": 272,
+							"top": 1224,
+							"width": 208,
+							"height": 56
+						},
+						{
+							"_type": "UMLTextView",
+							"_id": "AAAAAAGiYcAlrrTZ+Do=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"left": 584,
+							"top": 1344,
+							"width": 136,
+							"height": 38,
+							"text": "prgledaj kupovinu"
+						},
+						{
+							"_type": "UMLTextView",
+							"_id": "AAAAAAGiYcBqnbTog7w=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"left": 288,
+							"top": 1240,
+							"width": 204,
+							"height": 25,
+							"text": "Izbor  projekcije i karata "
+						},
+						{
+							"_type": "FreelineEdgeView",
+							"_id": "AAAAAAGiYcFacLUQdRY=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"lineStyle": 1,
+							"points": "480:1352;541:1352",
+							"lineMode": 2,
+							"headEndStyle": 1
+						},
+						{
+							"_type": "FreelineEdgeView",
+							"_id": "AAAAAAGiYcHBwLUbp54=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"lineStyle": 1,
+							"points": "104:992;105:1077"
+						},
+						{
+							"_type": "UMLNoteLinkView",
+							"_id": "AAAAAAGiYcHeQLUhJZY=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"tail": {
+								"$ref": "AAAAAAGiYcHBwLUbp54="
+							},
+							"lineStyle": 1,
+							"points": "0:0"
+						},
+						{
+							"_type": "FreelineEdgeView",
+							"_id": "AAAAAAGiYcIQNLUtNEw=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"lineStyle": 1,
+							"points": "104:1072;123:1098"
+						},
+						{
+							"_type": "FreelineEdgeView",
+							"_id": "AAAAAAGiYcIcurUwKUo=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"lineStyle": 1,
+							"points": "104:1072;84:1100"
+						},
+						{
+							"_type": "FreelineEdgeView",
+							"_id": "AAAAAAGiYcIzybU1pNk=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"lineStyle": 1,
+							"points": "104:1048;79:1023"
+						},
+						{
+							"_type": "FreelineEdgeView",
+							"_id": "AAAAAAGiYcJEc7U6uGQ=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"lineStyle": 1,
+							"points": "136:1032;104:1048"
+						},
+						{
+							"_type": "EllipseView",
+							"_id": "AAAAAAGiYcJ/srVHuF4=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"left": 72,
+							"top": 944,
+							"width": 64,
+							"height": 50
+						},
+						{
+							"_type": "UMLTextView",
+							"_id": "AAAAAAGiYcKfFbVQfPI=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"left": 64,
+							"top": 1112,
+							"width": 100,
+							"height": 25,
+							"text": "Posetilac"
+						},
+						{
+							"_type": "FreelineEdgeView",
+							"_id": "AAAAAAGiYcK7CrVXC9k=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"lineColor": "$blue9",
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"lineStyle": 1,
+							"points": "136:1024;136:1032;271:909"
+						},
+						{
+							"_type": "FreelineEdgeView",
+							"_id": "AAAAAAGiYcL6NLVhgh0=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"lineColor": "$blue9",
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"lineStyle": 1,
+							"points": "136:1032;272:987"
+						},
+						{
+							"_type": "FreelineEdgeView",
+							"_id": "AAAAAAGiYcMHVrVksIA=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"lineColor": "$blue10",
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"lineStyle": 1,
+							"points": "136:1032;273:1076"
+						},
+						{
+							"_type": "FreelineEdgeView",
+							"_id": "AAAAAAGiYcMX4bVnZ74=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"lineColor": "$blue9",
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"lineStyle": 1,
+							"points": "136:1032;272:1154"
+						},
+						{
+							"_type": "UMLNoteLinkView",
+							"_id": "AAAAAAGiYcP9ULWEGrk=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"tail": {
+								"$ref": "AAAAAAGiYb0zJbR3pi8="
+							},
+							"lineStyle": 1,
+							"points": "0:0"
+						},
+						{
+							"_type": "FreelineEdgeView",
+							"_id": "AAAAAAGiYcTPuLWXOV8=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"lineColor": "$blue9",
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"lineStyle": 1,
+							"points": "136:1032;273:1255"
+						},
+						{
+							"_type": "FreelineEdgeView",
+							"_id": "AAAAAAGiYcVBc7WkSh8=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"lineColor": "$blue9",
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"lineStyle": 1,
+							"points": "136:1032;80:1360;272:1352"
+						},
+						{
+							"_type": "UMLTextView",
+							"_id": "AAAAAAGiYcX+7rW71ok=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"left": 480,
+							"top": 784,
+							"width": 100,
+							"height": 25,
+							"text": "include"
+						},
+						{
+							"_type": "UMLTextView",
+							"_id": "AAAAAAGiYcYqW7XGhRE=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"left": 488,
+							"top": 512,
+							"width": 100,
+							"height": 27,
+							"text": "include\n"
+						},
+						{
+							"_type": "UMLTextView",
+							"_id": "AAAAAAGiYcZB+7XN0jk=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"left": 512,
+							"top": 182,
+							"width": 100,
+							"height": 25,
+							"text": "include"
+						},
+						{
+							"_type": "UMLTextView",
+							"_id": "AAAAAAGiYcZjxbXUX9Q=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"left": 480,
+							"top": 1328,
+							"width": 100,
+							"height": 25,
+							"text": "include"
+						},
+						{
+							"_type": "FreelineEdgeView",
+							"_id": "AAAAAAGiYcaaQLXbn44=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"points": "480:1080;656:1080;656:1332",
+							"lineMode": 2,
+							"tailEndStyle": 1
+						},
+						{
+							"_type": "UMLTextView",
+							"_id": "AAAAAAGiYcbqRLXsobQ=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"left": 488,
+							"top": 1056,
+							"width": 192,
+							"height": 38,
+							"text": "posle uspešne kupovine"
+						},
+						{
+							"_type": "RoundRectView",
+							"_id": "AAAAAAGiYcfRXLYEVns=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"left": 16,
+							"top": 1440,
+							"width": 208,
+							"height": 56
+						},
+						{
+							"_type": "UMLTextView",
+							"_id": "AAAAAAGiYcgF+bYR1v4=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"left": 64,
+							"top": 1456,
+							"width": 120,
+							"height": 38,
+							"text": "servis za placanje"
+						},
+						{
+							"_type": "FreelineEdgeView",
+							"_id": "AAAAAAGiYciMA7YeMi8=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"lineColor": "$red9",
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"lineStyle": 1,
+							"points": "224:1472;331:1385"
+						}
+					]
+				}
+			]
+		}
+	],
+	"documentVersion": 8
+}
