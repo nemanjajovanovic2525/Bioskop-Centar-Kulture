@@ -13,7 +13,7 @@ U nastavku se nalazi pregled svih 9 UML dijagrama sistema sa kratkim objašnjenj
 - **Slika:** `use_case/Usecase.jpg`
 - **Opis:** Dijagram prikazuje tri glavne korisničke uloge (Operator, Administrator i Posetilac) i spoljni servis za plaćanje u okviru sistema za rad sa bioskopskim kartama. Prikazani su slučajevi upotrebe za prodaju karata na blagajni uz automatsko evidentiranje prodaje i proveru slobodnih mesta (`include`), prijavu i odjavu zaposlenih, pregled evidencije prodaje, administriranje filmova, projekcija i naloga zaposlenih sa dodelom uloga, kao i korisnički tok onlajn kupovine (pregled repertoara i projekcija, unos podataka kupca, izbor mesta, onlajn plaćanje preko eksternog servisa i preuzimanje elektronskih karata nakon uspešne kupovine).
 
-![Dijagram slučajeva upotrebe](./use_case/Usecase.jpg)
+![Dijagram slučajeva upotrebe](./use_case/Usecase.png)
 
 ---
 
