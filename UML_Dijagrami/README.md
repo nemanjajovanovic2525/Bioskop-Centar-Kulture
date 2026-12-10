@@ -50,7 +50,7 @@ U nastavku se nalazi pregled svih 9 UML dijagrama sistema sa kratkim objašnjenj
 - **Izvorni model za uređivanje (Draw.io):** [`komponente/Komponente.drawio`](./component/component.drawio)
 - **Slika:** `component/component.png`
 - **Opis:** Dijagram prikazuje komponentnu arhitekturu sistema za rad sa bioskopskim kartama, odnosno raspodelu sistema na međusobno povezane softverske komponente. Prikazane su tri glavne korisničke uloge (Posetilac, Operater i Administrator), koje pristupaju odgovarajućim delovima sistema: Javnom delu sistema, Modulu za rad na blagajni i Administrativnom modulu. Poslovne funkcionalnosti realizovane su kroz komponente za onlajn kupovinu, autentifikaciju i ovlašćenja, elektronske karte, upravljanje mestima i evidenciju prodaje. Komponente međusobno komuniciraju i koriste Centralnu bazu podataka za čuvanje i pristup podacima, dok su za obradu transakcija i slanje elektronskih karata povezane sa eksternim servisom za plaćanje i servisom za elektronsku poštu. Dijagram prikazuje međusobne zavisnosti komponenti i njihovu ulogu u realizaciji funkcionalnosti celokupnog sistema.
-
+- 
 ![Dijagram komponenti](./component/component.drawio.png)
 
 ## 6. Dijagram raspoređivanja (Deployment)
