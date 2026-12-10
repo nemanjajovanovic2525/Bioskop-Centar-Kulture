@@ -56,9 +56,11 @@ U nastavku se nalazi pregled svih 9 UML dijagrama sistema sa kratkim objašnjenj
 ## 8. Dijagram sekvence (Sequence Diagram)
 
 - **Status:** Završeno
-- **Izvorni model za uređivanje (Draw.io):** [`sekvence/sekvenca.drawio.svg`](./sekvence/sekvenca.drawio.svg)
-- **Slika:** `sekvence/sekvenca.drawio.png`
-- **Opis:** Dijagram prikazuje redosled razmene poruka između posetioca, platforme, evidencije mesta i servisa za plaćanje tokom onlajn kupovine bioskopskih karata. Obuhvata pregled repertoara, izbor projekcije, proveru i privremeno zaključavanje slobodnih mesta, prikaz ukupne cene i potvrdu kupovine. Nakon uspešnog plaćanja evidentira se prodaja i generišu se elektronske karte koje se dostavljaju posetiocu.
+- **Izvorni model za uređivanje (Draw.io):** [`sekvencnidijagram.drawio.svg`](./Sekvenca/sekvencnidijagram.drawio.svg)
+- **Slika:** `Sekvenca/sekvencnidijagram.drawio.png`
+- **Opis:** Dijagram prikazuje redosled razmene poruka između posetioca, platforme, evidencije mesta i servisa za plaćanje tokom onlajn kupovine bioskopskih karata. Obuhvata izbor projekcije, proveru raspoloživosti mesta, privremeno zaključavanje mesta i plaćanje. Pomoću ALT fragmenta prikazana su dva alternativna toka: uspešno plaćanje, nakon kojeg se evidentira prodaja i izdaju elektronske karte, i odbijeno plaćanje, nakon kojeg se zaključana mesta oslobađaju, a posetilac dobija obaveštenje o neuspešnoj uplati. Dijagram je usklađen sa dijagramom aktivnosti za isti scenario.
+
+![Dijagram sekvence](./Sekvenca/sekvencnidijagram.drawio.png)
 
 ![Dijagram sekvence](./sekvence/sekvenca.drawio.png)
 
