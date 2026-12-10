@@ -65,5 +65,11 @@ U nastavku se nalazi pregled svih 9 UML dijagrama sistema sa kratkim objašnjenj
 
 ![Dijagram sekvence](./sekvence/sekvenca.drawio.png)
 
-## 9. Dijagram stanja
-* **Status:** *(U izradi)*
+## 9. Dijagram stanja (State Diagram)
+
+- **Status:** Završeno
+- **Izvorni model za uređivanje (Draw.io):** [`stanje.drawio.svg`](./Stanje/stanje.drawio.svg)
+- **Slika:** `Stanje/stanje.drawio.png`
+- **Opis:** Dijagram prikazuje životni ciklus bioskopskog mesta za određenu projekciju kroz četiri stanja: slobodno, zaključano, prodato i zatvoreno. Prelazi između stanja definisani su odgovarajućim događajima, uslovima i akcijama. Nakon uspešnog plaćanja mesto prelazi u prodato stanje, dok se u slučaju odbijenog plaćanja ili isteka vremena od 10 minuta ponovo oslobađa. Završetkom projekcije mesto prelazi u zatvoreno stanje, čime se završava njegov životni ciklus.
+
+![Dijagram stanja](./Stanje/stanje.drawio.png)
