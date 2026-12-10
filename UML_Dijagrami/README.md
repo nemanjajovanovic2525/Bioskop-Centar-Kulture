@@ -27,7 +27,12 @@ U nastavku se nalazi pregled svih 9 UML dijagrama sistema sa kratkim objašnjenj
 ---
 
 ## 3. Dijagram objekata
-* **Status:** *(U izradi)*
+- **Status:** Završeno
+- **Izvorni model za uređivanje (StarUML):** [`Objektni/Objektni.mdj`](./Objektni/Objektni.mdj)
+- **Slika:** `Objektni/Objektni.png`
+- **Opis:** Dijagram prikazuje konkretan snimak stanja sistema (instance klasa i njihove trenutne vrednosti atributa) u realnom scenariju onlajn kupovine bioskopske karte. Obuhvaćene su instance projekcije, sale, konkretnog sedišta, aktivnog privremenog zaključavanja mesta, evidentirane prodaje, izvršenog plaćanja, podataka o kupcu i generisane karte, čime se na konkretnom primeru potvrđuje ispravnost relacija i kardinalnosti definisanih u dijagramu klasa.
+
+![Dijagram objekata](./Objektni/Objektni.jpg)
 
 ## 4. Dijagram paketa
 * **Status:** *(U izradi)*
