@@ -63,7 +63,6 @@ U nastavku se nalazi pregled svih 9 UML dijagrama sistema sa kratkim objašnjenj
 
 ![Dijagram sekvence](./Sekvenca/sekvencnidijagram.drawio.png)
 
-![Dijagram sekvence](./sekvence/sekvenca.drawio.png)
 
 ## 9. Dijagram stanja (State Diagram)
 
