@@ -1,9 +1,9 @@
 # Sistem za rad sa bioskopskim kartama — Centar kulture
 
-Timski projektni zadatak iz predmeta **Razvoj softverskih proizvoda (RSP)** — Specifikacija softverskih zahteva i UML modeli.
+Timski projektni zadatak iz predmeta **Razvoj softverskih projekata (RSP)** — Specifikacija softverskih zahteva i UML modeli.
 
 ## Osnovni podaci o projektu
-* **Predmet:** Razvoj softverskih proizvoda (RSP)
+* **Predmet:** Razvoj softverskih projekata (RSP)
 * **Odeljenje / Grupa:** 3/4
 * **Članovi tima:** 
   * Nemanja Jovanović
