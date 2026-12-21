@@ -1227,6 +1227,13 @@ Koje informacije zaposleni i uprava žele na kraju radnog dana? Da li su potrebn
 
 **Zašto pitamo:** Odgovor određuje da li treba proširiti evidenciju prodaje i dodati dnevne izveštaje.
 
+## Korišćeni standardi
+
+Prilikom izrade projektne dokumentacije kao smernice korišćeni su sledeći standardi:
+- **ISO/IEC/IEEE 29148** – Definisanje i dokumentovanje funkcionalnih i nefunkcionalnih zahteva.
+- **ISO/IEC 25010** – Definisanje karakteristika kvaliteta softverskog proizvoda.
+- **ISO/IEC/IEEE 29119** – Planiranje testiranja i dokumentovanje test slučajeva.
+
 ## Izjava o korišćenju AI alata
 
 Tokom izrade projekta korišćen je ChatGPT kao pomoć pri
