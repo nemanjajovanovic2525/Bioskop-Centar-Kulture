@@ -413,7 +413,7 @@ Funkcionalni zahtevi predstavljaju konkretne obaveze koje aplikacija mora da isp
 
 **Prioritet:** Must Have.
 
-**Kriterijum prihvatanja:** Za projekciju sa 60 mesta, 43 izdate karte i 0 privremeno zaključanih mesta, mora prikazati tačno 17 slobodnih mesta. Kada se izda još jedna karta, broj slobodnih mesta mora se smanjiti na 16.
+**Kriterijum prihvatanja:** Za projekciju sa 60 mesta, 43 izdate karte i 0 privremeno zaključanih mesta, aplikacija mora prikazati tačno 17 slobodnih mesta. Kada se izda još jedna karta, broj slobodnih mesta mora se smanjiti na 16.
 
 ### FR-03 – Onlajn kupovina bez korisničkog naloga
 
@@ -433,7 +433,7 @@ Funkcionalni zahtevi predstavljaju konkretne obaveze koje aplikacija mora da isp
 
 **Prioritet:** Must Have.
 
-**Kriterijum prihvatanja:** Ako za projekciju postoji samo jedno slobodno mesto, a posetilac i operater ga istovremeno zatraže, mora dozvoliti uspešno zauzimanje mesta samo jednom korisniku. Drugom korisniku mora prikazati poruku „Izabrano mesto više nije dostupno“.  Ne sme evidentirati dve karte za isto mesto na istoj projekciji.
+**Kriterijum prihvatanja:** Ako za projekciju postoji samo jedno slobodno mesto, a posetilac i operater ga istovremeno zatraže, aplikacija mora dozvoliti zauzimanje mesta samo jednom korisniku. Drugom korisniku aplikacija mora prikazati poruku „Izabrano mesto više nije dostupno“. Aplikacija ne sme evidentirati dve karte za isto mesto na istoj projekciji.
 
 ### FR-05 – Oslobađanje mesta nakon neuspešnog ili prekinutog plaćanja
 
@@ -447,7 +447,7 @@ Funkcionalni zahtevi predstavljaju konkretne obaveze koje aplikacija mora da isp
 
 ### FR-06 – Integracija sa servisom za plaćanje
 
-**Opis obaveze:** Aplikacija mora omogućiti povezivanje sa spoljnim servisom za plaćanje. Aplikacija mora se proveravati rezultat transakcije, a kupovina se može označiti kao uspešna samo nakon pouzdane potvrde servisa za plaćanje.
+**Opis obaveze:** Aplikacija mora omogućiti povezivanje sa spoljnim servisom za plaćanje. Aplikacija mora proveravati rezultat transakcije i označiti kupovinu kao uspešnu samo nakon pouzdane potvrde servisa za plaćanje.
 
 **Izvor/razlog:** Potreba za bezbednim i pouzdanim obavljanjem onlajn transakcija.
 
@@ -463,11 +463,11 @@ Funkcionalni zahtevi predstavljaju konkretne obaveze koje aplikacija mora da isp
 
 **Prioritet:** Must Have.
 
-**Kriterijum prihvatanja:** Za kupovinu od tri karte mora generisati tačno tri različite elektronske karte sa tri jedinstvene oznake i tri QR koda. Nijedna od generisanih oznaka ne sme biti jednaka drugoj.
+**Kriterijum prihvatanja:** Za kupovinu od tri karte aplikacija mora generisati tačno tri različite elektronske karte sa tri jedinstvene oznake i tri QR koda. Nijedna od generisanih oznaka ne sme biti jednaka drugoj.
 
 ### FR-08 – Dostavljanje elektronskih karata posetiocu
 
-**Opis obaveze:** Nakon uspešne onlajn kupovine  mora poslati elektronske karte na adresu elektronske pošte koju je posetilac uneo tokom kupovine.
+**Opis obaveze:** Nakon uspešne onlajn kupovine aplikacija mora poslati elektronske karte na adresu elektronske pošte koju je posetilac uneo tokom kupovine.
 
 **Izvor/razlog:** Omogućavanje posetiocu da dobije potvrdu kupovine i sačuva karte bez fizičkog dolaska na blagajnu.
 
@@ -477,17 +477,17 @@ Funkcionalni zahtevi predstavljaju konkretne obaveze koje aplikacija mora da isp
 
 ### FR-09 – Izdavanje karata na fizičkoj blagajni
 
-**Opis obaveze:** Aplikacija mora omogućiti operateru izdavanje karata na blagajni izborom projekcije i unosom željenog broja karata. Pre potvrde izdavanja  mora proveriti dostupnost slobodnih mesta. Nakon uspešnog izdavanja, aplikacija mora evidentirati prodaju i ažurirati broj slobodnih mesta.
+**Opis obaveze:** Aplikacija mora omogućiti operateru izdavanje karata na blagajni izborom projekcije i unosom željenog broja karata. Pre potvrde izdavanja aplikacija mora proveriti dostupnost slobodnih mesta. Nakon uspešnog izdavanja aplikacija mora evidentirati prodaju i ažurirati broj slobodnih mesta.
 
 **Izvor/razlog:** Potreba za podrškom fizičkoj prodaji i objedinjavanjem svih prodaja u jednu evidenciju.
 
 **Prioritet:** Must Have.
 
-**Kriterijum prihvatanja:** Ako projekcija ima 10 slobodnih mesta, operater mora moći da izda pet karata. Nakon potvrde izdavanja, broj slobodnih mesta mora biti smanjen na pet. Ako pokuša da izda 11 karata,  mora odbiti izdavanje i prikazati obaveštenje o nedovoljnom broju slobodnih mesta.
+**Kriterijum prihvatanja:** Ako projekcija ima 10 slobodnih mesta, operater mora moći da izda pet karata. Nakon potvrde izdavanja broj slobodnih mesta mora biti smanjen na pet. Ako operater pokuša da izda 11 karata, aplikacija mora odbiti izdavanje i prikazati obaveštenje o nedovoljnom broju slobodnih mesta.
 
 ### FR-10 – Prijava zaposlenih
 
-**Opis obaveze:** Aplikacija mora omogućiti prijavu operatera i administratora pomoću korisničkog imena i lozinke. Prilikom prijave  mora proveriti podatke i utvrditi korisničku ulogu. Deaktivirani nalozi ne smeju imati mogućnost prijave.
+**Opis obaveze:** Aplikacija mora omogućiti prijavu operatera i administratora pomoću korisničkog imena i lozinke. Prilikom prijave aplikacija mora proveriti podatke i utvrditi korisničku ulogu. Korisnici sa deaktiviranim nalozima ne mogu se prijaviti.
 
 **Izvor/razlog:** Zaštita  i ograničavanje pristupa administrativnim funkcijama.
 
