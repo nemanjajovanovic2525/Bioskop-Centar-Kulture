@@ -2,9 +2,9 @@
 
 **SISTEM ZA RAD SA BIOSKOPSKIM KARTAMA**
 
-*Projektna specifikacija softverskog proizvoda*
+*Projektna specifikacija softverskog projekata*
 
-Predmet: Razvoj softverskih proizvoda
+Predmet: Razvoj softverskih projekata
 
 Članovi projektnog tima:
 
