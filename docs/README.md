@@ -1,6 +1,6 @@
 # Projektna dokumentacija – Sistem za rad sa bioskopskim kartama
 
-U ovom folderu nalazi se kompletna projektna specifikacija softverskog proizvoda za **Centar za kulturu Mladenovac** (predmet: *Razvoj softverskih proizvoda*, odeljenje III/4).
+U ovom folderu nalazi se kompletna projektna specifikacija softverskog proizvoda za Centar za kulturu Mladenovac (predmet: *Razvoj softverskih projekata*, odeljenje III/4).
 
 ## Dostupni fajlovi
 
