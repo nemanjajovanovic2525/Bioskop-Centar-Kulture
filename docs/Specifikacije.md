@@ -1227,6 +1227,24 @@ Koje informacije zaposleni i uprava žele na kraju radnog dana? Da li su potrebn
 
 **Zašto pitamo:** Odgovor određuje da li treba proširiti evidenciju prodaje i dodati dnevne izveštaje.
 
+## Evidencija izmena zahteva
+
+### IZ-01 – Ukidanje onlajn rezervacije sa plaćanjem na blagajni
+
+| Stavka | Opis |
+|---|---|
+| Datum izmene | 09.12.2026. |
+| Autor izmene | Ognjen Bojković |
+| Verzija dokumenta | 1.2 |
+| Status | Izmena sprovedena u specifikaciji |
+| Zahtev za izmenu | Uklanjanje mogućnosti onlajn rezervacije karata sa naknadnim plaćanjem na blagajni. |
+| Razlog izmene | Usklađivanje načina kupovine sa obimom prve verzije projekta. |
+| Uticaj na funkcionalne zahteve | FR-03, FR-04, FR-05, FR-06 i FR-09. |
+| Uticaj na UML dijagrame | Potrebno je uskladiti dijagrame slučajeva korišćenja, aktivnosti i sekvence. |
+| Uticaj na testiranje | Potrebno je proveriti usklađenost TEST-02, TEST-03, TEST-06 i TEST-08. |
+| Odluka | Onlajn kupovina završava se isključivo elektronskim plaćanjem, dok se kupovina na blagajni obavlja kao zaseban proces. |
+| GitHub commit | [bd3d5c6](https://github.com/nemanjajovanovic2525/Bioskop-Centar-Kulture/commit/bd3d5c6) |
+
 ## Korišćeni standardi
 
 Prilikom izrade projektne dokumentacije kao smernice korišćeni su sledeći standardi:
