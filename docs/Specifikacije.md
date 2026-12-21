@@ -1226,3 +1226,10 @@ Kako zaposleni proveravaju karte prilikom ulaska? Da li se karte pregledaju vizu
 Koje informacije zaposleni i uprava žele na kraju radnog dana? Da li su potrebni ukupan broj prodatih karata, prihod, način naplate, broj posetilaca i prodaja po projekcijama?
 
 **Zašto pitamo:** Odgovor određuje da li treba proširiti evidenciju prodaje i dodati dnevne izveštaje.
+
+## Izjava o korišćenju AI alata
+
+Tokom izrade projekta korišćen je ChatGPT kao pomoć pri
+formulisanju teksta i gramatičkoj proveri projektne dokumentacije.
+Za konačan sadržaj projekta odgovoran je projektni tim.
+
