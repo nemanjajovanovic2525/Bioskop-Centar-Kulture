@@ -901,7 +901,16 @@ TEST-20 (FR-26): Operater A vidi svoju prodaju, ali ne i prodaju operatera B.
 
 TEST-21 (FR-27): Ponovno slanje zadržava iste oznake karata i ne povećava broj prodatih mesta.
 
-TEST-22 (FR-28): Za projekciju u 20:00 novi pokušaj kupovine u 20:01 se odbija na oba kanala.
+### TEST-22 – Granična provera zatvaranja prodaje karata
+
+| Polje | Opis |
+|---|---|
+| Povezani zahtev (FR) | FR-28 |
+| Vrsta testa | Granični test |
+| Preduslovi | Postoji aktivna projekcija sa dovoljno slobodnih mesta. Operater je prijavljen na blagajni. Servis za plaćanje je dostupan. |
+| Ulazni podaci | Početak projekcije: 20:00. Broj slobodnih mesta: 10. Cena karte: 400 RSD. Vremena provere: 19:59, 20:00 i 20:01. |
+| Koraci izvršavanja | 1. Posetilac u 19:59 pokušava da kupi jednu kartu onlajn.<br>2. Operater u 19:59 pokušava da izda jednu kartu na blagajni.<br>3. Proverava se uspešnost obe prodaje.<br>4. U 20:00 ponavljaju se pokušaji nove kupovine na oba kanala.<br>5. U 20:01 ponavljaju se isti postupci.<br>6. Proveravaju se evidencija prodaje i broj slobodnih mesta. |
+| Očekivani rezultat | U 19:59 aplikacija dozvoljava kupovinu i izdavanje karata. U 20:00 i 20:01 aplikacija odbija nove pokušaje prodaje na oba kanala. Nakon dve uspešne prodaje pre početka projekcije ostaje osam slobodnih mesta. Odbijeni pokušaji ne menjaju evidenciju prodaje. |
 
 TEST-23 (FR-29): Nakon izmene naziva filma evidentira se nalog administratora, vreme i identifikator filma.
 
@@ -924,6 +933,17 @@ TEST-23 (FR-29): Nakon izmene naziva filma evidentira se nalog administratora, v
 | Ulazni podaci | Aktivni test nalozi operater01 i admin01. |
 | Koraci izvršavanja | 1. Korisnik otvara stranicu kojoj mogu pristupiti samo prijavljeni zaposleni.<br>2. Korisnik pritiska dugme „Odjava“.<br>3. Proverava da li je vraćen na stranicu za prijavu.<br>4. Pokušava da se vrati na prethodnu stranicu pomoću dugmeta „Nazad“.<br>5. Pokušava direktno da pristupi zaštićenoj stranici putem njene adrese.<br>6. Postupak se ponavlja za drugu korisničku ulogu. |
 | Očekivani rezultat | Aplikacija prekida korisničku sesiju i vraća korisnika na stranicu za prijavu. Pristup zaštićenim funkcionalnostima nije moguć bez ponovne prijave. |
+
+### TEST-26 – Granična provera isteka zaključavanja mesta
+
+| Polje | Opis |
+|---|---|
+| Povezani zahtevi (FR) | FR-02, FR-04, FR-05, FR-09 |
+| Vrsta testa | Granični test |
+| Preduslovi | Projekcija je aktivna i ima jedno slobodno mesto. Trajanje zaključavanja podešeno je na 10 minuta. Operater je prijavljen na blagajni. |
+| Ulazni podaci | Broj slobodnih mesta: 1. Početak zaključavanja: 18:00:00. Rezultat simuliranog servisa za plaćanje: TIMEOUT. |
+| Koraci izvršavanja | 1. Posetilac bira poslednje slobodno mesto i prelazi na plaćanje.<br>2. Aplikacija zaključava mesto u 18:00:00.<br>3. Posetilac ne završava plaćanje.<br>4. U 18:09:59 operater proverava dostupnost mesta i pokušava da izda kartu.<br>5. U 18:10:00 operater ponovo proverava dostupnost mesta.<br>6. Operater pokušava da izda kartu za oslobođeno mesto. |
+| Očekivani rezultat | Nakon 9 minuta i 59 sekundi mesto je i dalje zaključano, broj slobodnih mesta je 0 i izdavanje karte se odbija. Nakon tačno 10 minuta mesto se automatski oslobađa, broj slobodnih mesta postaje 1 i operater može uspešno da izda kartu. |
 
 # 8. NEFUNKCIONALNI ZAHTEVI
 
