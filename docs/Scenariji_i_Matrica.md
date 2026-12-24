@@ -102,3 +102,54 @@ Posetilac na blagajni traži kartu za određenu projekciju.
 U slučaju uspešnog izdavanja prodaja je evidentirana i karta
 je izdata posetiocu. Ukoliko je poslednje mesto u međuvremenu
 zauzeto, izdavanje se odbija i sprečava se dupla prodaja.
+
+---
+
+## Matrica sledljivosti zahteva
+
+Matrica sledljivosti povezuje funkcionalne i nefunkcionalne zahteve sa potrebama korisnika, slučajevima korišćenja, UML dijagramima i test slučajevima.
+
+Status označava pokrivenost zahteva dokumentovanim test slučajevima.
+
+- **Da** – postoji odgovarajući test slučaj.
+- **Delimično** – test slučajevi pokrivaju deo zahteva.
+- **Ne** – ne postoji poseban test slučaj.
+
+| Zahtev | Izvor / potreba | Slučaj korišćenja | UML dijagrami | Test | Status |
+|---|---|---|---|---|---|
+| FR-01 – Prikaz filmova i projekcija | Dostupnost repertoara | Pregled filmova i projekcija | Slučajeva upotrebe, Klasni, Aktivnosti, Sekvence | TEST-01, TEST-04 | Da |
+| FR-02 – Prikaz preostalih mesta | Sprečavanje grešaka pri ručnom brojanju | Pregled dostupnih mesta | Klasni, Objektni, Aktivnosti, Sekvence, Stanja | TEST-01, TEST-03, TEST-08, TEST-26 | Da |
+| FR-03 – Onlajn kupovina bez naloga | Jednostavnija kupovina karata | Onlajn kupovina (SC-01) | Slučajeva upotrebe, Klasni, Aktivnosti, Sekvence | TEST-02 | Da |
+| FR-04 – Privremeno zaključavanje mesta | Sprečavanje duple prodaje | Zaključavanje mesta tokom kupovine (SC-01, SC-02) | Klasni, Aktivnosti, Sekvence, Stanja | TEST-07, TEST-08, TEST-26 | Da |
+| FR-05 – Oslobađanje mesta | Ponovna dostupnost mesta nakon neuspešne kupovine | Prekid kupovine (SC-01) | Aktivnosti, Sekvence, Stanja | TEST-06, TEST-07, TEST-08, TEST-26 | Da |
+| FR-06 – Integracija sa servisom za plaćanje | Elektronska naplata karata | Onlajn plaćanje (SC-01) | Slučajeva upotrebe, Klasni, Komponenti, Raspoređivanja, Aktivnosti, Sekvence | TEST-02, TEST-06, TEST-07 | Da |
+| FR-07 – Generisanje elektronske karte | Jedinstvena identifikacija karata | Izdavanje karata (SC-01, SC-02) | Klasni, Objektni, Aktivnosti, Sekvence | TEST-02, TEST-03, TEST-06 | Da |
+| FR-08 – Dostavljanje elektronskih karata | Dostavljanje karata posetiocu | Slanje elektronskih karata (SC-01) | Komponenti, Aktivnosti, Sekvence | TEST-02 | Da |
+| FR-09 – Izdavanje karata na blagajni | Prodaja karata na fizičkoj blagajni | Izdavanje karata (SC-02) | Slučajeva upotrebe, Klasni, Komponenti | TEST-03, TEST-07, TEST-08, TEST-26 | Da |
+| FR-10 – Prijava zaposlenih | Kontrola pristupa zaposlenih | Prijava zaposlenih | Slučajeva upotrebe, Klasni, Paketa, Komponenti | TEST-24 | Da |
+| FR-11 – Odjava zaposlenih | Zaštita korisničkih naloga | Odjava zaposlenih | Slučajeva upotrebe, Paketa, Komponenti | TEST-25 | Da |
+| FR-12 – Provera korisničkih ovlašćenja | Razdvajanje odgovornosti zaposlenih | Provera prava pristupa | Slučajeva upotrebe, Klasni, Paketa, Komponenti | TEST-05, TEST-24 | Da |
+| FR-13 – Upravljanje rasporedom projekcija | Organizacija bioskopskog repertoara | Upravljanje projekcijama | Slučajeva upotrebe, Klasni, Paketa | TEST-04 | Da |
+| FR-14 – Upravljanje nalozima zaposlenih | Kontrola zaposlenih i njihovih uloga | Upravljanje korisničkim nalozima | Slučajeva upotrebe, Klasni, Paketa | TEST-05, TEST-24 | Delimično |
+| FR-15 – Upravljanje podacima o filmovima | Priprema i održavanje repertoara | Upravljanje filmovima | Slučajeva upotrebe, Klasni | TEST-09 | Da |
+| FR-16 – Pretraga filmova po nazivu | Brže pronalaženje filmova | Pretraga repertoara | — | TEST-10 | Da |
+| FR-17 – Filtriranje projekcija po datumu | Lakše planiranje posete | Filtriranje projekcija | — | TEST-11 | Da |
+| FR-18 – Pregled ukupne cene | Transparentnost naplate | Pregled kupovine (SC-01) | Aktivnosti (posredno) | TEST-12 | Da |
+| FR-19 – Označavanje rasprodatih projekcija | Informisanje o dostupnosti karata | Pregled dostupnosti projekcije | — | TEST-13 | Da |
+| FR-20 – Prikaz preostalog vremena | Informisanje o isteku zaključavanja | Praćenje vremena plaćanja (SC-01) | Stanja, Aktivnosti (posredno) | TEST-14 | Da |
+| FR-21 – Preuzimanje elektronske karte | Dostupnost karata nezavisno od elektronske pošte | Preuzimanje karata | Slučajeva upotrebe, Aktivnosti | TEST-15 | Da |
+| FR-22 – Štampanje karata na blagajni | Podrška fizičkoj prodaji | Štampanje izdatih karata | — | TEST-16 | Da |
+| FR-23 – Evidencija kanala prodaje | Praćenje porekla prodaje | Evidentiranje prodaje | Slučajeva upotrebe, Klasni, Objektni, Komponenti | TEST-17 | Da |
+| FR-24 – Pregled prodaje po projekciji | Kontrola prodaje | Pregled evidencije prodaje | Slučajeva upotrebe | TEST-18 | Da |
+| FR-25 – Dnevni pregled prodaje | Kontrola dnevnih prihoda | Pregled dnevne prodaje | — | TEST-19 | Da |
+| FR-26 – Pregled sopstvenih prodaja | Praćenje rada operatera | Pregled prodaja operatera | — | TEST-20 | Da |
+| FR-27 – Ponovno slanje karata | Rešavanje problema sa dostavom | Ponovno slanje elektronskih karata | — | TEST-21 | Da |
+| FR-28 – Zatvaranje prodaje | Sprečavanje prodaje nakon početka projekcije | Provera termina projekcije | — | TEST-22 | Da |
+| FR-29 – Evidencija administrativnih izmena | Praćenje administrativnih aktivnosti | Pregled istorije izmena | — | TEST-23 | Da |
+| NFR-01 – Bezbednost korisničkih naloga | Zaštita podataka i pristupa | Prijava, odjava i provera ovlašćenja | Paketa, Komponenti | TEST-05, TEST-24, TEST-25 | Delimično |
+| NFR-02 – Brzina odziva aplikacije | Brz prikaz podataka | Pregled repertoara i slobodnih mesta | Raspoređivanja (posredno) | — | Ne |
+| NFR-03 – Pouzdanost evidencije i konkurentnost prodaje | Sprečavanje duple prodaje | Onlajn kupovina i izdavanje na blagajni (SC-01, SC-02) | Raspoređivanja, Komponenti, Sekvence, Stanja | TEST-06, TEST-07, TEST-08, TEST-26 | Delimično |
+| NFR-04 – Upotrebljivost korisničkog interfejsa | Jednostavno korišćenje aplikacije | Kupovina i izdavanje karata | Aktivnosti (posredno) | — | Ne |
+| NFR-05 – Održavanje i kompatibilnost | Rad u različitim pregledačima i zaštita podataka | — | Raspoređivanja (posredno) | — | Ne |
+
+Oznaka „—“ označava da odgovarajući dijagram ili poseban test slučaj trenutno nije utvrđen u dokumentaciji.
