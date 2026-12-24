@@ -875,31 +875,135 @@ U nastavku je prikazano osam osnovnih test slučajeva: četiri uspešna, dva nei
 
 ## 7.7. Dopunske provere funkcionalnih zahteva
 
-TEST-09 (FR-15): Film sa trajanjem 120 minuta može se sačuvati; unos trajanja 0 se odbija.
+### TEST-09 – Upravljanje podacima o filmovima
 
-TEST-10 (FR-16): Pretraga „primer“ prikazuje film „Primer filma“, a ne prikazuje film „Drugi film“.
+| Polje | Opis |
+|---|---|
+| Povezani zahtev (FR) | FR-15 |
+| Preduslovi | Administrator je prijavljen i ima pristup upravljanju filmovima. |
+| Ulazni podaci | Naziv filma: Primer filma. Opis: Domaći igrani film. Trajanje: 120 minuta i 0 minuta. |
+| Koraci izvršavanja | 1. Administrator otvara stranicu za dodavanje filmova.<br>2. Unosi naziv, opis i trajanje od 120 minuta.<br>3. Čuva podatke i proverava listu filmova.<br>4. Otvara izmenu istog filma.<br>5. Menja trajanje na 0 minuta i pokušava da sačuva izmene. |
+| Očekivani rezultat | Film sa trajanjem od 120 minuta uspešno je sačuvan. Aplikacija odbija unos trajanja od 0 minuta, prikazuje obaveštenje o grešci i zadržava prethodno trajanje filma. |
 
-TEST-11 (FR-17): Izbor 15.12.2026. prikazuje projekcije tog dana, ali ne i projekcije 16.12.2026.
+### TEST-10 – Pretraga filmova po nazivu
 
-TEST-12 (FR-18): Za tri karte po 400 RSD prikazuje se ukupno 1.200 RSD pre prelaska na plaćanje.
+| Polje | Opis |
+|---|---|
+| Povezani zahtev (FR) | FR-16 |
+| Preduslovi | U repertoaru postoje aktivni filmovi „Primer filma“ i „Drugi film“. |
+| Ulazni podaci | Tekst pretrage: „primer“ i „PRIMER“. |
+| Koraci izvršavanja | 1. Posetilac otvara stranicu sa repertoarom.<br>2. U polje za pretragu unosi „primer“.<br>3. Proverava rezultate pretrage.<br>4. Ponavlja pretragu unosom „PRIMER“.<br>5. Upoređuje dobijene rezultate. |
+| Očekivani rezultat | U oba slučaja aplikacija prikazuje film „Primer filma“, dok se film „Drugi film“ ne prikazuje. Pretraga ne zavisi od veličine slova. |
 
-TEST-13 (FR-19): Za 60 prodatih od 60 mesta prikazuje se oznaka „Rasprodato“ i dugme za kupovinu je onemogućeno.
+### TEST-11 – Filtriranje projekcija po datumu
 
-TEST-14 (FR-20): Po početku plaćanja prikazuje se 10:00, a nakon isteka prikazuje se obaveštenje o isteku.
+| Polje | Opis |
+|---|---|
+| Povezani zahtev (FR) | FR-17 |
+| Preduslovi | U testnom okruženju postoje aktivne projekcije za dva različita datuma. |
+| Ulazni podaci | Prva projekcija: 15.12.2026. u 18:00. Druga projekcija: 16.12.2026. u 20:00. |
+| Koraci izvršavanja | 1. Posetilac otvara repertoar.<br>2. Bira datum 15.12.2026.<br>3. Proverava prikazane projekcije.<br>4. Menja datum na 16.12.2026.<br>5. Ponovo proverava prikazane projekcije. |
+| Očekivani rezultat | Aplikacija prikazuje samo projekcije koje odgovaraju izabranom datumu. Projekcije drugih datuma nisu prikazane. |
 
-TEST-15 (FR-21): Nakon kupovine dve karte PDF sadrži obe jedinstvene oznake i QR kodove; pre plaćanja preuzimanje nije dostupno.
+### TEST-12 – Pregled ukupne cene pre plaćanja
 
-TEST-16 (FR-22): Ponovno otvaranje prikaza za štampu iste karte ne menja broj prodatih mesta niti oznaku karte.
+| Polje | Opis |
+|---|---|
+| Povezani zahtev (FR) | FR-18 |
+| Preduslovi | Projekcija je dostupna za kupovinu i ima najmanje tri slobodna mesta. |
+| Ulazni podaci | Film: Primer filma. Termin: 20:00. Broj karata: 3. Cena jedne karte: 400 RSD. |
+| Koraci izvršavanja | 1. Posetilac bira film i termin projekcije.<br>2. Bira tri karte.<br>3. Otvara pregled kupovine.<br>4. Proverava podatke o filmu, terminu, broju karata, pojedinačnoj i ukupnoj ceni. |
+| Očekivani rezultat | Pre prelaska na plaćanje aplikacija prikazuje izabrani film, termin, tri karte po ceni od 400 RSD i ukupan iznos od 1.200 RSD. |
 
-TEST-17 (FR-23): Jedna onlajn i jedna blagajnička prodaja imaju različite oznake kanala, a druga sadrži identifikator operatera.
+### TEST-13 – Označavanje rasprodatih projekcija
 
-TEST-18 (FR-24): Za pet karata po 400 RSD prikazuje se pet prodatih karata i 2.000 RSD.
+| Polje | Opis |
+|---|---|
+| Povezani zahtev (FR) | FR-19 |
+| Preduslovi | Projekcija je aktivna i sva mesta u sali su prodata. |
+| Ulazni podaci | Kapacitet sale: 60 mesta. Prodata mesta: 60. Slobodna mesta: 0. |
+| Koraci izvršavanja | 1. Posetilac otvara repertoar.<br>2. Pronalazi projekciju za koju su sva mesta prodata.<br>3. Proverava oznaku dostupnosti projekcije.<br>4. Pokušava da započne kupovinu karte. |
+| Očekivani rezultat | Aplikacija prikazuje oznaku „Rasprodato“ i broj slobodnih mesta 0. Dugme za kupovinu je onemogućeno i nova kupovina nije moguća. |
 
-TEST-19 (FR-25): Za dve onlajn i tri blagajničke karte istog dana prikazuje se ukupno pet, sa odgovarajućim podzbirovima.
+### TEST-14 – Prikaz preostalog vremena za plaćanje
 
-TEST-20 (FR-26): Operater A vidi svoju prodaju, ali ne i prodaju operatera B.
+| Polje | Opis |
+|---|---|
+| Povezani zahtev (FR) | FR-20 |
+| Preduslovi | Posetilac je izabrao dostupno mesto i započeo proces plaćanja. |
+| Ulazni podaci | Trajanje zaključavanja: 10 minuta. Početak plaćanja: 18:00:00. Rezultat servisa: TIMEOUT. |
+| Koraci izvršavanja | 1. Posetilac prelazi na stranicu za plaćanje.<br>2. Proverava početnu vrednost brojača.<br>3. Nakon jednog minuta proverava preostalo vreme.<br>4. Ne završava plaćanje.<br>5. Proverava prikaz nakon isteka deset minuta. |
+| Očekivani rezultat | Na početku plaćanja brojač prikazuje 10:00, a nakon jednog minuta 09:00. Kada brojač dostigne 00:00, aplikacija prikazuje obaveštenje o isteku vremena za plaćanje. |
 
-TEST-21 (FR-27): Ponovno slanje zadržava iste oznake karata i ne povećava broj prodatih mesta.
+### TEST-15 – Preuzimanje elektronskih karata
+
+| Polje | Opis |
+|---|---|
+| Povezani zahtev (FR) | FR-21 |
+| Preduslovi | Projekcija ima najmanje dva slobodna mesta. Simulirani servis za plaćanje je dostupan. |
+| Ulazni podaci | Broj karata: 2. Cena karte: 400 RSD. Ukupan iznos: 800 RSD. Rezultat plaćanja: SUCCESS. |
+| Koraci izvršavanja | 1. Posetilac bira dve karte.<br>2. Proverava da li je preuzimanje dostupno pre plaćanja.<br>3. Završava plaćanje.<br>4. Nakon potvrde plaćanja bira opciju za preuzimanje karata.<br>5. Otvara preuzeti PDF dokument i proverava njegov sadržaj. |
+| Očekivani rezultat | Pre uspešnog plaćanja preuzimanje nije dostupno. Nakon plaćanja posetilac može preuzeti PDF dokument koji sadrži dve karte sa različitim jedinstvenim oznakama i pripadajućim QR kodovima. |
+
+### TEST-16 – Štampanje karata na blagajni
+
+| Polje | Opis |
+|---|---|
+| Povezani zahtev (FR) | FR-22 |
+| Preduslovi | Operater je prijavljen i postoji prethodno izdata karta. |
+| Ulazni podaci | Oznaka karte: K-001. Broj prodatih mesta: 25. |
+| Koraci izvršavanja | 1. Operater otvara evidenciju izdatih karata.<br>2. Pronalazi kartu K-001.<br>3. Otvara prikaz za štampu.<br>4. Zatvara prikaz i ponovo ga otvara za istu kartu.<br>5. Proverava oznaku karte i broj prodatih mesta. |
+| Očekivani rezultat | Operater može ponovo otvoriti prikaz za štampu. Oznaka karte ostaje K-001, broj prodatih mesta ostaje 25 i nova prodaja nije evidentirana. |
+
+### TEST-17 – Evidencija kanala prodaje
+
+| Polje | Opis |
+|---|---|
+| Povezani zahtev (FR) | FR-23 |
+| Preduslovi | Projekcija je dostupna za prodaju na oba kanala. Operater je prijavljen. |
+| Ulazni podaci | Projekcija: P-001. Cena karte: 400 RSD. Nalog operatera: operater01. Broj karata po prodaji: 1. |
+| Koraci izvršavanja | 1. Posetilac uspešno kupuje jednu kartu onlajn.<br>2. Operater izdaje drugu kartu na blagajni za istu projekciju.<br>3. Administrator otvara evidenciju prodaje.<br>4. Proverava vreme, projekciju, broj karata, iznose i kanale obe prodaje.<br>5. Proverava identifikator operatera kod blagajničke prodaje. |
+| Očekivani rezultat | Evidentirane su dve prodaje od po 400 RSD sa različitim oznakama kanala prodaje. Prodaja na blagajni povezana je sa nalogom operater01. |
+
+### TEST-18 – Pregled prodaje po projekciji
+
+| Polje | Opis |
+|---|---|
+| Povezani zahtev (FR) | FR-24 |
+| Preduslovi | Administrator je prijavljen i za izabranu projekciju postoji pet uspešno prodatih karata. |
+| Ulazni podaci | Projekcija: P-001. Broj prodatih karata: 5. Cena jedne karte: 400 RSD. |
+| Koraci izvršavanja | 1. Administrator otvara pregled prodaje.<br>2. Bira projekciju P-001.<br>3. Proverava broj prodatih karata.<br>4. Upoređuje prikazani iznos sa ručno izračunatom ukupnom cenom. |
+| Očekivani rezultat | Aplikacija prikazuje pet prodatih karata i ukupan iznos od 2.000 RSD za izabranu projekciju. |
+
+### TEST-19 – Dnevni pregled prodaje
+
+| Polje | Opis |
+|---|---|
+| Povezani zahtev (FR) | FR-25 |
+| Preduslovi | Administrator je prijavljen. Za izabrani datum postoje evidentirane prodaje na oba kanala. |
+| Ulazni podaci | Datum: 15.12.2026. Onlajn prodate karte: 2. Karte prodate na blagajni: 3. Cena jedne karte: 400 RSD. |
+| Koraci izvršavanja | 1. Administrator otvara dnevni pregled prodaje.<br>2. Bira datum 15.12.2026.<br>3. Proverava broj i iznos onlajn prodatih karata.<br>4. Proverava broj i iznos karata prodatih na blagajni.<br>5. Proverava ukupan broj karata i dnevni iznos. |
+| Očekivani rezultat | Aplikacija prikazuje dve onlajn prodate karte u iznosu od 800 RSD i tri karte prodate na blagajni u iznosu od 1.200 RSD. Ukupno je prodato pet karata u iznosu od 2.000 RSD. |
+
+### TEST-20 – Pregled sopstvenih prodaja
+
+| Polje | Opis |
+|---|---|
+| Povezani zahtev (FR) | FR-26 |
+| Preduslovi | Postoje dva aktivna naloga operatera sa evidentiranim prodajama. |
+| Ulazni podaci | Operater A: operater01, prodaja PR-001. Operater B: operater02, prodaja PR-002. Datum obe prodaje: 15.12.2026. |
+| Koraci izvršavanja | 1. Operater A se prijavljuje na svoj nalog.<br>2. Otvara pregled sopstvenih prodaja.<br>3. Bira datum 15.12.2026.<br>4. Proverava da li je prikazana prodaja PR-001.<br>5. Proverava da li je prikazana prodaja PR-002.<br>6. Bira datum za koji nema evidentiranih prodaja. |
+| Očekivani rezultat | Operater A vidi svoju prodaju PR-001, dok prodaja PR-002 nije prikazana. Za datum bez evidentiranih prodaja aplikacija prikazuje praznu listu. |
+
+### TEST-21 – Ponovno slanje elektronskih karata
+
+| Polje | Opis |
+|---|---|
+| Povezani zahtev (FR) | FR-27 |
+| Preduslovi | Administrator je prijavljen. Postoji uspešna onlajn kupovina za koju su već generisane dve elektronske karte. |
+| Ulazni podaci | Oznake karata: K-001 i K-002. Adresa kupca: marko.test@example.com. Broj prodatih mesta: 30. |
+| Koraci izvršavanja | 1. Administrator pronalazi postojeću kupovinu.<br>2. Proverava oznake karata i broj prodatih mesta.<br>3. Bira opciju za ponovno slanje karata.<br>4. Proverava status slanja i sadržaj primljene poruke u testnom sandučetu.<br>5. Ponovo proverava oznake karata i broj prodatih mesta. |
+| Očekivani rezultat | Karte su ponovo poslate na originalnu adresu kupca. Oznake K-001 i K-002 ostaju nepromenjene, broj prodatih mesta ostaje 30 i nova prodaja nije evidentirana. Administrator može pregledati status slanja. |
 
 ### TEST-22 – Granična provera zatvaranja prodaje karata
 
