@@ -905,6 +905,26 @@ TEST-22 (FR-28): Za projekciju u 20:00 novi pokušaj kupovine u 20:01 se odbija 
 
 TEST-23 (FR-29): Nakon izmene naziva filma evidentira se nalog administratora, vreme i identifikator filma.
 
+### TEST-24 – Prijava zaposlenih
+
+| Polje | Opis |
+|---|---|
+| Povezani zahtev (FR) | FR-10 |
+| Preduslovi | Postoje aktivni nalozi operatera i administratora i jedan deaktivirani nalog operatera. |
+| Ulazni podaci | Korisnička imena: operater01, admin01, operater02 (deaktiviran). Test lozinka: Test123! |
+| Koraci izvršavanja | 1. Korisnik otvara stranicu za prijavu.<br>2. Unosi ispravne podatke aktivnog operatera i potvrđuje prijavu.<br>3. Proverava dostupne funkcionalnosti i odjavljuje se.<br>4. Ponavlja postupak sa nalogom administratora.<br>5. Pokušava prijavu sa pogrešnom lozinkom.<br>6. Pokušava prijavu sa deaktiviranim nalogom. |
+| Očekivani rezultat | Operater i administrator dobijaju pristup funkcionalnostima u skladu sa svojim ovlašćenjima. Aplikacija odbija prijavu sa pogrešnom lozinkom ili deaktiviranim nalogom i prikazuje odgovarajuće obaveštenje. |
+
+### TEST-25 – Odjava zaposlenih
+
+| Polje | Opis |
+|---|---|
+| Povezani zahtev (FR) | FR-11 |
+| Preduslovi | Korisnik je uspešno prijavljen kao operater ili administrator. |
+| Ulazni podaci | Aktivni test nalozi operater01 i admin01. |
+| Koraci izvršavanja | 1. Korisnik otvara stranicu kojoj mogu pristupiti samo prijavljeni zaposleni.<br>2. Korisnik pritiska dugme „Odjava“.<br>3. Proverava da li je vraćen na stranicu za prijavu.<br>4. Pokušava da se vrati na prethodnu stranicu pomoću dugmeta „Nazad“.<br>5. Pokušava direktno da pristupi zaštićenoj stranici putem njene adrese.<br>6. Postupak se ponavlja za drugu korisničku ulogu. |
+| Očekivani rezultat | Aplikacija prekida korisničku sesiju i vraća korisnika na stranicu za prijavu. Pristup zaštićenim funkcionalnostima nije moguć bez ponovne prijave. |
+
 # 8. NEFUNKCIONALNI ZAHTEVI
 
 ## NFR-01 – Bezbednost korisničkih naloga
