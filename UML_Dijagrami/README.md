@@ -7,8 +7,8 @@ U nastavku se nalazi pregled svih 9 UML dijagrama sistema sa kratkim objašnjenj
 ## 1. Dijagram slučajeva upotrebe (Use Case)
 
 - **Status:** Završeno
-- **Izvorni model za uređivanje (StarUML):** [`use_case/usecase-v7.mdj`](./usecase/usecase-v7.mdj)
-- **Slika:** [`use_case/Usecase.png`](./usecase/Usecase.png)
+- **Izvorni model za uređivanje (StarUML):** [`usecase/usecase-v7.mdj`](./usecase/usecase-v7.mdj)
+- **Slika:** [`usecase/Usecase.png`](./usecase/Usecase.png)
 - **Povezani zahtevi:** FR-01, FR-02, FR-03, FR-04, FR-06, FR-07, FR-09, FR-10, FR-11, FR-12, FR-13, FR-14, FR-15, FR-21, FR-23, FR-24.
 - **Opis:** Dijagram prikazuje tri glavne korisničke uloge (Operater, Administrator i Posetilac) i spoljni servis za plaćanje. Prikazani su slučajevi upotrebe za prodaju karata na blagajni uz automatsko evidentiranje prodaje i proveru slobodnih mesta, prijavu i odjavu zaposlenih, pregled evidencije prodaje, administriranje filmova, projekcija i naloga zaposlenih sa dodelom uloga, kao i proces onlajn kupovine koji obuhvata pregled repertoara, izbor mesta, unos podataka kupca, elektronsko plaćanje i preuzimanje karata.
 
