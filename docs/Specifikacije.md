@@ -906,14 +906,15 @@ Prihvatno testiranje (Acceptance testing): Proverava se da li sistem ispunjava p
 
 ## 7.3. Odgovornosti tokom testiranja
 
-| Uloga | Odgovornost |
+| Ime i prezime | Odgovornost |
 | --- | --- |
-| Član tima zadužen za razvoj | Ispravka grešaka i jedinično testiranje svojih modula. |
-| Član tima zadužen za testiranje | Izvršavanje test slučajeva, evidentiranje rezultata i prijava grešaka. |
-| Član tima zadužen za dokumentaciju | Evidentiranje rezultata provera i ažuriranje specifikacije. |
-| Administrator – test korisnik | Provera administrativnih funkcionalnosti i korisničkih ovlašćenja. |
-| Operater – test korisnik | Provera prodaje karata na fizičkoj blagajni. |
-| Predstavnik Centra kulture | Učešće u prihvatnom testiranju i potvrda poslovnih pravila. |
+| Nemanja Jovanović | Provera funkcionalnih zahteva, testiranje administrativnih funkcionalnosti i korisničkih ovlašćenja. |
+| Ognjen Bojković | Priprema i dopuna test slučajeva, testiranje onlajn kupovine, plaćanja i privremenog zaključavanja mesta, evidentiranje rezultata i ažuriranje dokumentacije. |
+| Lav Dabić | Testiranje izdavanja karata na blagajni, provera dostupnosti mesta i usklađenosti UML dijagrama sa funkcionalnim zahtevima. |
+
+Svi članovi projektnog tima učestvovaće u završnom testiranju, prijavljivanju uočenih grešaka i ponovnoj proveri nakon izvršenih ispravki.
+
+Za proveru korisničkih ovlašćenja koristiće se test nalozi administratora i operatera. Predstavnik Centra kulture učestvovaće u prihvatnom testiranju i potvrđivanju poslovnih pravila.
 
 ## 7.4. Test okruženje
 
@@ -1401,15 +1402,73 @@ Ovo poglavlje definiše organizaciju projektnog tima, podelu poslova, etape razv
 
 ## 10.1. Organizacija projektnog tima
 
+Projektni tim čine tri člana koji su međusobno podelili obaveze tokom izrade projektne dokumentacije i UML modela.
+
 | Član tima | Ime i prezime | Zaduženja |
 | --- | --- | --- |
-| Član 1 |  | Koordinacija projekta, analiza zahteva, organizacija rada i kontrola dokumentacije. |
-| Član 2 |  | Projektovanje sistema, baza podataka i razvoj administrativnog modula. |
-| Član 3 |  | Razvoj javnog dela sistema, onlajn kupovine i modula za plaćanje. |
-| Član 4 |  | Razvoj modula za blagajnu, testiranje, kontrola kvaliteta i korisnička uputstva. |
+| Član 1 | Nemanja Jovanović | Izrada prvobitne projektne specifikacije, kreiranje i organizacija GitHub repozitorijuma, dodavanje projektne dokumentacije i izrada tri UML dijagrama. |
+| Član 2 | Ognjen Bojković | Izrada tri UML dijagrama, revizija i ispravka celokupne projektne dokumentacije, dopuna funkcionalnih i nefunkcionalnih zahteva, izrada i dopuna test slučajeva, scenarija korišćenja, matrice sledljivosti i zapisa o arhitekturnoj odluci (ADR). |
+| Član 3 | Lav Dabić | Izrada tri UML dijagrama i dorada dva UML dijagrama u skladu sa dobijenim povratnim informacijama. |
 
-Svi članovi tima učestvuju u međusobnoj proveri rada i završnom testiranju sistema.
+Svi članovi tima učestvuju u međusobnoj proveri rada i usklađivanju projektne dokumentacije.
 
+## 10.2. Etape realizacije projekta
+
+### Etapa 1 – Analiza i prikupljanje zahteva
+
+**Aktivnosti**
+
+Analiza projektnog zadatka, priprema pitanja za sastanak sa naručiocem, prikupljanje odgovora, provera pretpostavki i definisanje funkcionalnih i nefunkcionalnih zahteva.
+
+**Odgovorni**
+
+Nemanja Jovanović i Ognjen Bojković, uz konsultacije sa Lavom Dabićem.
+
+### Etapa 2 – Projektovanje sistema
+
+**Aktivnosti**
+
+Izrada UML modela, definisanje arhitekture, projektovanje baze podataka, definisanje odnosa između korisničkih uloga, projekcija, mesta i karata, kao i načina komunikacije sa servisom za plaćanje.
+
+**Odgovorni**
+
+Nemanja Jovanović, Ognjen Bojković i Lav Dabić. Svaki član tima zadužen je za izradu tri UML dijagrama.
+
+### Etapa 3 – Razvoj sistema
+
+**Aktivnosti**
+
+Planirana je izrada javnog dela, pregleda filmova i projekcija, onlajn kupovine, upravljanja mestima, blagajne, administrativnog modula, elektronskih karata i povezivanje sa simuliranim servisom za plaćanje.
+
+**Planirana raspodela odgovornosti**
+
+- Nemanja Jovanović – baza podataka, administrativni modul i upravljanje korisničkim nalozima.
+- Ognjen Bojković – javni deo, onlajn kupovina, elektronske karte i povezivanje sa servisom za plaćanje.
+- Lav Dabić – modul za rad na blagajni, upravljanje sedištima i evidencija prodaje.
+
+### Etapa 4 – Testiranje i ispravke
+
+**Aktivnosti**
+
+Jedinično, integraciono i sistemsko testiranje, izvršavanje test slučajeva od TEST-01 do TEST-26, evidentiranje i otklanjanje grešaka i provera nefunkcionalnih zahteva.
+
+**Odgovorni**
+
+Ognjen Bojković, Nemanja Jovanović i Lav Dabić, prema raspodeli odgovornosti definisanoj u poglavlju 7.3.
+
+### Etapa 5 – Dokumentacija i završna prezentacija
+
+**Aktivnosti**
+
+Izrada korisničkih i administratorskih uputstava, dopuna tehničke dokumentacije, završna provera specifikacije, usklađivanje UML dijagrama, organizacija GitHub repozitorijuma i priprema završne prezentacije.
+
+**Odgovorni**
+
+- Ognjen Bojković – završna revizija i ispravka projektne dokumentacije.
+- Nemanja Jovanović – organizacija GitHub repozitorijuma i postavljanje dokumentacije.
+- Lav Dabić – provera i dorada UML dijagrama.
+
+Sva tri člana učestvuju u pripremi i realizaciji završne prezentacije.
 ## 10.2. Etape realizacije projekta
 
 ### Etapa 1 – Analiza i prikupljanje zahteva
