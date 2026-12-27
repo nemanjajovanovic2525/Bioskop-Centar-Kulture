@@ -1469,37 +1469,6 @@ Izrada korisničkih i administratorskih uputstava, dopuna tehničke dokumentacij
 - Lav Dabić – provera i dorada UML dijagrama.
 
 Sva tri člana učestvuju u pripremi i realizaciji završne prezentacije.
-## 10.2. Etape realizacije projekta
-
-### Etapa 1 – Analiza i prikupljanje zahteva
-
-Aktivnosti: Analiza dokumenta; priprema pitanja za sastanak; prikupljanje odgovora; provera pretpostavki; konačno definisanje funkcionalnih i nefunkcionalnih zahteva.
-
-Odgovorni: Član 1 i svi članovi tima.
-
-### Etapa 2 – Projektovanje sistema
-
-Aktivnosti: Izrada UML modela; definisanje arhitekture; projektovanje baze podataka; definisanje odnosa između korisničkih uloga, projekcija, mesta i karata; definisanje komunikacije sa Servisom za plaćanje.
-
-Odgovorni: Član 1 i Član 2.
-
-### Etapa 3 – Razvoj sistema
-
-Aktivnosti: Izrada javnog dela, pregleda filmova i projekcija, onlajn kupovine, upravljanja mestima, blagajne, administrativnog modula, elektronskih karata i povezivanje sa simuliranim servisom plaćanja.
-
-Odgovorni: Članovi 2, 3 i 4.
-
-### Etapa 4 – Testiranje i ispravke
-
-Aktivnosti: Jedinično, integraciono i sistemsko testiranje; izvršavanje TEST-01 do TEST-26; evidentiranje i otklanjanje grešaka; provera nefunkcionalnih zahteva.
-
-Odgovorni: Član 4 i svi članovi tima.
-
-### Etapa 5 – Dokumentacija i završna prezentacija
-
-Aktivnosti: Korisnička i administratorska uputstva; dopuna tehničke dokumentacije; provera specifikacije; priprema demonstracije i završna prezentacija.
-
-Odgovorni: Član 1 i svi članovi tima.
 
 ## 10.3. MoSCoW prioritizacija
 
