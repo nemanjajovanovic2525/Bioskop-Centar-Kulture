@@ -208,7 +208,7 @@ Sistem predviđa tri osnovne kategorije korisnika: posetioca, operatera i admini
 
 1. Posetilac otvara javnu stranicu sistema.
 2. Pregleda dostupne filmove i projekcije.
-3. Bira željenu projekciju i broj karata.
+3. Bira željenu projekciju i konkretna slobodna sedišta prema oznaci reda i broju sedišta.
 4. Unosi ime i prezime, kao i adresu elektronske pošte.
 5. Sistem prikazuje pregled kupovine i ukupan iznos.
 6. Posetilac potvrđuje kupovinu i prelazi na servis za plaćanje.
@@ -359,17 +359,45 @@ Prva verzija neće sadržati integraciju sa fizičkim skenerima na ulazu, automa
 
 ## 4.4. Pregled kupovine pre plaćanja – Posetilac
 
-**Opis ekrana:** Ovaj ekran prikazuje sve važne informacije o kupovini pre nego što posetilac pređe na servis za plaćanje. Posetilac treba jasno da vidi koji film gleda, koju projekciju je izabrao, koliko karata kupuje, cenu jedne karte i ukupan iznos koji treba da plati.
+**Opis ekrana**  
+Posetilac vidi naziv filma, datum i vreme projekcije, salu, oznake izabranih sedišta, broj karata, cenu jedne karte i ukupan iznos za plaćanje.
 
-Onlajn kupovina završava se isključivo elektronskim plaćanjem; kupovina na fizičkoj blagajni je zaseban proces.
+**Opis rada**  
+Posetilac bira projekciju i na rasporedu sale označava željena slobodna sedišta. Oznake redova i brojevi sedišta omogućavaju mu da pronađe konkretna mesta. Slobodna, privremeno zaključana i prodata mesta jasno se razlikuju. Dostupnost svakog sedišta vodi se zasebno za svaku projekciju.
 
-**Opis rada:** Podaci prikazani na ekranu automatski se preuzimaju iz prethodno izvršenog izbora posetioca. Ukupan iznos se računa na osnovu broja karata i pojedinačne cene.
+Posetilac unosi ime, prezime i adresu elektronske pošte, a zatim proverava podatke o kupovini. Broj karata odgovara broju izabranih sedišta.
 
-**Formula:** Ukupan iznos = Broj karata × Cena pojedinačne karte.
+**Ukupan iznos** = broj karata × cena jedne karte.
 
-Nakon pritiska na dugme „NASTAVI NA PLAĆANJE“, sistem proverava dostupnost mesta i privremeno ih zaključava dok traje proces plaćanja. Ako mesta više nisu dostupna, posetilac dobija odgovarajuće obaveštenje i ne može nastaviti kupovinu za nedostupna mesta.
+Ako posetilac izabere sedišta E4 i E5, a cena jedne karte je 400 RSD, pregled kupovine prikazuje dve karte i ukupan iznos od 800 RSD.
 
-**Zadatak koji korisnik završava:** Posetilac završava proveru podataka o izabranoj kupovini, unosi kontakt podatke i potvrđuje nameru da plati odabrane bioskopske karte.
+Kada posetilac izabere „NASTAVI NA PLAĆANJE“, ponovo se proverava dostupnost svih izabranih sedišta. Ako su sva slobodna, zaključavaju se na 10 minuta i počinje odbrojavanje. Ako je neko sedište u međuvremenu zauzeto, posetilac dobija poruku „Izabrano mesto više nije dostupno“ i može da promeni izbor.
+
+Onlajn kupovina završava se isključivo elektronskim plaćanjem. Nakon potvrde uspešnog plaćanja izabrana sedišta postaju prodata za tu projekciju. Ako servis odbije plaćanje, sedišta se oslobađaju najkasnije 5 sekundi od prijema potvrde o odbijanju. Ako kupovina ne bude završena u roku od 10 minuta, sedišta se oslobađaju po isteku tog roka.
+
+**Zadatak koji korisnik završava**  
+Posetilac proverava izabrana sedišta, kontakt podatke i ukupan iznos, a zatim potvrđuje prelazak na plaćanje.
+
+## 4.5. Izdavanje karata na blagajni – Operater
+
+**Opis ekrana**  
+Operater bira projekciju i pregleda raspored numerisanih sedišta. Za izabranu projekciju vidi kapacitet sale, broj prodatih, privremeno zaključanih i slobodnih mesta, kao i oznake izabranih sedišta i ukupan iznos za naplatu.
+
+<img width="1247" height="410" alt="Lav prodaje karte" src="https://github.com/user-attachments/assets/0f986423-1914-4eba-b789-0b465a58d8e3" />
+
+**Opis rada**  
+Operater se prijavljuje svojim nalogom i bira film i termin projekcije. Na rasporedu sale proverava koja su sedišta slobodna i u dogovoru sa posetiocem bira konkretna mesta. Privremeno zaključana i prodata sedišta nisu dostupna za izbor.
+
+**Broj slobodnih mesta** = kapacitet sale − broj prodatih mesta − broj privremeno zaključanih mesta.
+
+Ako sala ima 60 mesta, a za izabranu projekciju je prodato 47 mesta i nijedno nije zaključano, preostaje 13 slobodnih mesta.
+
+Kada operater potvrdi izdavanje, ponovo se proverava dostupnost izabranih sedišta. Ako je neko od njih u međuvremenu zaključano ili prodato, izdavanje se odbija i operater dobija poruku „Izabrano mesto više nije dostupno“. Ako nema dovoljno slobodnih mesta za traženi broj karata, operater dobija obaveštenje o nedovoljnom broju mesta.
+
+Nakon uspešnog izdavanja prodaja se evidentira pod nalogom operatera. Izabrana sedišta dobijaju status prodatih mesta samo za tu projekciju, a broj slobodnih mesta se ažurira. Za svako sedište generiše se posebna karta sa oznakom sedišta, jedinstvenom oznakom karte i QR kodom.
+
+**Zadatak koji korisnik završava**  
+Operater izdaje karte za sedišta koja je posetilac izabrao i predaje mu karte.
 
 ## 4.5. Izdavanje karata na blagajni – Operater
 
@@ -1305,29 +1333,32 @@ Razvojna i tehnička dokumentacija:
 
 ## 9.2. Nacrt korisničkog uputstva – Izdavanje karata na fizičkoj blagajni
 
-Naziv dokumenta: Uputstvo za Operatera – Izdavanje karata na fizičkoj blagajni. Namena: Uputstvo je namenjeno zaposlenima Centra kulture koji prodaju bioskopske karte na blagajni.
+Ovo uputstvo je namenjeno zaposlenima Centra kulture koji prodaju bioskopske karte na blagajni.
 
-### Korak 1 – Prijava u sistem
+### Korak 1 – Prijava
 
-Operater otvara internet pregledač i pristupa stranici sistema. Na ekranu za prijavu unosi korisničko ime i lozinku i bira „Prijava“. Nakon uspešne prijave prikazuje se početni ekran Operatera.
+Operater otvara stranicu za prijavu, unosi korisničko ime i lozinku i bira „Prijava“. Nakon uspešne prijave otvara se početni ekran operatera.
 
 ### Korak 2 – Izbor projekcije
 
-Operater otvara modul „Izdavanje karata na blagajni“ i bira projekciju. Potrebno je proveriti naziv filma, datum, vreme i salu.
+Operater otvara modul „Izdavanje karata na blagajni“ i bira projekciju. Sa posetiocem proverava naziv filma, datum, vreme i salu.
 
 ### Korak 3 – Provera slobodnih mesta
 
-Sistem prikazuje kapacitet sale, broj izdatih karata, broj privremeno zaključanih mesta i broj slobodnih mesta. Operater proverava da li postoji dovoljan broj slobodnih mesta.
+Operater proverava broj slobodnih mesta i raspored sedišta za izabranu projekciju. Ako nema dovoljno slobodnih mesta, obaveštava posetioca. Privremeno zaključana i prodata sedišta ne mogu se izabrati.
 
-### Korak 4 – Unos broja karata i potvrda
+### Korak 4 – Izbor sedišta i potvrda izdavanja
 
-Operater unosi broj karata i bira „Potvrdi izdavanje“. Sistem ponovo proverava dostupnost u trenutku potvrde. Ako nema dovoljno mesta, izdavanje se odbija i prikazuje se obaveštenje.
+Operater u dogovoru sa posetiocem bira slobodna sedišta prema oznaci reda i broju sedišta. Ako posetilac traži četvrto i peto sedište u redu E, operater bira E4 i E5. Pre potvrde proverava sa posetiocem oznake sedišta, broj karata i ukupan iznos.
+
+Operater potvrđuje izdavanje karata. Tada se ponovo proverava dostupnost svih izabranih sedišta. Ako se pojavi poruka „Izabrano mesto više nije dostupno“, karte se ne izdaju. Operater proverava preostala mesta i sa posetiocem dogovara novi izbor. Ako je u međuvremenu zauzeto i poslednje slobodno mesto, operater obaveštava posetioca da trenutno nema slobodnih mesta.
 
 ### Korak 5 – Završetak prodaje
 
-Ako je izdavanje uspešno, sistem evidentira prodaju pod nalogom prijavljenog Operatera i generiše karte sa jedinstvenim oznakama i QR kodovima. Operater predaje potvrdu ili odštampane karte u skladu sa pravilima Centra kulture.
+Nakon uspešnog izdavanja prodaja se evidentira pod nalogom prijavljenog operatera. Operater proverava da li oznake sedišta na kartama odgovaraju izboru posetioca i da li svaka karta ima jedinstvenu oznaku i QR kod. Zatim predaje posetiocu potvrdu ili odštampane karte u skladu sa pravilima Centra kulture.
 
-Važno: Operater ne sme deliti korisničko ime i lozinku sa drugim zaposlenima. Po završetku rada potrebno je izvršiti odjavu sa sistema.
+**Važno**  
+Operater ne sme deliti korisničko ime i lozinku sa drugim zaposlenima. Po završetku rada odjavljuje se sa svog naloga.
 
 ## 9.3. Nacrt uputstva za instalaciju i održavanje sistema
 
