@@ -1,3 +1,4 @@
+<img width="2240" height="1420" alt="44_Pregled_kupovine" src="https://github.com/user-attachments/assets/24ba1e56-36cd-40f7-8c16-e8aa462673fd" />
 **CENTAR KULTURE**
 
 **SISTEM ZA RAD SA BIOSKOPSKIM KARTAMA**
@@ -374,6 +375,9 @@ Prva verzija neće sadržati integraciju sa fizičkim skenerima na ulazu, automa
 **Opis ekrana**  
 Posetilac vidi naziv filma, datum i vreme projekcije, salu, oznake izabranih sedišta, broj karata, cenu jedne karte i ukupan iznos za plaćanje.
 
+<img width="2240" height="1420" alt="44_Pregled_kupovine" src="https://github.com/user-attachments/assets/f780c780-deac-4950-bfd7-1bd0c675b4a3" />
+
+
 **Opis rada**  
 Posetilac bira projekciju i na rasporedu sale označava željena slobodna sedišta. Oznake redova i brojevi sedišta omogućavaju mu da pronađe konkretna mesta. Slobodna, privremeno zaključana i prodata mesta jasno se razlikuju. Dostupnost svakog sedišta vodi se zasebno za svaku projekciju.
 
@@ -395,7 +399,8 @@ Posetilac proverava izabrana sedišta, kontakt podatke i ukupan iznos, a zatim p
 **Opis ekrana**  
 Operater bira projekciju i pregleda raspored numerisanih sedišta. Za izabranu projekciju vidi kapacitet sale, broj prodatih, privremeno zaključanih i slobodnih mesta, kao i oznake izabranih sedišta i ukupan iznos za naplatu.
 
-<img width="1247" height="410" alt="Lav prodaje karte" src="https://github.com/user-attachments/assets/0f986423-1914-4eba-b789-0b465a58d8e3" />
+<img width="2240" height="1420" alt="45_Blagajna" src="https://github.com/user-attachments/assets/657cbaa4-9370-48f9-9a44-350df81e9731" />
+
 
 **Opis rada**  
 Operater se prijavljuje svojim nalogom i bira film i termin projekcije. Na rasporedu sale proverava koja su sedišta slobodna i u dogovoru sa posetiocem bira konkretna mesta. Privremeno zaključana i prodata sedišta nisu dostupna za izbor.
