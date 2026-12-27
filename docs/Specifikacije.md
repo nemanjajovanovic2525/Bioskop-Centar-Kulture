@@ -722,7 +722,7 @@ Za svako otvoreno pitanje naveden je izvor odgovora i mogući uticaj na obim pro
 
 | Oznaka | Otvoreno pitanje | Ko daje odgovor | Uticaj na obim projekta |
 | --- | --- | --- | --- |
-| OP-01 | Da li su sedišta numerisana? | Uprava Centra kulture | Određuje da li se uvodi izbor konkretnog sedišta ili samo evidencija broja karata. |
+| OP-01 | Kako su označeni redovi u bioskopskoj sali i koliko sedišta ima svaki red? | Uprava Centra kulture | Odgovor je potreban za tačan prikaz rasporeda sedišta prilikom kupovine karata. |
 | OP-02 | Kako se karte proveravaju na ulazu? | Zaposleni na ulazu / blagajni | Određuje da li je dovoljna vizuelna provera QR koda ili je potrebna dodatna funkcionalnost. |
 | OP-03 | Koji način plaćanja se koristi ili planira za onlajn kupovinu? | Uprava Centra kulture | Određuje da li se planira stvarna integracija ili je simulacija dovoljna za školsku verziju. |
 | OP-04 | Ko određuje cenu karata i postoje li različite kategorije cena? | Uprava / zaposleni na blagajni | Može zahtevati proširenje funkcionalnosti za definisanje cena. |
@@ -1359,9 +1359,9 @@ Koji načini plaćanja se koriste na blagajni? Da li Centar kulture planira onla
 
 ### PITANJE 4 – Numeracija sedišta
 
-Da li bioskopska sala ima numerisana sedišta? Da li Posetilac treba da bira konkretan red i sedište ili je dovoljno da kupi određeni broj karata bez izbora tačne pozicije?
+Kako su označeni redovi u bioskopskoj sali i koliko sedišta ima svaki red?
 
-**Zašto pitamo:** Odgovor utiče na bazu podataka, prikaz dostupnosti i ekran za kupovinu.
+**Zašto pitamo:** Ovi podaci su potrebni kako bi raspored sedišta u aplikaciji odgovarao stvarnom rasporedu u bioskopskoj sali.
 
 ### PITANJE 5 – Otkazivanje i promena projekcija
 
