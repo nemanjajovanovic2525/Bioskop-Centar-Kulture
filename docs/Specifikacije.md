@@ -1147,7 +1147,16 @@ U nastavku je prikazano osam osnovnih test slučajeva: četiri uspešna, dva nei
 | Koraci izvršavanja | 1. Posetilac u 19:59 pokušava da kupi jednu kartu onlajn.<br>2. Operater u 19:59 pokušava da izda jednu kartu na blagajni.<br>3. Proverava se uspešnost obe prodaje.<br>4. U 20:00 ponavljaju se pokušaji nove kupovine na oba kanala.<br>5. U 20:01 ponavljaju se isti postupci.<br>6. Proveravaju se evidencija prodaje i broj slobodnih mesta. |
 | Očekivani rezultat | U 19:59 aplikacija dozvoljava kupovinu i izdavanje karata. U 20:00 i 20:01 aplikacija odbija nove pokušaje prodaje na oba kanala. Nakon dve uspešne prodaje pre početka projekcije ostaje osam slobodnih mesta. Odbijeni pokušaji ne menjaju evidenciju prodaje. |
 
-TEST-23 (FR-29): Nakon izmene naziva filma evidentira se nalog administratora, vreme i identifikator filma.
+### TEST-23 – Evidencija administrativnih izmena
+
+| Polje | Opis |
+|---|---|
+| Povezani zahtev (FR) | FR-29 |
+| Vrsta testa | Funkcionalni test |
+| Preduslovi | Administrator je prijavljen na aktivan korisnički nalog. U evidenciji postoji film čiji se naziv može izmeniti. |
+| Ulazni podaci | Korisničko ime administratora: admin01. Identifikator filma: 15. Postojeći naziv: Primer filma. Novi naziv: Novi naziv filma. |
+| Koraci izvršavanja | 1. Administrator otvara pregled filmova.<br>2. Pronalazi film sa identifikatorom 15.<br>3. Bira opciju za izmenu podataka.<br>4. Menja naziv filma iz „Primer filma“ u „Novi naziv filma“.<br>5. Potvrđuje izmenu i beleži vreme potvrde.<br>6. Otvara evidenciju administrativnih izmena.<br>7. Pronalazi zapis o izvršenoj izmeni i proverava njegove podatke. |
+| Očekivani rezultat | Novi naziv filma je sačuvan. Evidencija sadrži zapis sa korisničkim imenom admin01, vremenom izvršene izmene, podatkom da je promenjen naziv filma i identifikatorom filma 15. |
 
 ### TEST-24 – Prijava zaposlenih
 
@@ -1392,7 +1401,7 @@ Odgovorni: Članovi 2, 3 i 4.
 
 ### Etapa 4 – Testiranje i ispravke
 
-Aktivnosti: Jedinično, integraciono i sistemsko testiranje; izvršavanje TEST-01 do TEST-23; evidentiranje i otklanjanje grešaka; provera nefunkcionalnih zahteva.
+Aktivnosti: Jedinično, integraciono i sistemsko testiranje; izvršavanje TEST-01 do TEST-26; evidentiranje i otklanjanje grešaka; provera nefunkcionalnih zahteva.
 
 Odgovorni: Član 4 i svi članovi tima.
 
