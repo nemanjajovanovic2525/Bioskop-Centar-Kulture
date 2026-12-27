@@ -29,7 +29,7 @@
 							"font": "Arial;13;0",
 							"parentStyle": false,
 							"lineStyle": 1,
-							"points": "328:328;328:392"
+							"points": "872:336;872:400"
 						},
 						{
 							"_type": "FreelineEdgeView",
@@ -40,7 +40,7 @@
 							"font": "Arial;13;0",
 							"parentStyle": false,
 							"lineStyle": 1,
-							"points": "328:392;312:412"
+							"points": "872:400;856:420"
 						},
 						{
 							"_type": "FreelineEdgeView",
@@ -51,7 +51,7 @@
 							"font": "Arial;13;0",
 							"parentStyle": false,
 							"lineStyle": 1,
-							"points": "328:392;343:414"
+							"points": "872:400;887:422"
 						},
 						{
 							"_type": "FreelineEdgeView",
@@ -62,7 +62,7 @@
 							"font": "Arial;13;0",
 							"parentStyle": false,
 							"lineStyle": 1,
-							"points": "328:360;352:349"
+							"points": "872:368;896:357"
 						},
 						{
 							"_type": "FreelineEdgeView",
@@ -73,7 +73,7 @@
 							"font": "Arial;13;0",
 							"parentStyle": false,
 							"lineStyle": 1,
-							"points": "328:360;308:349"
+							"points": "872:368;852:357"
 						},
 						{
 							"_type": "EllipseView",
@@ -83,8 +83,8 @@
 							},
 							"font": "Arial;13;0",
 							"parentStyle": false,
-							"left": 312,
-							"top": 288,
+							"left": 856,
+							"top": 296,
 							"width": 32,
 							"height": 42
 						},
@@ -96,8 +96,8 @@
 							},
 							"font": "Arial;13;0",
 							"parentStyle": false,
-							"left": 304,
-							"top": 416,
+							"left": 848,
+							"top": 424,
 							"width": 100,
 							"height": 27,
 							"text": "Operator\n"
@@ -111,7 +111,7 @@
 							"font": "Arial;13;0",
 							"parentStyle": false,
 							"lineStyle": 1,
-							"points": "344:352;656:576"
+							"points": "888:360;1200:584"
 						},
 						{
 							"_type": "FreelineEdgeView",
@@ -122,7 +122,7 @@
 							"font": "Arial;13;0",
 							"parentStyle": false,
 							"lineStyle": 1,
-							"points": "328:880;328:975"
+							"points": "872:888;872:983"
 						},
 						{
 							"_type": "FreelineEdgeView",
@@ -133,7 +133,7 @@
 							"font": "Arial;13;0",
 							"parentStyle": false,
 							"lineStyle": 1,
-							"points": "328:968;353:1001"
+							"points": "872:976;897:1009"
 						},
 						{
 							"_type": "FreelineEdgeView",
@@ -144,7 +144,7 @@
 							"font": "Arial;13;0",
 							"parentStyle": false,
 							"lineStyle": 1,
-							"points": "328:968;306:997"
+							"points": "872:976;850:1005"
 						},
 						{
 							"_type": "FreelineEdgeView",
@@ -155,7 +155,7 @@
 							"font": "Arial;13;0",
 							"parentStyle": false,
 							"lineStyle": 1,
-							"points": "328:928;360:912"
+							"points": "872:936;904:920"
 						},
 						{
 							"_type": "FreelineEdgeView",
@@ -166,7 +166,7 @@
 							"font": "Arial;13;0",
 							"parentStyle": false,
 							"lineStyle": 1,
-							"points": "328:928;299:910"
+							"points": "872:936;843:918"
 						},
 						{
 							"_type": "EllipseView",
@@ -176,8 +176,8 @@
 							},
 							"font": "Arial;13;0",
 							"parentStyle": false,
-							"left": 304,
-							"top": 848,
+							"left": 848,
+							"top": 856,
 							"width": 50,
 							"height": 50
 						},
@@ -190,7 +190,7 @@
 							"font": "Arial;13;0",
 							"parentStyle": false,
 							"lineStyle": 1,
-							"points": "344:1328;345:1413"
+							"points": "888:1336;889:1421"
 						},
 						{
 							"_type": "FreelineEdgeView",
@@ -201,7 +201,7 @@
 							"font": "Arial;13;0",
 							"parentStyle": false,
 							"lineStyle": 1,
-							"points": "344:1408;363:1434"
+							"points": "888:1416;907:1442"
 						},
 						{
 							"_type": "FreelineEdgeView",
@@ -212,7 +212,7 @@
 							"font": "Arial;13;0",
 							"parentStyle": false,
 							"lineStyle": 1,
-							"points": "344:1408;324:1436"
+							"points": "888:1416;868:1444"
 						},
 						{
 							"_type": "FreelineEdgeView",
@@ -223,7 +223,7 @@
 							"font": "Arial;13;0",
 							"parentStyle": false,
 							"lineStyle": 1,
-							"points": "344:1384;319:1359"
+							"points": "888:1392;863:1367"
 						},
 						{
 							"_type": "FreelineEdgeView",
@@ -234,7 +234,7 @@
 							"font": "Arial;13;0",
 							"parentStyle": false,
 							"lineStyle": 1,
-							"points": "376:1368;344:1384"
+							"points": "920:1376;888:1392"
 						},
 						{
 							"_type": "EllipseView",
@@ -244,8 +244,8 @@
 							},
 							"font": "Arial;13;0",
 							"parentStyle": false,
-							"left": 312,
-							"top": 1280,
+							"left": 856,
+							"top": 1288,
 							"width": 64,
 							"height": 50
 						},
@@ -257,8 +257,8 @@
 							},
 							"font": "Arial;13;0",
 							"parentStyle": false,
-							"left": 304,
-							"top": 1448,
+							"left": 848,
+							"top": 1456,
 							"width": 100,
 							"height": 25,
 							"text": "Posetilac"
@@ -272,8 +272,8 @@
 							"font": "Arial;13;0",
 							"parentStyle": false,
 							"showShadow": false,
-							"left": 520,
-							"top": 152,
+							"left": 1064,
+							"top": 160,
 							"width": 912,
 							"height": 1552
 						},
@@ -285,8 +285,8 @@
 							},
 							"font": "Arial;36;0",
 							"parentStyle": false,
-							"left": 608,
-							"top": 184,
+							"left": 1152,
+							"top": 192,
 							"width": 720,
 							"height": 84,
 							"text": "Sistem za prodaju karata – Centar kulture"
@@ -299,8 +299,8 @@
 							},
 							"font": "Arial;13;0",
 							"parentStyle": false,
-							"left": 640,
-							"top": 248,
+							"left": 1184,
+							"top": 256,
 							"width": 240,
 							"height": 64
 						},
@@ -312,8 +312,8 @@
 							},
 							"font": "Arial;13;0",
 							"parentStyle": false,
-							"left": 648,
-							"top": 336,
+							"left": 1192,
+							"top": 344,
 							"width": 240,
 							"height": 64
 						},
@@ -325,8 +325,8 @@
 							},
 							"font": "Arial;13;0",
 							"parentStyle": false,
-							"left": 648,
-							"top": 424,
+							"left": 1192,
+							"top": 432,
 							"width": 248,
 							"height": 64
 						},
@@ -338,8 +338,8 @@
 							},
 							"font": "Arial;13;0",
 							"parentStyle": false,
-							"left": 656,
-							"top": 544,
+							"left": 1200,
+							"top": 552,
 							"width": 232,
 							"height": 64
 						},
@@ -351,8 +351,8 @@
 							},
 							"font": "Arial;13;0",
 							"parentStyle": false,
-							"left": 656,
-							"top": 656,
+							"left": 1200,
+							"top": 664,
 							"width": 232,
 							"height": 64
 						},
@@ -364,8 +364,8 @@
 							},
 							"font": "Arial;13;0",
 							"parentStyle": false,
-							"left": 656,
-							"top": 776,
+							"left": 1200,
+							"top": 784,
 							"width": 216,
 							"height": 64
 						},
@@ -377,8 +377,8 @@
 							},
 							"font": "Arial;13;0",
 							"parentStyle": false,
-							"left": 656,
-							"top": 888,
+							"left": 1200,
+							"top": 896,
 							"width": 216,
 							"height": 64
 						},
@@ -390,8 +390,8 @@
 							},
 							"font": "Arial;13;0",
 							"parentStyle": false,
-							"left": 648,
-							"top": 1000,
+							"left": 1192,
+							"top": 1008,
 							"width": 248,
 							"height": 64
 						},
@@ -403,8 +403,8 @@
 							},
 							"font": "Arial;13;0",
 							"parentStyle": false,
-							"left": 640,
-							"top": 1104,
+							"left": 1184,
+							"top": 1112,
 							"width": 224,
 							"height": 64
 						},
@@ -416,8 +416,8 @@
 							},
 							"font": "Arial;13;0",
 							"parentStyle": false,
-							"left": 632,
-							"top": 1216,
+							"left": 1176,
+							"top": 1224,
 							"width": 224,
 							"height": 64
 						},
@@ -429,8 +429,8 @@
 							},
 							"font": "Arial;13;0",
 							"parentStyle": false,
-							"left": 632,
-							"top": 1328,
+							"left": 1176,
+							"top": 1336,
 							"width": 224,
 							"height": 64
 						},
@@ -442,8 +442,8 @@
 							},
 							"font": "Arial;13;0",
 							"parentStyle": false,
-							"left": 640,
-							"top": 1416,
+							"left": 1184,
+							"top": 1424,
 							"width": 232,
 							"height": 64
 						},
@@ -455,8 +455,8 @@
 							},
 							"font": "Arial;13;0",
 							"parentStyle": false,
-							"left": 640,
-							"top": 1504,
+							"left": 1184,
+							"top": 1512,
 							"width": 256,
 							"height": 64
 						},
@@ -468,8 +468,8 @@
 							},
 							"font": "Arial;13;0",
 							"parentStyle": false,
-							"left": 656,
-							"top": 1592,
+							"left": 1200,
+							"top": 1600,
 							"width": 248,
 							"height": 64
 						},
@@ -481,8 +481,8 @@
 							},
 							"font": "Arial;13;0",
 							"parentStyle": false,
-							"left": 680,
-							"top": 264,
+							"left": 1224,
+							"top": 272,
 							"width": 174,
 							"height": 25,
 							"text": "Prodaj karte na blagajni"
@@ -495,8 +495,8 @@
 							},
 							"font": "Arial;13;0",
 							"parentStyle": false,
-							"left": 712,
-							"top": 352,
+							"left": 1256,
+							"top": 360,
 							"width": 100,
 							"height": 25,
 							"text": "Prijava",
@@ -510,8 +510,8 @@
 							},
 							"font": "Arial;13;0",
 							"parentStyle": false,
-							"left": 200,
-							"top": 368,
+							"left": 744,
+							"top": 376,
 							"width": 100,
 							"height": 25
 						},
@@ -523,8 +523,8 @@
 							},
 							"font": "Arial;13;0",
 							"parentStyle": false,
-							"left": 688,
-							"top": 440,
+							"left": 1232,
+							"top": 448,
 							"width": 176,
 							"height": 51,
 							"text": "Pregled  evidencije prodaje"
@@ -537,8 +537,8 @@
 							},
 							"font": "Arial;13;0",
 							"parentStyle": false,
-							"left": 736,
-							"top": 560,
+							"left": 1280,
+							"top": 568,
 							"width": 100,
 							"height": 25,
 							"text": "Odjava"
@@ -551,8 +551,8 @@
 							},
 							"font": "Arial;13;0",
 							"parentStyle": false,
-							"left": 688,
-							"top": 672,
+							"left": 1232,
+							"top": 680,
 							"width": 184,
 							"height": 51,
 							"text": "Pregled slobodnih mesta"
@@ -565,8 +565,8 @@
 							},
 							"font": "Arial;13;0",
 							"parentStyle": false,
-							"left": 688,
-							"top": 792,
+							"left": 1232,
+							"top": 800,
 							"width": 176,
 							"height": 38,
 							"text": "Upravljanje projekcijnama"
@@ -579,8 +579,8 @@
 							},
 							"font": "Arial;13;0",
 							"parentStyle": false,
-							"left": 696,
-							"top": 904,
+							"left": 1240,
+							"top": 912,
 							"width": 155,
 							"height": 38,
 							"text": "Upravjanje filmova"
@@ -593,8 +593,8 @@
 							},
 							"font": "Arial;13;0",
 							"parentStyle": false,
-							"left": 704,
-							"top": 1016,
+							"left": 1248,
+							"top": 1024,
 							"width": 160,
 							"height": 64,
 							"text": "Pravljenje i dekativiranje naloga zaposlenih"
@@ -607,8 +607,8 @@
 							},
 							"font": "Arial;13;0",
 							"parentStyle": false,
-							"left": 688,
-							"top": 1120,
+							"left": 1232,
+							"top": 1128,
 							"width": 136,
 							"height": 38,
 							"text": "Pregledaj repertoar"
@@ -621,8 +621,8 @@
 							},
 							"font": "Arial;13;0",
 							"parentStyle": false,
-							"left": 672,
-							"top": 1232,
+							"left": 1216,
+							"top": 1240,
 							"width": 144,
 							"height": 38,
 							"text": "Unesi podatke kupca"
@@ -635,8 +635,8 @@
 							},
 							"font": "Arial;13;0",
 							"parentStyle": false,
-							"left": 656,
-							"top": 1344,
+							"left": 1200,
+							"top": 1352,
 							"width": 176,
 							"height": 51,
 							"text": "preuzimanje elektornskih karata",
@@ -650,8 +650,8 @@
 							},
 							"font": "Arial;13;0",
 							"parentStyle": false,
-							"left": 696,
-							"top": 1432,
+							"left": 1240,
+							"top": 1440,
 							"width": 120,
 							"height": 38,
 							"text": "Pregled projekcija"
@@ -664,8 +664,8 @@
 							},
 							"font": "Arial;13;0",
 							"parentStyle": false,
-							"left": 704,
-							"top": 1520,
+							"left": 1248,
+							"top": 1528,
 							"width": 147,
 							"height": 51,
 							"text": "Izbor  projekcije i karata ",
@@ -679,8 +679,8 @@
 							},
 							"font": "Arial;13;0",
 							"parentStyle": false,
-							"left": 720,
-							"top": 1608,
+							"left": 1264,
+							"top": 1616,
 							"width": 100,
 							"height": 38,
 							"text": "placanje karata online",
@@ -694,8 +694,8 @@
 							},
 							"font": "Arial;13;0",
 							"parentStyle": false,
-							"left": 1048,
-							"top": 264,
+							"left": 1592,
+							"top": 272,
 							"width": 224,
 							"height": 50
 						},
@@ -707,8 +707,8 @@
 							},
 							"font": "Arial;13;0",
 							"parentStyle": false,
-							"left": 1096,
-							"top": 1000,
+							"left": 1640,
+							"top": 1008,
 							"width": 256,
 							"height": 64
 						},
@@ -720,8 +720,8 @@
 							},
 							"font": "Arial;13;0",
 							"parentStyle": false,
-							"left": 1112,
-							"top": 1592,
+							"left": 1656,
+							"top": 1600,
 							"width": 216,
 							"height": 56
 						},
@@ -733,8 +733,8 @@
 							},
 							"font": "Arial;13;0",
 							"parentStyle": false,
-							"left": 1096,
-							"top": 272,
+							"left": 1640,
+							"top": 280,
 							"width": 152,
 							"height": 38,
 							"text": "Evidentiraj prodaju"
@@ -747,8 +747,9 @@
 							},
 							"font": "Arial;13;0",
 							"parentStyle": false,
-							"points": "864:296;1024:296;1024:688;880:688",
-							"lineMode": 2
+							"points": "1408:304;1568:304;1568:696;1424:696",
+							"lineMode": 2,
+							"headEndStyle": 1
 						},
 						{
 							"_type": "UMLTextView",
@@ -758,8 +759,8 @@
 							},
 							"font": "Arial;13;0",
 							"parentStyle": false,
-							"left": 896,
-							"top": 664,
+							"left": 1440,
+							"top": 672,
 							"width": 100,
 							"height": 40,
 							"text": "<<include>>"
@@ -772,8 +773,8 @@
 							},
 							"font": "Arial;13;0",
 							"parentStyle": false,
-							"left": 904,
-							"top": 264,
+							"left": 1448,
+							"top": 272,
 							"width": 100,
 							"height": 25,
 							"text": "<<include>>"
@@ -787,7 +788,7 @@
 							"font": "Arial;13;0",
 							"parentStyle": false,
 							"lineStyle": 1,
-							"points": "888:1032;1098:1031",
+							"points": "1432:1040;1642:1039",
 							"lineMode": 2,
 							"headEndStyle": 1
 						},
@@ -799,8 +800,8 @@
 							},
 							"font": "Arial;13;0",
 							"parentStyle": false,
-							"left": 936,
-							"top": 1008,
+							"left": 1480,
+							"top": 1016,
 							"width": 100,
 							"height": 27,
 							"text": "<<include>>\n"
@@ -813,8 +814,8 @@
 							},
 							"font": "Arial;13;0",
 							"parentStyle": false,
-							"left": 1176,
-							"top": 1016,
+							"left": 1720,
+							"top": 1024,
 							"width": 100,
 							"height": 25,
 							"text": "dodela uloga"
@@ -827,8 +828,8 @@
 							},
 							"font": "Arial;13;0",
 							"parentStyle": false,
-							"left": 1168,
-							"top": 1608,
+							"left": 1712,
+							"top": 1616,
 							"width": 137,
 							"height": 38,
 							"text": "pregledaj kupovinu"
@@ -842,7 +843,7 @@
 							"font": "Arial;13;0",
 							"parentStyle": false,
 							"lineStyle": 1,
-							"points": "896:1624;1115:1624",
+							"points": "1440:1632;1659:1632",
 							"lineMode": 2,
 							"headEndStyle": 1
 						},
@@ -854,7 +855,7 @@
 							},
 							"font": "Arial;13;0",
 							"parentStyle": false,
-							"points": "848:1352;1205:1352;1205:1590",
+							"points": "1392:1360;1749:1360;1749:1598",
 							"lineMode": 2,
 							"headEndStyle": 1
 						},
@@ -866,8 +867,8 @@
 							},
 							"font": "Arial;13;0",
 							"parentStyle": false,
-							"left": 1000,
-							"top": 1600,
+							"left": 1544,
+							"top": 1608,
 							"width": 100,
 							"height": 27,
 							"text": "<<include>>\n"
@@ -880,8 +881,8 @@
 							},
 							"font": "Arial;13;0",
 							"parentStyle": false,
-							"left": 1008,
-							"top": 1328,
+							"left": 1552,
+							"top": 1336,
 							"width": 100,
 							"height": 27,
 							"text": "<<include>>\n"
@@ -895,7 +896,7 @@
 							"font": "Arial;13;0",
 							"parentStyle": false,
 							"lineStyle": 1,
-							"points": "880:280;1064:280",
+							"points": "1424:288;1608:288",
 							"lineMode": 2,
 							"headEndStyle": 1
 						},
@@ -908,7 +909,7 @@
 							"font": "Arial;13;0",
 							"parentStyle": false,
 							"lineStyle": 1,
-							"points": "656:576;521:479"
+							"points": "1200:584;1065:487"
 						},
 						{
 							"_type": "FreelineEdgeView",
@@ -919,7 +920,7 @@
 							"font": "Arial;13;0",
 							"parentStyle": false,
 							"lineStyle": 1,
-							"points": "648:456;347:354"
+							"points": "1192:464;891:362"
 						},
 						{
 							"_type": "FreelineEdgeView",
@@ -930,7 +931,7 @@
 							"font": "Arial;13;0",
 							"parentStyle": false,
 							"lineStyle": 1,
-							"points": "648:368;348:354"
+							"points": "1192:376;892:362"
 						},
 						{
 							"_type": "FreelineEdgeView",
@@ -941,7 +942,7 @@
 							"font": "Arial;13;0",
 							"parentStyle": false,
 							"lineStyle": 1,
-							"points": "640:280;348:354"
+							"points": "1184:288;892:362"
 						},
 						{
 							"_type": "FreelineEdgeView",
@@ -952,7 +953,7 @@
 							"font": "Arial;13;0",
 							"parentStyle": false,
 							"lineStyle": 1,
-							"points": "656:688;347:355"
+							"points": "1200:696;891:363"
 						},
 						{
 							"_type": "FreelineEdgeView",
@@ -960,11 +961,11 @@
 							"_parent": {
 								"$ref": "AAAAAAFF+qBtyKM79qY="
 							},
-							"lineColor": "$yellow10",
+							"lineColor": "#ffdc00",
 							"font": "Arial;13;0",
 							"parentStyle": false,
 							"lineStyle": 1,
-							"points": "656:808;357:914"
+							"points": "1200:816;901:922"
 						},
 						{
 							"_type": "FreelineEdgeView",
@@ -975,7 +976,7 @@
 							"font": "Arial;13;0",
 							"parentStyle": false,
 							"lineStyle": 1,
-							"points": "656:920;355:916"
+							"points": "1200:928;899:924"
 						},
 						{
 							"_type": "FreelineEdgeView",
@@ -983,11 +984,11 @@
 							"_parent": {
 								"$ref": "AAAAAAFF+qBtyKM79qY="
 							},
-							"lineColor": "$yellow10",
+							"lineColor": "#ffdc00",
 							"font": "Arial;13;0",
 							"parentStyle": false,
 							"lineStyle": 1,
-							"points": "656:920;362:917"
+							"points": "1200:928;906:925"
 						},
 						{
 							"_type": "FreelineEdgeView",
@@ -995,11 +996,11 @@
 							"_parent": {
 								"$ref": "AAAAAAFF+qBtyKM79qY="
 							},
-							"lineColor": "$yellow10",
+							"lineColor": "#ffdc00",
 							"font": "Arial;13;0",
 							"parentStyle": false,
 							"lineStyle": 1,
-							"points": "648:1032;359:914"
+							"points": "1192:1040;903:922"
 						},
 						{
 							"_type": "FreelineEdgeView",
@@ -1007,10 +1008,10 @@
 							"_parent": {
 								"$ref": "AAAAAAFF+qBtyKM79qY="
 							},
-							"lineColor": "$yellow10",
+							"lineColor": "#ffdc00",
 							"font": "Arial;13;0",
 							"parentStyle": false,
-							"points": "656:376;424:376;424:913;362:913"
+							"points": "1200:384;968:384;968:921;906:921"
 						},
 						{
 							"_type": "FreelineEdgeView",
@@ -1018,11 +1019,11 @@
 							"_parent": {
 								"$ref": "AAAAAAFF+qBtyKM79qY="
 							},
-							"lineColor": "$yellow10",
+							"lineColor": "#ffdc00",
 							"font": "Arial;13;0",
 							"parentStyle": false,
 							"lineStyle": 1,
-							"points": "664:464;365:914"
+							"points": "1208:472;909:922"
 						},
 						{
 							"_type": "FreelineEdgeView",
@@ -1030,11 +1031,11 @@
 							"_parent": {
 								"$ref": "AAAAAAFF+qBtyKM79qY="
 							},
-							"lineColor": "$yellow10",
+							"lineColor": "#ffdc00",
 							"font": "Arial;13;0",
 							"parentStyle": false,
 							"lineStyle": 1,
-							"points": "648:584;363:916"
+							"points": "1192:592;907:924"
 						},
 						{
 							"_type": "UMLTextView",
@@ -1044,8 +1045,8 @@
 							},
 							"font": "Arial;13;0",
 							"parentStyle": false,
-							"left": 280,
-							"top": 1008,
+							"left": 824,
+							"top": 1016,
 							"width": 100,
 							"height": 25,
 							"text": "Administrator"
@@ -1059,7 +1060,7 @@
 							"font": "Arial;13;0",
 							"parentStyle": false,
 							"lineStyle": 1,
-							"points": "376:1360;640:1134"
+							"points": "920:1368;1184:1142"
 						},
 						{
 							"_type": "FreelineEdgeView",
@@ -1070,7 +1071,7 @@
 							"font": "Arial;13;0",
 							"parentStyle": false,
 							"lineStyle": 1,
-							"points": "368:1368;634:1247"
+							"points": "912:1376;1178:1255"
 						},
 						{
 							"_type": "FreelineEdgeView",
@@ -1081,7 +1082,7 @@
 							"font": "Arial;13;0",
 							"parentStyle": false,
 							"lineStyle": 1,
-							"points": "368:1360;640:1363"
+							"points": "912:1368;1184:1371"
 						},
 						{
 							"_type": "FreelineEdgeView",
@@ -1092,7 +1093,7 @@
 							"font": "Arial;13;0",
 							"parentStyle": false,
 							"lineStyle": 1,
-							"points": "368:1360;643:1444"
+							"points": "912:1368;1187:1452"
 						},
 						{
 							"_type": "FreelineEdgeView",
@@ -1103,7 +1104,7 @@
 							"font": "Arial;13;0",
 							"parentStyle": false,
 							"lineStyle": 1,
-							"points": "368:1368;645:1536"
+							"points": "912:1376;1189:1544"
 						},
 						{
 							"_type": "FreelineEdgeView",
@@ -1114,7 +1115,7 @@
 							"font": "Arial;13;0",
 							"parentStyle": false,
 							"lineStyle": 1,
-							"points": "376:1368;659:1634"
+							"points": "920:1376;1203:1642"
 						},
 						{
 							"_type": "EllipseView",
@@ -1124,8 +1125,8 @@
 							},
 							"font": "Arial;13;0",
 							"parentStyle": false,
-							"left": 248,
-							"top": 1640,
+							"left": 792,
+							"top": 1648,
 							"width": 64,
 							"height": 64
 						},
@@ -1138,7 +1139,7 @@
 							"font": "Arial;13;0",
 							"parentStyle": false,
 							"lineStyle": 1,
-							"points": "280:1704;282:1791"
+							"points": "824:1712;826:1799"
 						},
 						{
 							"_type": "FreelineEdgeView",
@@ -1149,7 +1150,7 @@
 							"font": "Arial;13;0",
 							"parentStyle": false,
 							"lineStyle": 1,
-							"points": "280:1784;303:1816"
+							"points": "824:1792;847:1824"
 						},
 						{
 							"_type": "FreelineEdgeView",
@@ -1160,7 +1161,7 @@
 							"font": "Arial;13;0",
 							"parentStyle": false,
 							"lineStyle": 1,
-							"points": "280:1784;255:1817"
+							"points": "824:1792;799:1825"
 						},
 						{
 							"_type": "FreelineEdgeView",
@@ -1171,7 +1172,7 @@
 							"font": "Arial;13;0",
 							"parentStyle": false,
 							"lineStyle": 1,
-							"points": "280:1752;224:1728"
+							"points": "824:1760;768:1736"
 						},
 						{
 							"_type": "FreelineEdgeView",
@@ -1182,7 +1183,7 @@
 							"font": "Arial;13;0",
 							"parentStyle": false,
 							"lineStyle": 1,
-							"points": "280:1752;326:1734"
+							"points": "824:1760;870:1742"
 						},
 						{
 							"_type": "UMLTextView",
@@ -1192,8 +1193,8 @@
 							},
 							"font": "Arial;13;0",
 							"parentStyle": false,
-							"left": 224,
-							"top": 1824,
+							"left": 768,
+							"top": 1832,
 							"width": 121,
 							"height": 38,
 							"text": "Servis za placanje"
@@ -1207,7 +1208,7 @@
 							"font": "Arial;13;0",
 							"parentStyle": false,
 							"lineStyle": 1,
-							"points": "320:1736;656:1634"
+							"points": "864:1744;1200:1642"
 						},
 						{
 							"_type": "UMLTextView",
@@ -1217,8 +1218,8 @@
 							},
 							"font": "Arial;13;0",
 							"parentStyle": false,
-							"left": 332,
-							"top": 1734,
+							"left": 876,
+							"top": 1742,
 							"width": 100,
 							"height": 25
 						}
@@ -1245,5 +1246,5 @@
 			]
 		}
 	],
-	"documentVersion": 8
+	"documentVersion": 1
 }
