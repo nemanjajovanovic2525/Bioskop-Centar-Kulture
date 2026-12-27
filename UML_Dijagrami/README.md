@@ -38,7 +38,7 @@ U nastavku se nalazi pregled svih 9 UML dijagrama sistema sa kratkim objašnjenj
 - **Izvorni model za uređivanje (StarUML):** [`Objektni/Objektni.mdj`](./Objektni/Objektni.mdj)
 - **Slika:** [`Objektni/Objektni.png`](./Objektni/Objektni.png)
 - **Povezani zahtevi:** FR-01, FR-02, FR-03, FR-06, FR-07, FR-23.
-- **Opis:** Dijagram prikazuje konkretan primer stanja objekata tokom onlajn kupovine bioskopske karte. Prikazane su instance klasa koje učestvuju u procesu kupovine, njihove vrednosti atributa i međusobne veze. Na konkretnom primeru prikazana je povezanost projekcije, sale, mesta, prodaje, plaćanja i generisane karte.
+- **Opis:** Dijagram prikazuje konkretan primer stanja objekata nakon uspešne onlajn kupovine dve bioskopske karte. Prikazane su instance klasa koje učestvuju u primeru, njihove vrednosti atributa i međusobne veze. Na konkretnom primeru prikazana je povezanost filma, sale, projekcija, mesta, mesta na projekciji, prodaje, plaćanja i generisanih karata.
 
 ![Dijagram objekata](./Objektni/Objektni.png)
 
