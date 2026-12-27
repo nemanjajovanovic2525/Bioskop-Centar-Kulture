@@ -1283,6 +1283,7 @@ MUST HAVE – Obavezne funkcionalnosti. Bez njih prva verzija ne može ispuniti 
 - FR-18 – Pregled ukupne cene pre plaćanja.
 - FR-23 – Evidencija kanala prodaje.
 - FR-28 – Zatvaranje prodaje za započete projekcije.
+- FR-30 – Izbor numerisanih sedišta.
 
 SHOULD HAVE – Poželjne funkcionalnosti koje nisu neophodne za osnovni rad, ali unapređuju upotrebljivost:
 
