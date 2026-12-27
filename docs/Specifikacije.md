@@ -1184,53 +1184,73 @@ TEST-23 (FR-29): Nakon izmene naziva filma evidentira se nalog administratora, v
 
 ## NFR-01 – Bezbednost korisničkih naloga
 
-**Prioritet:** Must Have.
+**Prioritet**  
+Must Have.
 
-Oblast: Bezbednost. Aplikacija mora zaštititi naloge Operatera i Administratora. Lozinke se čuvaju u zaštićenom obliku, a pristup administrativnim funkcijama ograničen je na ovlašćene korisnike.
+**Oblast**  
+Bezbednost. Nalozi operatera i administratora moraju biti zaštićeni od neovlašćenog pristupa. Administrativne funkcije dostupne su samo korisnicima sa odgovarajućim ovlašćenjima.
 
-**Merljiv uslov:** Nijedna lozinka nije sačuvana u običnom tekstu; svaki zahtev za zaštićenu funkcionalnost proverava ulogu; nakon odjave zaštićene stranice nisu dostupne.
+**Merljiv uslov**  
+Nijedna lozinka ne sme biti sačuvana kao običan tekst. Pri svakom zahtevu za pristup zaštićenoj funkciji proverava se uloga korisnika. Posle odjave korisnik ne može da otvori zaštićene stranice dok se ponovo ne prijavi.
 
-**Način provere:** Pregled načina čuvanja lozinki, pokušaj pristupa administratorskim funkcijama sa nalogom Operatera i pokušaj pristupa nakon odjave.
+**Način provere**  
+Tester proverava način čuvanja lozinki. Zatim se prijavljuje kao operater i pokušava da pristupi funkcijama namenjenim administratoru. Nakon odjave pokušava da otvori zaštićenu stranicu kojoj je prethodno imao pristup.
 
-## NFR-02 – Brzina odziva aplikacije
+## NFR-02 – Brzina odziva
 
-**Prioritet:** Must Have.
+**Prioritet**  
+Must Have.
 
-Oblast: Performanse. Aplikacija treba brzo da učitava javne stranice i prikazuje filmove, projekcije i slobodna mesta.
+**Oblast**  
+Performanse. Posetilac na javnim stranicama treba brzo da dobije podatke o filmovima, projekcijama i slobodnim mestima.
 
-**Merljiv uslov:** Najmanje 95% zahteva za prikaz liste filmova i projekcija obrađeno je za najviše 2 sekunde; ažuriranje slobodnih mesta nakon prodaje završeno je za najviše 2 sekunde u test okruženju.
+**Merljiv uslov**  
+U testnom okruženju najmanje 95% zahteva za prikaz liste filmova i projekcija mora biti obrađeno za najviše 2 sekunde. Nakon svake prodaje broj slobodnih mesta mora se ažurirati u roku od 2 sekunde.
 
-**Način provere:** Izvršavanje najmanje 100 ponovljenih zahteva i merenje vremena odziva.
+**Način provere**  
+Tester šalje najmanje 100 zahteva za prikaz liste filmova i projekcija, meri vreme odziva za svaki zahtev i izračunava procenat zahteva obrađenih u roku od 2 sekunde. Zatim meri koliko vremena prođe od potvrde prodaje do prikaza ažuriranog broja slobodnih mesta.
 
 ## NFR-03 – Pouzdanost evidencije i konkurentnost prodaje
 
-**Prioritet:** Must Have.
+**Prioritet**  
+Must Have.
 
-Oblast: Pouzdanost. Aplikacija mora očuvati tačnost centralizovane evidencije i sprečiti istovremeno izdavanje dve karte za isto mesto.
+**Oblast**  
+Pouzdanost. Onlajn prodaja i blagajna koriste zajedničku evidenciju mesta za svaku projekciju. Za isto sedište na istoj projekciji ne smeju biti izdate dve karte.
 
-**Merljiv uslov:** U 100 simulacija istovremenog zahteva za poslednje mesto najviše jedan zahtev može biti prihvaćen; evidencija ne sme prekoračiti kapacitet; neuspešna transakcija oslobađa mesta najkasnije 5 sekundi nakon potvrde odbijanja.
+**Merljiv uslov**  
+U svakoj od 100 simulacija u kojima posetilac i operater istovremeno zatraže poslednje slobodno mesto za istu projekciju, najviše jedan zahtev sme biti prihvaćen. Zbir prodatih i privremeno zaključanih mesta ne sme preći kapacitet sale. Ako servis za plaćanje odbije transakciju, zaključana mesta moraju ponovo biti dostupna najkasnije 5 sekundi od prijema potvrde o odbijanju.
 
-**Način provere:** Automatizovano pokretanje konkurentnih zahteva iz onlajn kupovine i blagajne i provera evidencije.
+**Način provere**  
+Automatizovani test istovremeno šalje dva zahteva za poslednje mesto, jedan putem onlajn kupovine i drugi sa blagajne. Posle svake simulacije tester proverava broj prihvaćenih zahteva i stanje u evidenciji. Pri simuliranom odbijanju plaćanja meri vreme od prijema potvrde o odbijanju do ponovne dostupnosti mesta na oba kanala.
 
 ## NFR-04 – Upotrebljivost korisničkog interfejsa
 
-**Prioritet:** Should Have.
+**Prioritet**  
+Should Have.
 
-Oblast: Upotrebljivost. Interfejs mora biti jednostavan i razumljiv Posetiocima i zaposlenima.
+**Oblast**  
+Upotrebljivost. Korisnički interfejs treba da bude jednostavan i razumljiv posetiocima i zaposlenima.
 
-**Merljiv uslov:** Najmanje 4 od 5 test korisnika završava probnu onlajn kupovinu bez pomoći; Operater završava standardno izdavanje u najviše 60 sekundi, bez vremena čekanja na spoljni servis.
+**Merljiv uslov**  
+Najmanje 4 od 5 korisnika moraju samostalno da završe probnu onlajn kupovinu. Operater treba da završi standardni postupak izdavanja karte na blagajni za najviše 60 sekundi. Vreme čekanja na odgovor spoljnog servisa ne uračunava se u tih 60 sekundi.
 
-**Način provere:** Testiranje sa najmanje pet korisnika, merenje vremena i evidentiranje poteškoća.
+**Način provere**  
+Najmanje pet korisnika pokušava da obavi probnu onlajn kupovinu. Tester beleži koliko korisnika završi kupovinu bez pomoći i na koje poteškoće nailaze. Zatim meri trajanje izdavanja karte na blagajni i od ukupnog vremena oduzima vreme čekanja na odgovor spoljnog servisa.
 
 ## NFR-05 – Održavanje i kompatibilnost
 
-**Prioritet:** Should Have.
+**Prioritet**  
+Should Have.
 
-Oblast: Održavanje i kompatibilnost. Aplikacija treba da omogući održavanje i rad u savremenim internet pregledačima.
+**Oblast**  
+Održavanje i kompatibilnost. Javni deo i blagajna treba da rade u savremenim internet pregledačima. Za potrebe održavanja potrebno je omogućiti izradu rezervne kopije baze podataka i vraćanje podataka iz te kopije.
 
-**Merljiv uslov:** Javni deo i blagajna funkcionalni su u poslednje dve stabilne verzije Chrome, Firefox i Edge pregledača; rezervna kopija baze do 100 MB može se napraviti i vratiti u roku od 10 minuta.
+**Merljiv uslov**  
+Javni deo i blagajna treba da rade u poslednje dve stabilne verzije svakog od pregledača Google Chrome, Mozilla Firefox i Microsoft Edge. Za bazu veličine do 100 MB izrada rezervne kopije i vraćanje podataka iz nje treba da traju ukupno najviše 10 minuta.
 
-**Način provere:** Ručno testiranje navedenih pregledača i praktično pravljenje i vraćanje rezervne kopije.
+**Način provere**  
+Tester ručno proverava rad javnog dela i blagajne u obe navedene verzije svakog pregledača. Zatim pravi rezervnu kopiju probne baze veličine do 100 MB, vraća podatke iz kopije i meri ukupno trajanje postupka. Na kraju upoređuje vraćene podatke sa izvornim podacima.
 
 # 9. DODATNA DOKUMENTACIJA
 
