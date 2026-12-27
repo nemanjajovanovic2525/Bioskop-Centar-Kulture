@@ -685,6 +685,16 @@ Funkcionalni zahtevi predstavljaju konkretne obaveze koje aplikacija mora da isp
 
 **Kriterijum prihvatanja:** Nakon izmene naziva filma evidentira se nalog administratora, vreme i identifikator filma.
 
+### FR-30 – Izbor numerisanih sedišta
+
+**Opis obaveze:** Posetilac prilikom onlajn kupovine i operater prilikom izdavanja karata na blagajni mogu izabrati konkretna slobodna sedišta za željenu projekciju. Aplikacija mora prikazati raspored sedišta sa oznakama redova i brojevima sedišta, uz jasno razlikovanje slobodnih, privremeno zaključanih i prodatih mesta.
+
+**Izvor/razlog:** Omogućavanje izbora željenog sedišta i sprečavanje prodaje istog sedišta većem broju posetilaca za istu projekciju.
+
+**Prioritet:** Must Have.
+
+**Kriterijum prihvatanja:** Za projekciju na kojoj su sedišta E4 i E5 slobodna, posetilac može izabrati oba sedišta i nastaviti kupovinu. Nakon uspešnog plaćanja oba sedišta dobijaju status prodatih i više nisu dostupna drugim posetiocima ni operateru na blagajni za istu projekciju. Njihova dostupnost za druge projekcije ostaje nepromenjena.
+
 # 6. PRETPOSTAVKE I OGRANIČENJA
 
 Ovo poglavlje definiše pretpostavke na kojima se zasniva razvoj sistema, kao i ograničenja koja mogu uticati na njegovu realizaciju. Pošto zvaničan sastanak sa predstavnicima Centra kulture još nije obavljen, navedene pretpostavke predstavljaju početne odluke projektnog tima i biće potvrđene nakon sastanka 11. decembra 2026. godine.
@@ -1308,7 +1318,6 @@ Sledeće stavke su izričito van obima prve verzije i neće se razvijati u okvir
 - Personalizovane preporuke filmova – neće se analizirati prethodne kupovine radi preporučivanja sadržaja.
 - Automatski povraćaj novca – neće se razvijati automatizovana obrada povraćaja novca.
 - Sistem popusta i promotivnih kodova – neće postojati kuponi i složena pravila popusta.
-- Izbor konkretnog reda i sedišta – uslovno isključeno: ako Centar kulture potvrdi da numeracija nije potrebna, sistem vodi samo ukupan broj slobodnih mesta; ako se potvrdi potreba za numerisanim sedištima, odluka se menja i zahtev se dodatno razrađuje.
 - Korisnički nalozi za Posetioce – Posetioci kupuju bez registracije i prijavljivanja.
 
 Navedene funkcionalnosti mogu biti razmotrene u budućim verzijama sistema, ali nisu deo obima prve verzije.
