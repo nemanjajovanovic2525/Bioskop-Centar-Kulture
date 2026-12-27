@@ -14,7 +14,7 @@ Predmet: Razvoj softverskih projekata
 
 Odeljenje / grupa: III/4 A02
 
-Verzija dokumenta: 1.2
+Verzija dokumenta: 1.3.0
 
 Datum izrade: 04.12.2026.
 
