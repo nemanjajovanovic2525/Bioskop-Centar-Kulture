@@ -1335,7 +1335,7 @@ Učesnici: predstavnici uprave Centra kulture, zaposleni na blagajni i predstavn
 
 ## A.1. Cilj sastanka
 
-Cilj sastanka je da projektni tim dobije precizne informacije o organizaciji bioskopskih projekcija i prodaji karata. Odgovori će se koristiti za potvrđivanje ili izmenu pretpostavki iz poglavlja 6, dopunu zahteva FR-01 do FR-29, preciziranje pravila prodaje i naplate, definisanje provere karata, dopunu test slučajeva i izradu UML modela.
+Cilj sastanka je da projektni tim dobije precizne informacije o organizaciji bioskopskih projekcija i prodaji karata. Odgovori će se koristiti za potvrđivanje ili izmenu pretpostavki iz poglavlja 6, dopunu zahteva FR-01 do FR-30, preciziranje pravila prodaje i naplate, definisanje provere karata, dopunu test slučajeva i izradu UML modela.
 
 ## A.2. Pitanja za zaposlene i upravu Centra kulture
 
