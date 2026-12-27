@@ -47,7 +47,7 @@ U nastavku se nalazi pregled svih 9 UML dijagrama sistema sa kratkim objašnjenj
 ## 4. Dijagram paketa (Package Diagram)
 
 - **Status:** Završeno
-- **Izvorni model za uređivanje (Draw.io):** [`packet/packet.drawio.xml`](./packet/packet.drawio.xml)
+- **Izvorni model za uređivanje (Draw.io):** [`packet/packet.drawio`](./packet/packet.drawio)
 - **Slika:** [`packet/packet.drawio.png`](./packet/packet.drawio.png)
 - **Povezani zahtevi:** FR-01, FR-02, FR-03, FR-04, FR-05, FR-06, FR-07, FR-08, FR-09, FR-10, FR-11, FR-12, FR-13, FR-14, FR-23.
 - **Opis:** Dijagram prikazuje logičku organizaciju sistema za rad sa bioskopskim kartama kroz glavne pakete i njihove međusobne zavisnosti. Sistem je organizovan u pakete Autentifikacija i nalozi, Korisnički interfejs, Poslovna logika i Podaci. Paket Poslovna logika obuhvata funkcionalnosti onlajn kupovine, upravljanja mestima, evidencije prodaje, elektronskih karata i plaćanja, dok je paket Podaci organizovan kroz potpakete Mesta, Katalog, Karte i Prodaja i plaćanje. Prikazane su zavisnosti između paketa, povezanost poslovne logike sa slojem podataka i integracija sa spoljnim servisima za plaćanje i elektronsku poštu.
