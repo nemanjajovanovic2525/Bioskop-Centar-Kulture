@@ -1,9 +1,14 @@
 # Projektna dokumentacija – Sistem za rad sa bioskopskim kartama
 
-U ovom folderu nalazi se kompletna projektna specifikacija softverskog proizvoda za Centar za kulturu Mladenovac (predmet: *Razvoj softverskih projekata*, odeljenje III/4).
+Projektna specifikacija za Centar za kulturu Mladenovac.
+
+*Predmet:* Razvoj softverskih projekata (RSP)
+*Odeljenje:* III/4
+*Verzija dokumentacije:* 1.3.0
 
 ## Dostupni fajlovi
 
-* **`Specifikacije.md`** – Markdown verzija projektne specifikacije prilagođena za direktan pregled na GitHub-u.
-* **`CZK_Mladenovac_specifikacija_v1.2.docx`** – Originalni Word dokument (izvorna verzija za uređivanje).
-* **`CZK_Mladenovac_specifikacija_v1.2.pdf`** – PDF verzija dokumenta spremna za pregled i štampu.
+- [Specifikacija – Markdown](./Specifikacije.md)
+- [Specifikacija – Word](./CZK_Mladenovac_specifikacija_v1.3.0.docx)
+- [Specifikacija – PDF](./CZK_Mladenovac_specifikacija_v1.3.0.pdf)
+
