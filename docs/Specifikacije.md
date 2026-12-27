@@ -391,309 +391,430 @@ Nakon uspešne potvrde, aplikacija evidentira prodaju, povezuje je sa nalogom op
 
 # 5. FUNKCIONALNI ZAHTEVI
 
-Funkcionalni zahtevi predstavljaju konkretne obaveze koje aplikacija mora da ispuni. Svaki zahtev ima jedinstvenu oznaku, opis obaveze, izvor ili razlog, prioritet prema MoSCoW metodi i merljiv kriterijum prihvatanja.
+Funkcionalni zahtevi opisuju radnje posetioca, operatera i administratora, kao i pravila prodaje i izdavanja karata. Svaki zahtev ima jedinstvenu oznaku, opis obaveze, izvor ili razlog, prioritet prema metodi MoSCoW i merljiv kriterijum prihvatanja.
 
 ## 5.1. Lista funkcionalnih zahteva FR-01 – FR-30
 
 ### FR-01 – Prikaz dostupnih filmova i projekcija
 
-**Opis obaveze:** Aplikacija mora omogućiti posetiocu pregled svih aktivnih filmova i njihovih dostupnih projekcija. Za svaki film potrebno je prikazati naziv, osnovni opis i dostupne termine. Za svaku projekciju moraju biti prikazani datum, vreme, sala i cena karte.
+**Opis obaveze**  
+Posetilac može da pregleda sve aktivne filmove i njihove dostupne projekcije. Za svaki film vidi naziv, kratak opis i dostupne termine. Uz svaku projekciju prikazuju se datum, vreme, sala i cena karte.
 
-**Izvor/razlog:** Potreba posetioca da pre kupovine dobije informacije o bioskopskom repertoaru.
+**Izvor/razlog**  
+Potreba posetioca da pre kupovine dobije informacije o bioskopskom repertoaru.
 
-**Prioritet:** Must Have.
+**Prioritet**  
+Must Have.
 
-**Kriterijum prihvatanja:** Kada administrator unese film i najmanje jednu aktivnu projekciju, posetilac mora moći da pronađe taj film na javnoj stranici i vidi datum, vreme i cenu projekcije.
+**Kriterijum prihvatanja**  
+Kada administrator unese film i najmanje jednu aktivnu projekciju, posetilac na javnoj stranici može da pronađe taj film, pročita opis i vidi datum, vreme, salu i cenu karte za svaku dostupnu projekciju.
 
 ### FR-02 – Prikaz preostalih mesta
 
-**Opis obaveze:** Aplikacija mora automatski prikazivati broj slobodnih mesta za svaku projekciju. Broj slobodnih mesta računa se oduzimanjem izdatih i privremeno zaključanih mesta od ukupnog kapaciteta sale.
+**Opis obaveze**  
+Uz svaku projekciju automatski se prikazuje broj slobodnih mesta. Broj slobodnih mesta jednak je kapacitetu sale umanjenom za broj izdatih karata i broj privremeno zaključanih mesta.
 
-**Izvor/razlog:** Potreba za tačnom evidencijom dostupnosti i sprečavanjem prodaje već zauzetih mesta.
+**Izvor/razlog**  
+Potreba za tačnom evidencijom dostupnosti i sprečavanjem prodaje već zauzetih mesta.
 
-**Prioritet:** Must Have.
+**Prioritet**  
+Must Have.
 
-**Kriterijum prihvatanja:** Za projekciju sa 60 mesta, 43 izdate karte i 0 privremeno zaključanih mesta, aplikacija mora prikazati tačno 17 slobodnih mesta. Kada se izda još jedna karta, broj slobodnih mesta mora se smanjiti na 16.
+**Kriterijum prihvatanja**  
+Za projekciju u sali sa 60 mesta izdate su 43 karte. Ako nema privremeno zaključanih mesta, prikazani broj slobodnih mesta mora biti 17. Nakon izdavanja još jedne karte taj broj se automatski smanjuje na 16.
 
 ### FR-03 – Onlajn kupovina bez korisničkog naloga
 
-**Opis obaveze:** Aplikacija mora omogućiti posetiocu kupovinu karata bez registracije i prijavljivanja. Posetilac mora uneti ime i prezime i ispravnu adresu elektronske pošte, izabrati projekciju i broj karata i nastaviti ka plaćanju.
+**Opis obaveze**  
+Posetilac može da kupi karte onlajn bez registracije i prijave. Posetilac bira projekciju, a zatim na rasporedu sale označava slobodna sedišta za željeni broj karata. Za prelazak na plaćanje obavezni su ime, prezime i ispravna adresa elektronske pošte.
 
-**Izvor/razlog:** Smanjenje broja koraka potrebnih za kupovinu i olakšavanje korišćenja posetiocima.
+**Izvor/razlog**  
+Jednostavnija kupovina karata u manje koraka.
 
-**Prioritet:** Must Have.
+**Prioritet**  
+Must Have.
 
-**Kriterijum prihvatanja:** Posetilac mora moći da izvrši kompletnu kupovinu bez kreiranja naloga i bez prijavljivanja. Aplikacija mora odbiti nastavak kupovine ako obavezna kontakt polja nisu ispravno popunjena.
+**Kriterijum prihvatanja**  
+Posetilac može da završi kupovinu bez kreiranja naloga i prijavljivanja. Ako izostavi ime ili prezime, ostavi prazno polje za adresu elektronske pošte ili unese neispravnu adresu, ne može da nastavi na plaćanje.
 
 ### FR-04 – Privremeno zaključavanje mesta tokom plaćanja
 
-**Opis obaveze:** Aplikacija mora privremeno zaključati odabrana mesta kada posetilac započne proces plaćanja. Zaključavanje mora biti izvršeno kao jedna atomska operacija, tako da dva korisnika ne mogu istovremeno dobiti isto poslednje slobodno mesto. Predviđeno trajanje zaključavanja je 10 minuta. Nakon isteka tog vremena, mesta se automatski oslobađaju ako kupovina nije uspešno završena.
+**Opis obaveze**  
+Kada posetilac potvrdi prelazak na plaćanje, izabrana mesta se privremeno zaključavaju na 10 minuta. Provera dostupnosti i zaključavanje svih izabranih mesta čine jednu atomsku operaciju. Ako kupovina do isteka tog roka nije uspešno završena, mesta se automatski oslobađaju.
 
-**Izvor/razlog:** Sprečavanje duplog izdavanja karata prilikom istovremene onlajn i fizičke prodaje.
+**Izvor/razlog**  
+Sprečavanje duplog izdavanja karata prilikom istovremene onlajn prodaje i prodaje na blagajni.
 
-**Prioritet:** Must Have.
+**Prioritet**  
+Must Have.
 
-**Kriterijum prihvatanja:** Ako za projekciju postoji samo jedno slobodno mesto, a posetilac i operater ga istovremeno zatraže, aplikacija mora dozvoliti zauzimanje mesta samo jednom korisniku. Drugom korisniku aplikacija mora prikazati poruku „Izabrano mesto više nije dostupno“. Aplikacija ne sme evidentirati dve karte za isto mesto na istoj projekciji.
+**Kriterijum prihvatanja**  
+Ako posetilac i operater istovremeno zatraže poslednje slobodno mesto na istoj projekciji, samo jedan od njih može da ga zauzme. Drugi dobija poruku „Izabrano mesto više nije dostupno“. Za isto mesto na istoj projekciji ne smeju biti evidentirane dve karte.
 
 ### FR-05 – Oslobađanje mesta nakon neuspešnog ili prekinutog plaćanja
 
-**Opis obaveze:** Aplikacija mora osloboditi privremeno zaključana mesta kada servis za plaćanje vrati neuspešan rezultat, kada posetilac odustane od kupovine ili kada istekne predviđeno vreme zaključavanja.
+**Opis obaveze**  
+Privremeno zaključana mesta se oslobađaju kada servis za plaćanje prijavi neuspešnu transakciju, kada posetilac odustane od kupovine ili kada istekne rok za plaćanje.
 
-**Izvor/razlog:** Omogućavanje ponovne prodaje mesta koja nisu uspešno plaćena.
+**Izvor/razlog**  
+Omogućavanje ponovne prodaje mesta koja nisu uspešno plaćena.
 
-**Prioritet:** Must Have.
+**Prioritet**  
+Must Have.
 
-**Kriterijum prihvatanja:** Kada servis za plaćanje potvrdi neuspešnu transakciju, zaključana mesta moraju biti oslobođena najkasnije u roku od 5 sekundi od prijema potvrde. U slučaju isteka desetominutnog zaključavanja, mesta moraju automatski postati dostupna za novu kupovinu.
+**Kriterijum prihvatanja**  
+Zaključana mesta moraju ponovo biti dostupna najkasnije 5 sekundi od prijema potvrde o neuspešnoj transakciji. Ako posetilac ne završi kupovinu u roku od 10 minuta, mesta se automatski oslobađaju tačno po isteku tog roka.
 
 ### FR-06 – Integracija sa servisom za plaćanje
 
-**Opis obaveze:** Aplikacija mora omogućiti povezivanje sa spoljnim servisom za plaćanje. Aplikacija mora proveravati rezultat transakcije i označiti kupovinu kao uspešnu samo nakon pouzdane potvrde servisa za plaćanje.
+**Opis obaveze**  
+Posetilac plaća karte preko spoljnog servisa za plaćanje. Rezultat svake transakcije mora da se proveri. Kupovina se smatra uspešnom tek po prijemu i proveri potvrde servisa o uspešnoj transakciji.
 
-**Izvor/razlog:** Potreba za bezbednim i pouzdanim obavljanjem onlajn transakcija.
+**Izvor/razlog**  
+Potreba za bezbednim i pouzdanim obavljanjem onlajn transakcija.
 
-**Prioritet:** Must Have.
+**Prioritet**  
+Must Have.
 
-**Kriterijum prihvatanja:** U slučaju uspešne potvrde transakcije, mora evidentirati plaćanje i omogućiti završetak kupovine. U slučaju neuspešne ili odbijene transakcije,  ne sme izdati kartu kao plaćenu.
+**Kriterijum prihvatanja**  
+Kada servis potvrdi uspešnu transakciju i potvrda prođe proveru, plaćanje se evidentira i posetilac može da završi kupovinu. Ako transakcija ne uspe ili je servis za plaćanje odbije, karta se ne izdaje.
 
 ### FR-07 – Generisanje jedinstvene elektronske karte
 
-**Opis obaveze:** Aplikacija mora generisati posebnu elektronsku kartu za svako uspešno kupljeno ili izdato mesto. Svaka karta mora sadržati jedinstvenu oznaku, QR kod, naziv filma, datum i vreme projekcije i oznaku mesta. Karta mora biti povezana sa konkretnom projekcijom.
+**Opis obaveze**  
+Nakon uspešne kupovine onlajn ili na blagajni generiše se po jedna elektronska karta za svako kupljeno mesto. Svaka karta je povezana sa konkretnom projekcijom i sadrži jedinstvenu oznaku, QR kod, naziv filma, datum i vreme projekcije i oznaku mesta.
 
-**Izvor/razlog:** Omogućavanje jasne identifikacije svake karte i sprečavanje duplog korišćenja iste karte.
+**Izvor/razlog**  
+Omogućavanje jasne identifikacije svake karte i sprečavanje duplog korišćenja iste karte.
 
-**Prioritet:** Must Have.
+**Prioritet**  
+Must Have.
 
-**Kriterijum prihvatanja:** Za kupovinu od tri karte aplikacija mora generisati tačno tri različite elektronske karte sa tri jedinstvene oznake i tri QR koda. Nijedna od generisanih oznaka ne sme biti jednaka drugoj.
+**Kriterijum prihvatanja**  
+Za tri kupljena mesta generišu se tačno tri elektronske karte sa tri različite oznake i tri različita QR koda.
 
 ### FR-08 – Dostavljanje elektronskih karata posetiocu
 
-**Opis obaveze:** Nakon uspešne onlajn kupovine aplikacija mora poslati elektronske karte na adresu elektronske pošte koju je posetilac uneo tokom kupovine.
+**Opis obaveze**  
+Nakon uspešne onlajn kupovine sve kupljene elektronske karte šalju se na adresu elektronske pošte koju je posetilac uneo tokom kupovine.
 
-**Izvor/razlog:** Omogućavanje posetiocu da dobije potvrdu kupovine i sačuva karte bez fizičkog dolaska na blagajnu.
+**Izvor/razlog**  
+Omogućavanje posetiocu da dobije potvrdu kupovine i sačuva karte bez fizičkog dolaska na blagajnu.
 
-**Prioritet:** Must Have.
+**Prioritet**  
+Must Have.
 
-**Kriterijum prihvatanja:** Nakon uspešne kupovine dve karte, mora pripremiti i poslati poruku sa obe elektronske karte na unetu adresu elektronske pošte. Status slanja mora biti evidentiran.
+**Kriterijum prihvatanja**  
+Kada posetilac uspešno kupi dve karte, obe karte se šalju u jednoj poruci na unetu adresu elektronske pošte. Status slanja poruke mora biti evidentiran.
 
 ### FR-09 – Izdavanje karata na fizičkoj blagajni
 
-**Opis obaveze:** Aplikacija mora omogućiti operateru izdavanje karata na blagajni izborom projekcije i unosom željenog broja karata. Pre potvrde izdavanja aplikacija mora proveriti dostupnost slobodnih mesta. Nakon uspešnog izdavanja aplikacija mora evidentirati prodaju i ažurirati broj slobodnih mesta.
+**Opis obaveze**  
+Operater na blagajni bira projekciju i konkretna slobodna sedišta za traženi broj karata. Pre potvrde izdavanja ponovo se proverava dostupnost izabranih sedišta. Nakon uspešnog izdavanja karata prodaja se evidentira, a broj slobodnih mesta se ažurira.
 
-**Izvor/razlog:** Potreba za podrškom fizičkoj prodaji i objedinjavanjem svih prodaja u jednu evidenciju.
+**Izvor/razlog**  
+Potreba za podrškom prodaji na blagajni i objedinjavanjem svih prodaja u jednu evidenciju.
 
-**Prioritet:** Must Have.
+**Prioritet**  
+Must Have.
 
-**Kriterijum prihvatanja:** Ako projekcija ima 10 slobodnih mesta, operater mora moći da izda pet karata. Nakon potvrde izdavanja broj slobodnih mesta mora biti smanjen na pet. Ako operater pokuša da izda 11 karata, aplikacija mora odbiti izdavanje i prikazati obaveštenje o nedovoljnom broju slobodnih mesta.
+**Kriterijum prihvatanja**  
+Ako za projekciju ima 10 slobodnih mesta, operater može da izabere pet slobodnih sedišta i izda pet karata. Nakon potvrde izdavanja ostaje pet slobodnih mesta. U zasebnom pokušaju sa početnih 10 slobodnih mesta, zahtev za 11 karata se odbija, a operater dobija obaveštenje da nema dovoljno slobodnih mesta.
 
 ### FR-10 – Prijava zaposlenih
 
-**Opis obaveze:** Aplikacija mora omogućiti prijavu operatera i administratora pomoću korisničkog imena i lozinke. Prilikom prijave aplikacija mora proveriti podatke i utvrditi korisničku ulogu. Korisnici sa deaktiviranim nalozima ne mogu se prijaviti.
+**Opis obaveze**  
+Operater i administrator prijavljuju se pomoću korisničkog imena i lozinke. Pri svakoj prijavi proveravaju se uneti podaci i status naloga. Na osnovu korisničke uloge utvrđuju se prava pristupa zaposlenog. Zaposleni sa deaktiviranim nalogom ne može da se prijavi.
 
-**Izvor/razlog:** Zaštita  i ograničavanje pristupa administrativnim funkcijama.
+**Izvor/razlog**  
+Zaštita naloga i ograničavanje pristupa administrativnim funkcijama.
 
-**Prioritet:** Must Have.
+**Prioritet**  
+Must Have.
 
-**Kriterijum prihvatanja:** Korisnik sa ispravnim podacima i aktivnim nalogom mora moći da se prijavi i dobije odgovarajući nivo pristupa. Korisnik sa neispravnom lozinkom ili deaktiviranim nalogom ne sme dobiti pristup.
+**Kriterijum prihvatanja**  
+Zaposleni koji unese ispravne podatke za aktivan nalog može da se prijavi i pristupi funkcijama predviđenim za svoju ulogu. Prijava sa pogrešnom lozinkom ili deaktiviranim nalogom mora biti odbijena.
 
 ### FR-11 – Odjava zaposlenih
 
-**Opis obaveze:** Aplikacija mora omogućiti operateru i administratoru bezbednu odjavu sa korisničkog naloga. Nakon odjave pristup funkcionalnostima koje zahtevaju prijavu mora biti onemogućen.
+**Opis obaveze**  
+Operater i administrator mogu bezbedno da se odjave sa svog naloga. Nakon odjave zaštićene funkcije ostaju nedostupne do ponovne prijave.
 
-**Izvor/razlog:** Zaštita korisničkih naloga i sprečavanje neovlašćenog korišćenja , naročito na zajedničkim računarima na blagajni.
+**Izvor/razlog**  
+Zaštita korisničkih naloga i sprečavanje neovlašćenog korišćenja, naročito na zajedničkim računarima na blagajni.
 
-**Prioritet:** Must Have.
+**Prioritet**  
+Must Have.
 
-**Kriterijum prihvatanja:** Nakon pritiska na dugme „Odjava“, korisnik mora biti vraćen na ekran za prijavu. Pokušaj pristupa zaštićenim stranicama nakon odjave mora rezultirati preusmeravanjem na ekran za prijavu.
+**Kriterijum prihvatanja**  
+Kada zaposleni izabere dugme „Odjava“, prikazuje se ekran za prijavu. Ako zatim pokuša da otvori zaštićenu stranicu bez ponovne prijave, ponovo se prikazuje ekran za prijavu.
 
 ### FR-12 – Provera korisničkih ovlašćenja
 
-**Opis obaveze:** Aplikacija mora proveravati korisničku ulogu prilikom pristupa svakoj funkcionalnosti koja zahteva posebna ovlašćenja. Operater ne sme imati pristup funkcijama za kreiranje naloga zaposlenih, promenu uloga ili deaktivaciju naloga. Administrator ima pravo pristupa tim funkcijama.
+**Opis obaveze**  
+Pri svakom pokušaju pristupa zaštićenoj funkciji proverava se uloga prijavljenog korisnika. Administrator može da kreira naloge zaposlenih, menja njihove uloge i deaktivira naloge. Operater nema pristup tim funkcijama.
 
-**Izvor/razlog:** Zaštita podataka i razdvajanje odgovornosti između operatera i administratora.
+**Izvor/razlog**  
+Zaštita podataka i razdvajanje odgovornosti između operatera i administratora.
 
-**Prioritet:** Must Have.
+**Prioritet**  
+Must Have.
 
-**Kriterijum prihvatanja:** Kada je operater prijavljen, pokušaj pristupa stranici za kreiranje korisničkog naloga mora biti odbijen. Aplikacija mora prikazati poruku „Nemate ovlašćenje za pristup ovoj funkciji“. Administrator sa odgovarajućim ovlašćenjima mora moći da otvori istu stranicu. Provera ovlašćenja mora se izvršavati i na serverskoj strani, a ne samo sakrivanjem elemenata interfejsa.
+**Kriterijum prihvatanja**  
+Ako prijavljeni operater pokuša da otvori stranicu za kreiranje naloga, pristup se odbija i operater dobija poruku „Nemate ovlašćenje za pristup ovoj funkciji“. Administrator može da otvori istu stranicu. Ovlašćenja se obavezno proveravaju na serverskoj strani i pri direktnom pristupu stranici, čak i kada je odgovarajuća opcija sakrivena u meniju.
 
 ### FR-13 – Kreiranje i upravljanje rasporedom projekcija
 
-**Opis obaveze:** Aplikacija mora omogućiti administratoru kreiranje novih projekcija i upravljanje postojećim rasporedom. Prilikom kreiranja projekcije administrator mora izabrati film, datum, vreme, salu i cenu karte. Aplikacija mora proveriti da li postoji vremensko preklapanje projekcija u istoj sali.
+**Opis obaveze**  
+Administrator može da kreira nove projekcije i menja postojeći raspored. Pri unosu nove projekcije administrator bira film, datum, vreme i salu, a zatim određuje cenu karte. Pre čuvanja proverava se da li se termin preklapa sa terminom druge projekcije u istoj sali.
 
-**Izvor/razlog:** Potreba za centralizovanim upravljanjem bioskopskim repertoarom i sprečavanjem organizacionih grešaka.
+**Izvor/razlog**  
+Potreba za centralizovanim upravljanjem bioskopskim repertoarom i sprečavanjem organizacionih grešaka.
 
-**Prioritet:** Must Have.
+**Prioritet**  
+Must Have.
 
-**Kriterijum prihvatanja:** Administrator mora moći da kreira projekciju unosom svih obaveznih podataka. Aplikacija mora odbiti kreiranje projekcije ako se njen termin preklapa sa drugom projekcijom u istoj sali. Novokreirana aktivna projekcija mora postati vidljiva na javnoj stranici.
+**Kriterijum prihvatanja**  
+Kada administrator unese sve obavezne podatke i izabere slobodan termin, može da sačuva projekciju. Ako se termin preklapa sa drugom projekcijom u istoj sali, kreiranje projekcije se odbija. Nova aktivna projekcija mora biti vidljiva na javnoj stranici.
 
 ### FR-14 – Upravljanje nalozima zaposlenih
 
-**Opis obaveze:** Aplikacija mora omogućiti administratoru kreiranje novih naloga zaposlenih, dodelu korisničkih uloga, izmenu podataka i deaktivaciju postojećih naloga. Svaki nalog mora biti povezan sa odgovarajućom ulogom. Deaktivacijom naloga zaposlenom se onemogućava buduća prijava, dok se istorija njegovih prethodnih aktivnosti čuva.
+**Opis obaveze**  
+Administrator može da kreira naloge zaposlenih, dodeljuje korisničke uloge, menja podatke i deaktivira postojeće naloge. Svaki nalog mora imati odgovarajuću ulogu. Nakon deaktivacije naloga zaposleni više ne može da se prijavi, a istorija njegovih aktivnosti ostaje sačuvana.
 
-**Izvor/razlog:** Potreba za kontrolisanim pristupom  i jednostavnim upravljanjem zaposlenima.
+**Izvor/razlog**  
+Potreba za kontrolisanim pristupom i jednostavnim upravljanjem nalozima zaposlenih.
 
-**Prioritet:** Must Have.
+**Prioritet**  
+Must Have.
 
-**Kriterijum prihvatanja:** Administrator mora moći da kreira novi nalog operatera, dodeli mu odgovarajuću ulogu i sačuva podatke. Nakon deaktivacije tog naloga, operater ne sme moći da se prijavi. Prethodno evidentirane prodaje tog operatera moraju ostati sačuvane i povezane sa njegovim nalogom.
+**Kriterijum prihvatanja**  
+Administrator može da kreira novi nalog, dodeli mu ulogu operatera i sačuva podatke. Kada administrator deaktivira taj nalog, operater više ne može da se prijavi. Sve njegove prethodno evidentirane prodaje ostaju sačuvane i povezane sa tim nalogom.
 
 ### FR-15 – Upravljanje podacima o filmovima
 
-**Opis obaveze:** Administrator može da kreira i uređuje naziv, opis i trajanje filma. Trajanje mora biti pozitivan broj minuta.
+**Opis obaveze**  
+Administrator može da doda film i da izmeni njegov naziv, opis i trajanje. Trajanje filma mora biti pozitivan broj minuta.
 
-**Izvor/razlog:** Priprema repertoara i provera preklapanja termina.
+**Izvor/razlog**  
+Priprema repertoara i provera preklapanja termina.
 
-**Prioritet:** Must Have.
+**Prioritet**  
+Must Have.
 
-**Kriterijum prihvatanja:** Film sa trajanjem 120 minuta može se sačuvati; unos trajanja 0 se odbija.
+**Kriterijum prihvatanja**  
+Administrator može da sačuva film koji traje 120 minuta. Ako unese trajanje od 0 minuta, unos se odbija.
 
 ### FR-16 – Pretraga filmova po nazivu
 
-**Opis obaveze:** Posetilac može pretražiti aktivne filmove po celom nazivu ili njegovom delu, nezavisno od veličine slova.
+**Opis obaveze**  
+Posetilac može da pretražuje aktivne filmove po celom nazivu ili njegovom delu. Pretraga ne razlikuje velika i mala slova.
 
-**Izvor/razlog:** Brže pronalaženje sadržaja.
+**Izvor/razlog**  
+Brže pronalaženje sadržaja.
 
-**Prioritet:** Should Have.
+**Prioritet**  
+Should Have.
 
-**Kriterijum prihvatanja:** Pretraga „primer“ prikazuje film „Primer filma“, a ne prikazuje film „Drugi film“.
+**Kriterijum prihvatanja**  
+Kada posetilac unese „primer“, rezultati pretrage sadrže film „Primer filma“, dok se film „Drugi film“ ne prikazuje.
 
 ### FR-17 – Filtriranje projekcija po datumu
 
-**Opis obaveze:** Posetilac može odabrati datum i prikazati samo aktivne projekcije tog dana.
+**Opis obaveze**  
+Posetilac može da izabere datum i pregleda samo aktivne projekcije za taj dan.
 
-**Izvor/razlog:** Lakše planiranje posete.
+**Izvor/razlog**  
+Lakše planiranje posete.
 
-**Prioritet:** Should Have.
+**Prioritet**  
+Should Have.
 
-**Kriterijum prihvatanja:** Izbor 15.12.2026. prikazuje projekcije tog dana, ali ne i projekcije 16.12.2026.
+**Kriterijum prihvatanja**  
+Kada posetilac izabere 15.12.2026. kao datum projekcije, vidi samo aktivne projekcije tog dana. U rezultatima nema projekcija za 16.12.2026.
 
 ### FR-18 – Pregled ukupne cene pre plaćanja
 
-**Opis obaveze:** Pre potvrde kupovine prikazuju se film, termin, broj karata, pojedinačna cena i ukupan iznos u RSD.
+**Opis obaveze**  
+Pre potvrde kupovine posetilac vidi naziv filma, termin projekcije, broj karata, cenu jedne karte i ukupan iznos u RSD.
 
-**Izvor/razlog:** Transparentnost naplate.
+**Izvor/razlog**  
+Transparentnost naplate.
 
-**Prioritet:** Must Have.
+**Prioritet**  
+Must Have.
 
-**Kriterijum prihvatanja:** Za tri karte po 400 RSD prikazuje se ukupno 1.200 RSD pre prelaska na plaćanje.
+**Kriterijum prihvatanja**  
+Ako posetilac izabere tri karte po 400 RSD, pre prelaska na plaćanje vidi ukupan iznos od 1.200 RSD.
 
 ### FR-19 – Označavanje rasprodatih projekcija
 
-**Opis obaveze:** Projekcije bez slobodnih mesta označavaju se kao rasprodate kada su sva mesta prodata; kupovina nije dostupna dok nema slobodnih mesta.
+**Opis obaveze**  
+Projekcija dobija oznaku „Rasprodato“ kada su sva mesta prodata. Kupovina je onemogućena dok nema slobodnih mesta.
 
-**Izvor/razlog:** Jasna informacija o dostupnosti.
+**Izvor/razlog**  
+Jasna informacija o dostupnosti.
 
-**Prioritet:** Should Have.
+**Prioritet**  
+Should Have.
 
-**Kriterijum prihvatanja:** Za 60 prodatih od 60 mesta prikazuje se oznaka „Rasprodato“ i dugme za kupovinu je onemogućeno.
+**Kriterijum prihvatanja**  
+Kada je prodato svih 60 mesta u sali, uz projekciju se prikazuje oznaka „Rasprodato“, a dugme za kupovinu je onemogućeno.
 
 ### FR-20 – Prikaz preostalog vremena za plaćanje
 
-**Opis obaveze:** Posetiocu se prikazuje odbrojavanje do isteka desetominutnog zaključavanja mesta.
+**Opis obaveze**  
+Posetilac tokom plaćanja vidi koliko je vremena preostalo do isteka desetominutnog zaključavanja mesta.
 
-**Izvor/razlog:** Smanjenje neizvesnosti tokom kupovine.
+**Izvor/razlog**  
+Smanjenje neizvesnosti tokom kupovine.
 
-**Prioritet:** Should Have.
+**Prioritet**  
+Should Have.
 
-**Kriterijum prihvatanja:** Po početku plaćanja prikazuje se 10:00, a nakon isteka prikazuje se obaveštenje o isteku.
+**Kriterijum prihvatanja**  
+Na početku plaćanja odbrojavanje kreće od 10:00. Ako posetilac ne završi plaćanje do isteka roka, dobija obaveštenje da je vreme za plaćanje isteklo.
 
 ### FR-21 – Preuzimanje elektronske karte
 
-**Opis obaveze:** Posetilac može odmah nakon potvrđenog plaćanja preuzeti sve kupljene karte u PDF formatu.
+**Opis obaveze**  
+Posetilac može odmah nakon potvrđenog plaćanja da preuzme sve kupljene karte u PDF formatu.
 
-**Izvor/razlog:** Dostupnost karata nezavisno od elektronske pošte.
+**Izvor/razlog**  
+Dostupnost karata nezavisno od elektronske pošte.
 
-**Prioritet:** Should Have.
+**Prioritet**  
+Should Have.
 
-**Kriterijum prihvatanja:** Nakon kupovine dve karte PDF sadrži obe jedinstvene oznake i QR kodove; pre plaćanja preuzimanje nije dostupno.
+**Kriterijum prihvatanja**  
+Pre potvrde plaćanja posetilac ne može da preuzme karte. Nakon uspešne kupovine dve karte PDF dokument sadrži jedinstvene oznake i QR kodove obe karte.
 
 ### FR-22 – Štampanje karata na blagajni
 
-**Opis obaveze:** Operater može otvoriti prikaz za štampu već izdatih karata bez ponovnog evidentiranja prodaje.
+**Opis obaveze**  
+Operater može da otvori prikaz za štampu već izdatih karata bez ponovnog evidentiranja prodaje.
 
-**Izvor/razlog:** Podrška fizičkoj prodaji.
+**Izvor/razlog**  
+Podrška fizičkoj prodaji.
 
-**Prioritet:** Should Have.
+**Prioritet**  
+Should Have.
 
-**Kriterijum prihvatanja:** Ponovno otvaranje prikaza za štampu iste karte ne menja broj prodatih mesta niti oznaku karte.
+**Kriterijum prihvatanja**  
+Kada operater ponovo otvori prikaz za štampu iste karte, broj prodatih mesta i oznaka karte ostaju nepromenjeni.
 
 ### FR-23 – Evidencija kanala prodaje
 
-**Opis obaveze:** Za svaku završenu prodaju evidentiraju se vreme, projekcija, broj karata, iznos i kanal prodaje; za blagajnu i nalog operatera.
+**Opis obaveze**  
+Za svaku završenu prodaju beleže se vreme prodaje, projekcija, broj karata, iznos i kanal prodaje. Za prodaju na blagajni beleži se i nalog operatera koji je izdao karte.
 
-**Izvor/razlog:** Sledljivost prodaje.
+**Izvor/razlog**  
+Sledljivost prodaje.
 
-**Prioritet:** Must Have.
+**Prioritet**  
+Must Have.
 
-**Kriterijum prihvatanja:** Jedna onlajn i jedna blagajnička prodaja imaju različite oznake kanala, a druga sadrži identifikator operatera.
+**Kriterijum prihvatanja**  
+Zapisi o jednoj onlajn prodaji i jednoj prodaji na blagajni imaju različite oznake kanala. Zapis o prodaji na blagajni sadrži i identifikator operatera.
 
 ### FR-24 – Pregled prodaje po projekciji
 
-**Opis obaveze:** Administrator može pregledati broj prodatih karata i ukupan evidentirani iznos za izabranu projekciju.
+**Opis obaveze**  
+Administrator može da pregleda broj prodatih karata i ukupan evidentirani iznos za izabranu projekciju.
 
-**Izvor/razlog:** Kontrola prodaje.
+**Izvor/razlog**  
+Kontrola prodaje.
 
-**Prioritet:** Should Have.
+**Prioritet**  
+Should Have.
 
-**Kriterijum prihvatanja:** Za pet karata po 400 RSD prikazuje se pet prodatih karata i 2.000 RSD.
+**Kriterijum prihvatanja**  
+Ako je za izabranu projekciju prodato pet karata po 400 RSD, administrator u pregledu vidi pet prodatih karata i ukupan iznos od 2.000 RSD.
 
 ### FR-25 – Dnevni pregled prodaje
 
-**Opis obaveze:** Administrator može izabrati datum i pregledati zbir prodatih karata i iznosa, odvojeno po kanalima prodaje.
+**Opis obaveze**  
+Administrator može da izabere datum i pregleda ukupan broj prodatih karata i ukupan iznos prodaje za taj dan. Za svaki kanal prodaje posebno su prikazani broj karata i iznos prodaje.
 
-**Izvor/razlog:** Jednostavan završetak radnog dana.
+**Izvor/razlog**  
+Jednostavan završetak radnog dana.
 
-**Prioritet:** Should Have.
+**Prioritet**  
+Should Have.
 
-**Kriterijum prihvatanja:** Za dve onlajn i tri blagajničke karte istog dana prikazuje se ukupno pet, sa odgovarajućim podzbirovima.
+**Kriterijum prihvatanja**  
+Ako su istog dana dve karte prodate onlajn, a tri na blagajni, administrator vidi ukupno pet prodatih karata. Pregled prikazuje dve karte za onlajn prodaju i tri za blagajnu, sa odgovarajućim iznosima. Zbir iznosa po kanalima jednak je ukupnom dnevnom iznosu.
 
 ### FR-26 – Pregled sopstvenih prodaja
 
-**Opis obaveze:** Operater može pregledati prodaje evidentirane pod svojim nalogom i filtrirati ih po datumu.
+**Opis obaveze**  
+Operater može da pregleda prodaje evidentirane pod svojim nalogom i da ih filtrira po datumu.
 
-**Izvor/razlog:** Lakša provera rada blagajne.
+**Izvor/razlog**  
+Lakša provera rada blagajne.
 
-**Prioritet:** Should Have.
+**Prioritet**  
+Should Have.
 
-**Kriterijum prihvatanja:** Operater A vidi svoju prodaju, ali ne i prodaju operatera B.
+**Kriterijum prihvatanja**  
+Ako operateri A i B istog dana izdaju po jednu kartu, operater A za taj datum vidi samo svoju prodaju.
 
 ### FR-27 – Ponovno slanje elektronskih karata
 
-**Opis obaveze:** Administrator može ponovo poslati postojeće karte na originalnu adresu kupca i pregledati status slanja.
+**Opis obaveze**  
+Administrator može ponovo da pošalje postojeće karte na adresu elektronske pošte koju je kupac uneo pri kupovini i da pregleda status slanja.
 
-**Izvor/razlog:** Rešavanje problema sa dostavom.
+**Izvor/razlog**  
+Rešavanje problema sa dostavom.
 
-**Prioritet:** Should Have.
+**Prioritet**  
+Should Have.
 
-**Kriterijum prihvatanja:** Ponovno slanje zadržava iste oznake karata i ne povećava broj prodatih mesta.
+**Kriterijum prihvatanja**  
+Posle ponovnog slanja oznake karata i broj prodatih mesta ostaju nepromenjeni. Administrator može da proveri status ponovnog slanja.
 
 ### FR-28 – Zatvaranje prodaje za započete projekcije
 
-**Opis obaveze:** Nova kupovina i izdavanje karata nisu dozvoljeni od trenutka početka projekcije.
+**Opis obaveze**  
+Od trenutka početka projekcije posetilac više ne može da započne novu onlajn kupovinu, a operater ne može da izda nove karte za tu projekciju.
 
-**Izvor/razlog:** Sprečavanje prodaje za neaktuelne termine.
+**Izvor/razlog**  
+Sprečavanje prodaje za neaktuelne termine.
 
-**Prioritet:** Must Have.
+**Prioritet**  
+Must Have.
 
-**Kriterijum prihvatanja:** Za projekciju u 20:00 novi pokušaj kupovine u 20:01 se odbija na oba kanala.
+**Kriterijum prihvatanja**  
+Ako projekcija počinje u 20:00 i ima slobodnih mesta, prodaja je u 19:59 dostupna na oba kanala. Tačno u 20:00 oba kanala odbijaju novu prodaju. Isti pokušaj u 20:01 takođe mora biti odbijen na oba kanala.
 
 ### FR-29 – Evidencija administrativnih izmena
 
-**Opis obaveze:** Za izmene filmova, projekcija i naloga beleže se korisnik, vreme, vrsta izmene i identifikator zapisa; administrator može pregledati evidenciju.
+**Opis obaveze**  
+Za svaku izmenu podataka o filmu, projekciji ili nalogu beleže se nalog korisnika koji je izvršio izmenu, vreme izmene, vrsta izmene i identifikator izmenjenog zapisa. Administrator može da pregleda evidenciju izmena.
 
-**Izvor/razlog:** Odgovornost i praćenje promena.
+**Izvor/razlog**  
+Odgovornost i praćenje promena.
 
-**Prioritet:** Should Have.
+**Prioritet**  
+Should Have.
 
-**Kriterijum prihvatanja:** Nakon izmene naziva filma evidentira se nalog administratora, vreme i identifikator filma.
+**Kriterijum prihvatanja**  
+Kada administrator promeni naziv filma, novi zapis u evidenciji sadrži njegov nalog, vreme izmene, podatak da je promenjen naziv filma i identifikator filma.
 
 ### FR-30 – Izbor numerisanih sedišta
 
-**Opis obaveze:** Posetilac prilikom onlajn kupovine i operater prilikom izdavanja karata na blagajni mogu izabrati konkretna slobodna sedišta za željenu projekciju. Aplikacija mora prikazati raspored sedišta sa oznakama redova i brojevima sedišta, uz jasno razlikovanje slobodnih, privremeno zaključanih i prodatih mesta.
+**Opis obaveze**  
+Posetilac prilikom onlajn kupovine i operater prilikom izdavanja karata na blagajni mogu da izaberu konkretna slobodna sedišta za željenu projekciju. Raspored sedišta prikazuje oznake redova i brojeve sedišta. Na njemu se jasno razlikuju slobodna, privremeno zaključana i prodata mesta.
 
-**Izvor/razlog:** Omogućavanje izbora željenog sedišta i sprečavanje prodaje istog sedišta većem broju posetilaca za istu projekciju.
+**Izvor/razlog**  
+Omogućavanje izbora željenog sedišta i sprečavanje prodaje istog sedišta većem broju posetilaca za istu projekciju.
 
-**Prioritet:** Must Have.
+**Prioritet**  
+Must Have.
 
-**Kriterijum prihvatanja:** Za projekciju na kojoj su sedišta E4 i E5 slobodna, posetilac može izabrati oba sedišta i nastaviti kupovinu. Nakon uspešnog plaćanja oba sedišta dobijaju status prodatih i više nisu dostupna drugim posetiocima ni operateru na blagajni za istu projekciju. Njihova dostupnost za druge projekcije ostaje nepromenjena.
+**Kriterijum prihvatanja**  
+Ako su sedišta E4 i E5 slobodna za izabranu projekciju, posetilac može da izabere oba sedišta i nastavi kupovinu. Nakon uspešnog plaćanja oba sedišta dobijaju status prodatih mesta. Za istu projekciju više ih ne mogu izabrati ni drugi posetioci ni operater na blagajni. Dostupnost tih sedišta za druge projekcije ostaje nepromenjena.
+
 
 # 6. PRETPOSTAVKE I OGRANIČENJA
 
