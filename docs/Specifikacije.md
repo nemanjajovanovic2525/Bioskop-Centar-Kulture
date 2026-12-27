@@ -393,7 +393,7 @@ Nakon uspešne potvrde, aplikacija evidentira prodaju, povezuje je sa nalogom op
 
 Funkcionalni zahtevi predstavljaju konkretne obaveze koje aplikacija mora da ispuni. Svaki zahtev ima jedinstvenu oznaku, opis obaveze, izvor ili razlog, prioritet prema MoSCoW metodi i merljiv kriterijum prihvatanja.
 
-## 5.1. Lista funkcionalnih zahteva FR-01 – FR-29
+## 5.1. Lista funkcionalnih zahteva FR-01 – FR-30
 
 ### FR-01 – Prikaz dostupnih filmova i projekcija
 
