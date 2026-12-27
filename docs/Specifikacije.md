@@ -1,4 +1,4 @@
-<img width="2240" height="1420" alt="44_Pregled_kupovine" src="https://github.com/user-attachments/assets/24ba1e56-36cd-40f7-8c16-e8aa462673fd" />
+
 **CENTAR KULTURE**
 
 **SISTEM ZA RAD SA BIOSKOPSKIM KARTAMA**
