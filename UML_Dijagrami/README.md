@@ -26,7 +26,7 @@ U nastavku se nalazi pregled svih 9 UML dijagrama sistema sa kratkim objašnjenj
 ## 2. Dijagram klasa (Class Diagram)
 
 - **Status:** Završeno
-- **Izvorni model za uređivanje (StarUML):** [`Klasni/Klasni.mdj`](./Klasni/Klasni.mdj)
+- **Izvorni model za uređivanje (StarUML):** [`Klasni/Klasni.mdj`](./Klasni/Klasni-v7.mdj)
 - **Slika:** [`Klasni/Klasni.png`](./Klasni/Klasni.png)
 - **Povezani zahtevi:** FR-01, FR-02, FR-03, FR-04, FR-05, FR-06, FR-07, FR-08, FR-09, FR-10, FR-12, FR-13, FR-14, FR-15, FR-23.
 - **Opis:** Dijagram prikazuje statičku strukturu sistema za rad sa bioskopskim kartama kroz ključne klase (`Film`, `Sala`, `Projekcija`, `Mesto`, `ZakljucavanjeMesta`, `Karta`, `Prodaja`, `Placanje`, `PodaciKupca`, `Operater`, `Administrator` i `NaloziZaposlenih`), njihove atribute, metode i međusobne relacije. Prikazane su asocijacije, kompozicije i kardinalnosti koje omogućavaju upravljanje repertoarom, privremeno zaključavanje mesta, obradu plaćanja i evidenciju prodaje karata.
