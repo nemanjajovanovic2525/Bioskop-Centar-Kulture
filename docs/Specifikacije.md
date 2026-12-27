@@ -73,10 +73,22 @@ Datum izrade: 04.12.2026.
 
 | Verzija | Datum | Autor | Opis izmene |
 | --- | --- | --- | --- |
-| 1.0 | 04.12.2026 | Projektni tim | Izrada početnog nacrta specifikacije, definisanje osnovnog obima sistema, korisničkih uloga i funkcionalnih zahteva. |
-| 1.1 | 05.12.2026 | Projektni tim | Dopuna specifikacije poglavljima 6–10 i Dodatkom A – priprema za sastanak sa Centrom kulture. |
-| 1.2 | 09.12.2026 | Projektni tim | Dopuna sa 15 funkcionalnih zahteva, revizija prioriteta, plaćanja i kriterijuma prihvatanja. |
+| 1.0.0 | 04.12.2026. | Projektni tim | Izrada početnog nacrta specifikacije, definisanje obima projekta, korisničkih uloga i osnovnih funkcionalnih zahteva. |
+| 1.1.0 | 05.12.2026. | Projektni tim | Dopuna specifikacije poglavljima 6–10 i Dodatkom A. |
+| 1.2.0 | 09.12.2026. | Projektni tim | Dodavanje 15 funkcionalnih zahteva, revizija prioriteta, načina plaćanja i kriterijuma prihvatanja. |
+| 1.3.0 | 27.12.2026. | Ognjen Bojković | Revizija projektne dokumentacije, dopuna funkcionalnih i nefunkcionalnih zahteva, dodavanje FR-30, scenarija korišćenja, matrice sledljivosti, ADR-01 i dopuna test slučajeva. |
 
+## Beleška o izdanju v1.0.0 (Release Notes)
+
+Verzija 1.0.0 predstavlja prvu dokumentovanu verziju projektne specifikacije.
+
+U okviru ovog izdanja definisani su:
+
+- Cilj i obim projekta.
+- Korisničke uloge i njihova osnovna ovlašćenja.
+- Osnovni funkcionalni zahtevi.
+- Pregled filmova i projekcija.
+- Prodaja bioskopskih karata i praćenje slobodnih mesta.
 # 1. UVOD
 
 ## 1.1. Svrha sistema
