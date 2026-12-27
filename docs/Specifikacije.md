@@ -692,7 +692,7 @@ Ovo poglavlje definiše pretpostavke na kojima se zasniva razvoj sistema, kao i 
 ## 6.1. Pretpostavke
 
 - P-01 – Jedinstvena evidencija projekcija: Pretpostavlja se da će sve projekcije, bez obzira na kanal prodaje, biti evidentirane u jednom centralizovanom sistemu. Onlajn prodaja i prodaja na fizičkoj blagajni koristiće istu evidenciju slobodnih, prodatih i privremeno zaključanih mesta.
-- P-02 – Numeracija mesta: Pretpostavlja se da bioskopska sala ima definisan kapacitet i da se svako mesto može identifikovati. Ako su sedišta numerisana, sistem će moći da evidentira konkretno sedište; ako nisu, vodiće se evidencija ukupnog broja raspoloživih mesta i prodatih karata. Konačna odluka zavisi od odgovora uprave Centra kulture.
+- P-02 – Numeracija mesta: Projektom je predviđeno da bioskopska sala ima numerisana sedišta. Svako sedište identifikuje se oznakom reda i brojem sedišta (npr. E4, E5). Posetilac prilikom onlajn kupovine i operater prilikom izdavanja karata na blagajni biraju konkretna slobodna sedišta. Dostupnost svakog sedišta evidentira se zasebno za svaku projekciju.
 - P-03 – Način naplate: Pretpostavlja se da će se stvarno onlajn plaćanje obavljati preko spoljnog Servisa za plaćanje. Za školski model i testiranje koristiće se simulirani Servis za plaćanje bez stvarnog prenosa novca.
 - P-04 – Elektronske karte: Pretpostavlja se da posetilac nakon uspešne onlajn kupovine dobija elektronske karte na unetu adresu elektronske pošte. Svaka karta sadržaće jedinstvenu oznaku i QR kod.
 - P-05 – Upravljanje nalozima: Administrator je odgovoran za kreiranje, izmenu, deaktivaciju i ponovno aktiviranje naloga zaposlenih. Operater nema mogućnost samostalnog kreiranja naloga niti menjanja korisničkih uloga.
