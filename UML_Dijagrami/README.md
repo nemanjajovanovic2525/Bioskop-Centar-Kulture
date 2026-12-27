@@ -35,7 +35,7 @@ U nastavku se nalazi pregled svih 9 UML dijagrama sistema sa kratkim objašnjenj
 ## 3. Dijagram objekata (Object Diagram)
 
 - **Status:** Završeno
-- **Izvorni model za uređivanje (Draw.io):** [`Objektni/Objektni.mdj`](./Objektni/Objektni.drawio)
+- **Izvorni model za uređivanje (Draw.io):** [`Objektni/Objektni.drawio`](./Objektni/Objektni.drawio)
 - **Slika:** [`Objektni/Objektni.png`](./Objektni/Objektni.png)
 - **Povezani zahtevi:** FR-01, FR-02, FR-03, FR-06, FR-07, FR-23.
 - **Opis:** Dijagram prikazuje konkretan primer stanja objekata nakon uspešne onlajn kupovine dve bioskopske karte. Prikazane su instance klasa koje učestvuju u primeru, njihove vrednosti atributa i međusobne veze. Na konkretnom primeru prikazana je povezanost filma, sale, projekcija, mesta, mesta na projekciji, prodaje, plaćanja i generisanih karata.
@@ -59,12 +59,12 @@ U nastavku se nalazi pregled svih 9 UML dijagrama sistema sa kratkim objašnjenj
 ## 5. Dijagram komponenti (Component Diagram)
 
 - **Status:** Završeno
-- **Izvorni model za uređivanje (Draw.io):** [`component/component.xml`](./component/component.xml)
-- **Slika:** [`component/component.png`](./component/component.png)
+- **Izvorni model za uređivanje (Draw.io):** [`component/Komponente.drawio`](./component/Komponente.drawio)
+- **Slika:** [`component/Komponente.png`](./component/Komponente.png)
 - **Povezani zahtevi:** FR-02, FR-03, FR-04, FR-05, FR-06, FR-07, FR-08, FR-09, FR-10, FR-11, FR-12, FR-23.
 - **Opis:** Dijagram prikazuje komponentnu arhitekturu sistema za rad sa bioskopskim kartama i raspodelu funkcionalnosti između softverskih komponenti. Obuhvata javni deo aplikacije, modul za rad na blagajni i administrativni modul. Poslovne funkcionalnosti realizovane su kroz komponente za onlajn kupovinu, autentifikaciju i ovlašćenja, elektronske karte, upravljanje mestima i evidenciju prodaje. Komponente međusobno komuniciraju i koriste centralnu bazu podataka za čuvanje i pristup podacima. Za obradu transakcija i slanje elektronskih karata koriste se spoljni servis za plaćanje i servis za elektronsku poštu.
 
-![Dijagram komponenti](./component/component.png)
+![Dijagram komponenti](./component/Komponente.png)
 
 ---
 
