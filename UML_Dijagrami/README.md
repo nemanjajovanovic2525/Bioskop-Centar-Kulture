@@ -14,11 +14,9 @@ U nastavku se nalazi pregled svih 9 UML dijagrama sistema sa kratkim objašnjenj
 
 ### Dijagram izrađen u StarUML-u
 
-![Dijagram slučajeva upotrebe](./use_case/Usecase.png)
+![Dijagram slučajeva upotrebe](./usecase/Usecase.png)
 
-### Dodatni dijagram slučajeva upotrebe
 
-![Dodatni dijagram slučajeva upotrebe](./06_Dijagram_slucajeva_upotrebe.png)
 
 ---
 
