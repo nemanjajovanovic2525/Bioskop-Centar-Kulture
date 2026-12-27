@@ -10,7 +10,7 @@ Posetilac želi da kupi bioskopske karte putem veb aplikacije.
 - Servis za plaćanje
 
 ### Povezani zahtevi
-FR-01, FR-02, FR-03, FR-04, FR-05, FR-06, FR-07, FR-08, FR-18, FR-20.
+FR-01, FR-02, FR-03, FR-04, FR-05, FR-06, FR-07, FR-08, FR-18, FR-20, FR-30.
 
 ### Preduslovi
 - Projekcija je dostupna za prodaju.
@@ -67,7 +67,7 @@ Operater izdaje kartu za poslednje slobodno mesto na izabranoj projekciji.
 - Posetilac
 
 ### Povezani zahtevi
-FR-01, FR-02, FR-04, FR-07, FR-09, FR-10, FR-23, NFR-03.
+FR-01, FR-02, FR-04, FR-07, FR-09, FR-10, FR-23, FR-30, NFR-03.
 
 ### Preduslovi
 - Operater je prijavljen na svoj korisnički nalog.
@@ -146,6 +146,7 @@ Status označava pokrivenost zahteva dokumentovanim test slučajevima.
 | FR-27 – Ponovno slanje karata | Rešavanje problema sa dostavom | Ponovno slanje elektronskih karata | — | TEST-21 | Da |
 | FR-28 – Zatvaranje prodaje | Sprečavanje prodaje nakon početka projekcije | Provera termina projekcije | — | TEST-22 | Da |
 | FR-29 – Evidencija administrativnih izmena | Praćenje administrativnih aktivnosti | Pregled istorije izmena | — | TEST-23 | Da |
+| FR-30 – Izbor numerisanih sedišta | Izbor konkretnog sedišta i sprečavanje duple prodaje | Izbor sedišta (SC-01, SC-02) | Slučajeva upotrebe, Klasni, Objektni, Aktivnosti, Stanja | TEST-07, TEST-26 | Delimično |
 | NFR-01 – Bezbednost korisničkih naloga | Zaštita podataka i pristupa | Prijava, odjava i provera ovlašćenja | Paketa, Komponenti | TEST-05, TEST-24, TEST-25 | Delimično |
 | NFR-02 – Brzina odziva aplikacije | Brz prikaz podataka | Pregled repertoara i slobodnih mesta | Raspoređivanja (posredno) | — | Ne |
 | NFR-03 – Pouzdanost evidencije i konkurentnost prodaje | Sprečavanje duple prodaje | Onlajn kupovina i izdavanje na blagajni (SC-01, SC-02) | Raspoređivanja, Komponenti, Sekvence, Stanja | TEST-06, TEST-07, TEST-08, TEST-26 | Delimično |
