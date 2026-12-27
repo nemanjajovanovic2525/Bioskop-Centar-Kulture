@@ -41,7 +41,7 @@ Datum izrade: 04.12.2026.
   - 4.4. Pregled kupovine pre plaćanja – Posetilac
   - 4.5. Izdavanje karata na blagajni – Operater
 - 5. FUNKCIONALNI ZAHTEVI
-  - 5.1. Lista funkcionalnih zahteva FR-01 – FR-29
+  - 5.1. Lista funkcionalnih zahteva FR-01 – FR-30
 - 6. PRETPOSTAVKE I OGRANIČENJA
   - 6.1. Pretpostavke
   - 6.2. Ograničenja
@@ -410,24 +410,6 @@ Nakon uspešnog izdavanja prodaja se evidentira pod nalogom operatera. Izabrana 
 
 **Zadatak koji korisnik završava**  
 Operater izdaje karte za sedišta koja je posetilac izabrao i predaje mu karte.
-
-## 4.5. Izdavanje karata na blagajni – Operater
-
-**Opis ekrana:** Ekran je namenjen operaterima koji rade na fizičkoj blagajni. Omogućava izbor projekcije, proveru preostalih mesta, unos broja karata i potvrdu izdavanja.
-
-<img width="1247" height="410" alt="Lav prodaje karte" src="https://github.com/user-attachments/assets/0f986423-1914-4eba-b789-0b465a58d8e3" />
-
-**Opis rada:** Operater se prvo prijavljuje na sistem svojim korisničkim nalogom. Nakon toga bira projekciju za koju posetilac želi da kupi karte. Sistem prikazuje ukupan kapacitet sale, broj već izdatih karata, broj privremeno zaključanih mesta i broj trenutno slobodnih mesta.
-
-Primer: Ukupan kapacitet je 60 mesta, izdate su 43 karte, privremeno je zaključano 0 mesta, pa je broj slobodnih mesta 17.
-
-Slobodna mesta = Ukupan kapacitet − Izdate karte − Privremeno zaključana mesta.
-
-Operater unosi broj karata i potvrđuje izdavanje. Aplikacija ponovo proverava dostupnost u trenutku potvrde. Ako je broj traženih karata veći od broja slobodnih mesta, izdavanje se odbija i prikazuje se odgovarajuća poruka.
-
-Nakon uspešne potvrde, aplikacija evidentira prodaju, povezuje je sa nalogom operatera i generiše jedinstvenu elektronsku kartu za svako mesto.
-
-**Zadatak koji korisnik završava:** Operater završava prodaju karata na fizičkoj blagajni, potvrđuje raspoloživost mesta i evidentira izdavanje karata pod svojim korisničkim nalogom.
 
 # 5. FUNKCIONALNI ZAHTEVI
 
@@ -1610,7 +1592,7 @@ Koje informacije zaposleni i uprava žele na kraju radnog dana? Da li su potrebn
 |---|---|
 | Datum izmene | 09.12.2026. |
 | Autor izmene | Ognjen Bojković |
-| Verzija dokumenta | 1.2 |
+| Verzija dokumenta | 1.2.0 |
 | Status | Izmena sprovedena u specifikaciji |
 | Zahtev za izmenu | Uklanjanje mogućnosti onlajn rezervacije karata sa naknadnim plaćanjem na blagajni. |
 | Razlog izmene | Usklađivanje načina kupovine sa obimom prve verzije projekta. |
